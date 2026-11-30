@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T21:35:37.233407+09:00",
+  "updated": "2026-12-01T07:02:42.887982+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -1299,7 +1299,7 @@
           "goals": 7,
           "assists": null,
           "penalties": null,
-          "playedMatches": 13
+          "playedMatches": 14
         },
         {
           "player_id": 115175,
@@ -1623,7 +1623,7 @@
           "goals": 3,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 13
+          "playedMatches": 14
         },
         {
           "player_id": 32629,
@@ -1803,7 +1803,7 @@
           "goals": 2,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 82515,
@@ -2454,6 +2454,18 @@
           "playedMatches": 12
         },
         {
+          "player_id": 120679,
+          "player_name": "Nikola Krstović",
+          "nationality": "Montenegro",
+          "team_id": 102,
+          "team_ja": "アタランタ",
+          "team_crest": "https://crests.football-data.org/102.png",
+          "goals": 8,
+          "assists": 2,
+          "penalties": null,
+          "playedMatches": 13
+        },
+        {
           "player_id": 169216,
           "player_name": "Antonio Raimondo",
           "nationality": "Italy",
@@ -2490,18 +2502,6 @@
           "playedMatches": 13
         },
         {
-          "player_id": 120679,
-          "player_name": "Nikola Krstović",
-          "nationality": "Montenegro",
-          "team_id": 102,
-          "team_ja": "アタランタ",
-          "team_crest": "https://crests.football-data.org/102.png",
-          "goals": 7,
-          "assists": 2,
-          "penalties": null,
-          "playedMatches": 12
-        },
-        {
           "player_id": 215433,
           "player_name": "Francesco Esposito",
           "nationality": "Italy",
@@ -2523,7 +2523,19 @@
           "goals": 6,
           "assists": null,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
+        },
+        {
+          "player_id": 3368,
+          "player_name": "Adrien Rabiot",
+          "nationality": "France",
+          "team_id": 98,
+          "team_ja": "ミラン",
+          "team_crest": "https://crests.football-data.org/98.png",
+          "goals": 6,
+          "assists": 6,
+          "penalties": null,
+          "playedMatches": 11
         },
         {
           "player_id": 67743,
@@ -2548,18 +2560,6 @@
           "assists": 4,
           "penalties": null,
           "playedMatches": 13
-        },
-        {
-          "player_id": 3368,
-          "player_name": "Adrien Rabiot",
-          "nationality": "France",
-          "team_id": 98,
-          "team_ja": "ミラン",
-          "team_crest": "https://crests.football-data.org/98.png",
-          "goals": 5,
-          "assists": 6,
-          "penalties": null,
-          "playedMatches": 10
         },
         {
           "player_id": 4119,
@@ -2631,7 +2631,7 @@
           "goals": 5,
           "assists": null,
           "penalties": 1,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 40786,
@@ -2655,7 +2655,7 @@
           "goals": 5,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 128007,
@@ -2727,7 +2727,7 @@
           "goals": 4,
           "assists": 4,
           "penalties": null,
-          "playedMatches": 10
+          "playedMatches": 11
         },
         {
           "player_id": 1754,
@@ -2775,7 +2775,7 @@
           "goals": 3,
           "assists": 2,
           "penalties": 1,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 7567,
@@ -2910,6 +2910,18 @@
           "playedMatches": 10
         },
         {
+          "player_id": 30629,
+          "player_name": "Eljif Elmas",
+          "nationality": "North Macedonia",
+          "team_id": 102,
+          "team_ja": "アタランタ",
+          "team_crest": "https://crests.football-data.org/102.png",
+          "goals": 3,
+          "assists": 1,
+          "penalties": null,
+          "playedMatches": 12
+        },
+        {
           "player_id": 217678,
           "player_name": "Samuel Mbangula",
           "nationality": "Belgium",
@@ -2931,7 +2943,7 @@
           "goals": 3,
           "assists": 3,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 246508,
@@ -3016,18 +3028,6 @@
           "assists": null,
           "penalties": null,
           "playedMatches": 11
-        },
-        {
-          "player_id": 7693,
-          "player_name": "Teun Koopmeiners",
-          "nationality": "Netherlands",
-          "team_id": 109,
-          "team_ja": "ユヴェントス",
-          "team_crest": "https://crests.football-data.org/109.png",
-          "goals": 2,
-          "assists": 1,
-          "penalties": null,
-          "playedMatches": 13
         }
       ]
     },
@@ -4254,10 +4254,10 @@
           "team_id": 1903,
           "team_ja": "ベンフィカ",
           "team_crest": "https://crests.football-data.org/1903.png",
-          "goals": 11,
-          "assists": 3,
-          "penalties": 3,
-          "playedMatches": 11
+          "goals": 13,
+          "assists": 4,
+          "penalties": 4,
+          "playedMatches": 12
         },
         {
           "player_id": 32386,
@@ -4281,7 +4281,7 @@
           "goals": 7,
           "assists": 4,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 150519,
@@ -4317,7 +4317,7 @@
           "goals": 5,
           "assists": null,
           "penalties": 1,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 81391,
@@ -4353,7 +4353,7 @@
           "goals": 5,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 45366,
@@ -4644,6 +4644,18 @@
           "playedMatches": 12
         },
         {
+          "player_id": 16748,
+          "player_name": "Rafa Silva",
+          "nationality": "Portugal",
+          "team_id": 1903,
+          "team_ja": "ベンフィカ",
+          "team_crest": "https://crests.football-data.org/1903.png",
+          "goals": 2,
+          "assists": 2,
+          "penalties": null,
+          "playedMatches": 12
+        },
+        {
           "player_id": 169646,
           "player_name": "Lucas Figueiredo",
           "nationality": "Brazil",
@@ -4785,7 +4797,7 @@
           "goals": 2,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 262708,
@@ -4809,7 +4821,7 @@
           "goals": 2,
           "assists": null,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 284599,
@@ -4834,18 +4846,6 @@
           "assists": null,
           "penalties": null,
           "playedMatches": 8
-        },
-        {
-          "player_id": 154741,
-          "player_name": "Óscar Aranda",
-          "nationality": "Spain",
-          "team_id": 5531,
-          "team_ja": "ファマリカン",
-          "team_crest": "https://crests.football-data.org/5531.png",
-          "goals": 2,
-          "assists": 1,
-          "penalties": 1,
-          "playedMatches": 10
         }
       ]
     },

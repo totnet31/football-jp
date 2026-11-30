@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-30T21:34:29.351860+09:00",
-  "date_from": "2026-11-23",
-  "date_to": "2026-12-14",
+  "updated": "2026-12-01T07:01:35.459223+09:00",
+  "date_from": "2026-11-24",
+  "date_to": "2026-12-15",
   "match_count": 2159,
   "_note": "累積保持モード：フェッチ窓外の過去試合データはそのまま保持される。",
   "matches": [
@@ -70471,7 +70471,7 @@
       "competition_category": "league",
       "competition_flag": "🇮🇹",
       "kickoff_jst": "2026-12-01T02:30:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 13,
       "home_id": 5890,
@@ -70482,7 +70482,10 @@
       "away_ja": "アタランタ",
       "away_en": "Atalanta",
       "away_crest": "https://crests.football-data.org/102.png",
-      "score": null,
+      "score": {
+        "home": 1,
+        "away": 2
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -70500,7 +70503,7 @@
       "competition_category": "league",
       "competition_flag": "🇮🇹",
       "kickoff_jst": "2026-12-01T04:45:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 13,
       "home_id": 104,
@@ -70511,7 +70514,10 @@
       "away_ja": "ミラン",
       "away_en": "Milan",
       "away_crest": "https://crests.football-data.org/98.png",
-      "score": null,
+      "score": {
+        "home": 0,
+        "away": 1
+      },
       "japanese_players": [
         {
           "name_ja": "菅原由勢",
@@ -70570,7 +70576,7 @@
       "competition_category": "league",
       "competition_flag": "🇵🇹",
       "kickoff_jst": "2026-12-01T05:15:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 12,
       "home_id": 6618,
@@ -70581,7 +70587,10 @@
       "away_ja": "ブラガ",
       "away_en": "Braga",
       "away_crest": "https://crests.football-data.org/5613.png",
-      "score": null,
+      "score": {
+        "home": 1,
+        "away": 0
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -70599,7 +70608,7 @@
       "competition_category": "league",
       "competition_flag": "🇵🇹",
       "kickoff_jst": "2026-12-01T05:15:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 12,
       "home_id": 1903,
@@ -70610,7 +70619,10 @@
       "away_ja": "ファマリカン",
       "away_en": "Famalicão",
       "away_crest": "https://crests.football-data.org/5531.png",
-      "score": null,
+      "score": {
+        "home": 4,
+        "away": 0
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -84682,8 +84694,8 @@
       "_source": "openligadb"
     }
   ],
-  "updated_openligadb": "2026-11-30T21:37:03.616480+09:00",
-  "updated_yt_highlights": "2026-11-30T21:37:39.825964+09:00",
-  "updated_uefa_secondary": "2026-11-30T21:38:31.008844+09:00",
-  "updated_domestic_cups": "2026-11-30T21:38:49.875403+09:00"
+  "updated_openligadb": "2026-12-01T07:04:15.156963+09:00",
+  "updated_yt_highlights": "2026-12-01T07:05:47.008587+09:00",
+  "updated_uefa_secondary": "2026-12-01T07:06:22.088669+09:00",
+  "updated_domestic_cups": "2026-12-01T07:06:40.896626+09:00"
 }
