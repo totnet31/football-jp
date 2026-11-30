@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T07:05:47.593979+09:00",
+  "updated": "2026-12-01T07:23:23.064247+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -2307,12 +2307,12 @@
               "team_crest": "https://crests.football-data.org/5613.png",
               "playedGames": 12,
               "won": 5,
-              "draw": 2,
-              "lost": 5,
-              "points": 17,
-              "goalsFor": 13,
+              "draw": 3,
+              "lost": 4,
+              "points": 18,
+              "goalsFor": 14,
               "goalsAgainst": 12,
-              "goalDifference": 1,
+              "goalDifference": 2,
               "form": null
             },
             {
@@ -2392,21 +2392,6 @@
             },
             {
               "position": 14,
-              "team_id": 6618,
-              "team_ja": "カーザ・ピア",
-              "team_crest": "https://crests.football-data.org/6618.png",
-              "playedGames": 12,
-              "won": 3,
-              "draw": 2,
-              "lost": 7,
-              "points": 11,
-              "goalsFor": 7,
-              "goalsAgainst": 20,
-              "goalDifference": -13,
-              "form": null
-            },
-            {
-              "position": 15,
               "team_id": 5543,
               "team_ja": "ヴィトーリア",
               "team_crest": "https://crests.football-data.org/5543.png",
@@ -2418,6 +2403,21 @@
               "goalsFor": 12,
               "goalsAgainst": 13,
               "goalDifference": -1,
+              "form": null
+            },
+            {
+              "position": 15,
+              "team_id": 6618,
+              "team_ja": "カーザ・ピア",
+              "team_crest": "https://crests.football-data.org/6618.png",
+              "playedGames": 12,
+              "won": 2,
+              "draw": 3,
+              "lost": 7,
+              "points": 9,
+              "goalsFor": 7,
+              "goalsAgainst": 21,
+              "goalDifference": -14,
               "form": null
             },
             {
