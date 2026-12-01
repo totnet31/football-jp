@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T19:28:38.653989+09:00",
+  "updated": "2026-12-02T05:09:33.105511+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -210,6 +210,36 @@
             },
             {
               "position": 14,
+              "team_id": 349,
+              "team_ja": "イプスウィッチ",
+              "team_crest": "https://crests.football-data.org/349.png",
+              "playedGames": 13,
+              "won": 3,
+              "draw": 4,
+              "lost": 6,
+              "points": 13,
+              "goalsFor": 17,
+              "goalsAgainst": 24,
+              "goalDifference": -7,
+              "form": null
+            },
+            {
+              "position": 15,
+              "team_id": 1076,
+              "team_ja": "コヴェントリー",
+              "team_crest": "https://crests.football-data.org/1076.png",
+              "playedGames": 13,
+              "won": 4,
+              "draw": 1,
+              "lost": 8,
+              "points": 13,
+              "goalsFor": 13,
+              "goalsAgainst": 24,
+              "goalDifference": -11,
+              "form": null
+            },
+            {
+              "position": 16,
               "team_id": 351,
               "team_ja": "ノッティンガム・フォレスト",
               "team_crest": "https://crests.football-data.org/351.png",
@@ -221,36 +251,6 @@
               "goalsFor": 12,
               "goalsAgainst": 17,
               "goalDifference": -5,
-              "form": null
-            },
-            {
-              "position": 15,
-              "team_id": 349,
-              "team_ja": "イプスウィッチ",
-              "team_crest": "https://crests.football-data.org/349.png",
-              "playedGames": 12,
-              "won": 3,
-              "draw": 3,
-              "lost": 6,
-              "points": 12,
-              "goalsFor": 17,
-              "goalsAgainst": 24,
-              "goalDifference": -7,
-              "form": null
-            },
-            {
-              "position": 16,
-              "team_id": 1076,
-              "team_ja": "コヴェントリー",
-              "team_crest": "https://crests.football-data.org/1076.png",
-              "playedGames": 12,
-              "won": 4,
-              "draw": 0,
-              "lost": 8,
-              "points": 12,
-              "goalsFor": 13,
-              "goalsAgainst": 24,
-              "goalDifference": -11,
               "form": null
             },
             {
