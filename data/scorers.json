@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T02:16:38.251979+09:00",
+  "updated": "2026-12-03T07:03:24.262965+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -12,10 +12,10 @@
           "team_id": 65,
           "team_ja": "マンチェスター・シティ",
           "team_crest": "https://crests.football-data.org/65.png",
-          "goals": 10,
+          "goals": 11,
           "assists": null,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 6486,
@@ -27,7 +27,7 @@
           "goals": 7,
           "assists": null,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 171995,
@@ -37,9 +37,9 @@
           "team_ja": "エヴァートン",
           "team_crest": "https://crests.football-data.org/62.png",
           "goals": 6,
-          "assists": 1,
+          "assists": 2,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 6396,
@@ -51,7 +51,19 @@
           "goals": 6,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
+        },
+        {
+          "player_id": 8076,
+          "player_name": "Harvey Barnes",
+          "nationality": "England",
+          "team_id": 67,
+          "team_ja": "ニューカッスル",
+          "team_crest": "https://crests.football-data.org/67.png",
+          "goals": 6,
+          "assists": 2,
+          "penalties": 1,
+          "playedMatches": 13
         },
         {
           "player_id": 152515,
@@ -63,7 +75,7 @@
           "goals": 6,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 131260,
@@ -75,7 +87,19 @@
           "goals": 6,
           "assists": 5,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
+        },
+        {
+          "player_id": 4359,
+          "player_name": "Oliver McBurnie",
+          "nationality": "Scotland",
+          "team_id": 322,
+          "team_ja": "ハル・シティ",
+          "team_crest": "https://crests.football-data.org/322.png",
+          "goals": 6,
+          "assists": 3,
+          "penalties": 2,
+          "playedMatches": 13
         },
         {
           "player_id": 103125,
@@ -99,7 +123,7 @@
           "goals": 5,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 133242,
@@ -111,7 +135,7 @@
           "goals": 5,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 7839,
@@ -123,19 +147,7 @@
           "goals": 5,
           "assists": 2,
           "penalties": 1,
-          "playedMatches": 12
-        },
-        {
-          "player_id": 4359,
-          "player_name": "Oliver McBurnie",
-          "nationality": "Scotland",
-          "team_id": 322,
-          "team_ja": "ハル・シティ",
-          "team_crest": "https://crests.football-data.org/322.png",
-          "goals": 5,
-          "assists": 3,
-          "penalties": 1,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 171,
@@ -147,7 +159,7 @@
           "goals": 4,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 101910,
@@ -159,7 +171,7 @@
           "goals": 4,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 8273,
@@ -171,7 +183,7 @@
           "goals": 4,
           "assists": 4,
           "penalties": 2,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 123286,
@@ -183,7 +195,7 @@
           "goals": 4,
           "assists": null,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 3257,
@@ -195,7 +207,7 @@
           "goals": 4,
           "assists": 2,
           "penalties": 2,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 8626,
@@ -205,21 +217,9 @@
           "team_ja": "マンチェスター・ユナイテッド",
           "team_crest": "https://crests.football-data.org/66.png",
           "goals": 4,
-          "assists": null,
+          "assists": 1,
           "penalties": null,
-          "playedMatches": 12
-        },
-        {
-          "player_id": 8076,
-          "player_name": "Harvey Barnes",
-          "nationality": "England",
-          "team_id": 67,
-          "team_ja": "ニューカッスル",
-          "team_crest": "https://crests.football-data.org/67.png",
-          "goals": 4,
-          "assists": 2,
-          "penalties": 1,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 16058,
@@ -231,7 +231,7 @@
           "goals": 4,
           "assists": null,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 99813,
@@ -255,7 +255,7 @@
           "goals": 3,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 176628,
@@ -279,7 +279,7 @@
           "goals": 3,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 10000,
@@ -291,7 +291,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 190851,
@@ -303,7 +303,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 7
+          "playedMatches": 8
         },
         {
           "player_id": 16347,
@@ -315,7 +315,7 @@
           "goals": 3,
           "assists": 1,
           "penalties": 1,
-          "playedMatches": 10
+          "playedMatches": 11
         },
         {
           "player_id": 144892,
@@ -327,7 +327,7 @@
           "goals": 3,
           "assists": 3,
           "penalties": 1,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 4091,
@@ -337,9 +337,9 @@
           "team_ja": "ノッティンガム・フォレスト",
           "team_crest": "https://crests.football-data.org/351.png",
           "goals": 3,
-          "assists": 3,
+          "assists": 4,
           "penalties": 2,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 273423,
@@ -349,9 +349,9 @@
           "team_ja": "リヴァプール",
           "team_crest": "https://crests.football-data.org/64.png",
           "goals": 3,
-          "assists": null,
+          "assists": 1,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 2074,
@@ -363,7 +363,7 @@
           "goals": 3,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 99120,
@@ -399,7 +399,7 @@
           "goals": 3,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 10
+          "playedMatches": 11
         },
         {
           "player_id": 151095,
@@ -411,7 +411,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 260718,
@@ -423,7 +423,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 7561,
@@ -447,7 +447,7 @@
           "goals": 3,
           "assists": 3,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 264300,
@@ -459,7 +459,7 @@
           "goals": 3,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 145613,
@@ -471,7 +471,19 @@
           "goals": 3,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
+        },
+        {
+          "player_id": 102603,
+          "player_name": "Enzo Fernández",
+          "nationality": "Argentina",
+          "team_id": 65,
+          "team_ja": "マンチェスター・シティ",
+          "team_crest": "https://crests.football-data.org/65.png",
+          "goals": 3,
+          "assists": null,
+          "penalties": null,
+          "playedMatches": 12
         },
         {
           "player_id": 97535,
@@ -522,6 +534,18 @@
           "playedMatches": 12
         },
         {
+          "player_id": 19334,
+          "player_name": "Florian Wirtz",
+          "nationality": "Germany",
+          "team_id": 64,
+          "team_ja": "リヴァプール",
+          "team_crest": "https://crests.football-data.org/64.png",
+          "goals": 3,
+          "assists": 5,
+          "penalties": null,
+          "playedMatches": 13
+        },
+        {
           "player_id": 150599,
           "player_name": "Emanuel Emegha",
           "nationality": "Netherlands",
@@ -531,7 +555,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 4
+          "playedMatches": 5
         },
         {
           "player_id": 4158,
@@ -555,7 +579,7 @@
           "goals": 2,
           "assists": 3,
           "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
         },
         {
           "player_id": 166376,
@@ -565,9 +589,9 @@
           "team_ja": "ニューカッスル",
           "team_crest": "https://crests.football-data.org/67.png",
           "goals": 2,
-          "assists": null,
+          "assists": 1,
           "penalties": null,
-          "playedMatches": 8
+          "playedMatches": 9
         },
         {
           "player_id": 7798,
@@ -579,31 +603,7 @@
           "goals": 2,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 12
-        },
-        {
-          "player_id": 246418,
-          "player_name": "Joshua King",
-          "nationality": "England",
-          "team_id": 63,
-          "team_ja": "フラム",
-          "team_crest": "https://crests.football-data.org/63.png",
-          "goals": 2,
-          "assists": 1,
-          "penalties": null,
-          "playedMatches": 12
-        },
-        {
-          "player_id": 77641,
-          "player_name": "Dan Ndoye",
-          "nationality": "Switzerland",
-          "team_id": 351,
-          "team_ja": "ノッティンガム・フォレスト",
-          "team_crest": "https://crests.football-data.org/351.png",
-          "goals": 2,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 12
+          "playedMatches": 13
         }
       ]
     },
@@ -1224,10 +1224,10 @@
           "team_id": 81,
           "team_ja": "バルセロナ",
           "team_crest": "https://crests.football-data.org/81.png",
-          "goals": 18,
+          "goals": 19,
           "assists": 2,
-          "penalties": 3,
-          "playedMatches": 13
+          "penalties": 4,
+          "playedMatches": 14
         },
         {
           "player_id": 3374,
@@ -1260,10 +1260,10 @@
           "team_id": 81,
           "team_ja": "バルセロナ",
           "team_crest": "https://crests.football-data.org/81.png",
-          "goals": 11,
+          "goals": 12,
           "assists": 11,
           "penalties": 1,
-          "playedMatches": 14
+          "playedMatches": 15
         },
         {
           "player_id": 2237,
@@ -1347,7 +1347,7 @@
           "goals": 6,
           "assists": 4,
           "penalties": null,
-          "playedMatches": 14
+          "playedMatches": 15
         },
         {
           "player_id": 214497,
@@ -1383,7 +1383,7 @@
           "goals": 6,
           "assists": 2,
           "penalties": 4,
-          "playedMatches": 14
+          "playedMatches": 15
         },
         {
           "player_id": 125010,
@@ -1479,7 +1479,7 @@
           "goals": 4,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 14
+          "playedMatches": 15
         },
         {
           "player_id": 274546,
@@ -1504,6 +1504,18 @@
           "assists": null,
           "penalties": null,
           "playedMatches": 13
+        },
+        {
+          "player_id": 169162,
+          "player_name": "Arda Guler",
+          "nationality": "Turkey",
+          "team_id": 86,
+          "team_ja": "レアル・マドリー",
+          "team_crest": "https://crests.football-data.org/86.png",
+          "goals": 4,
+          "assists": 6,
+          "penalties": null,
+          "playedMatches": 15
         },
         {
           "player_id": 156746,
@@ -1551,7 +1563,7 @@
           "goals": 3,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 14
+          "playedMatches": 15
         },
         {
           "player_id": 128731,
@@ -1588,18 +1600,6 @@
           "assists": null,
           "penalties": null,
           "playedMatches": 14
-        },
-        {
-          "player_id": 169162,
-          "player_name": "Arda Guler",
-          "nationality": "Turkey",
-          "team_id": 86,
-          "team_ja": "レアル・マドリー",
-          "team_crest": "https://crests.football-data.org/86.png",
-          "goals": 3,
-          "assists": 4,
-          "penalties": null,
-          "playedMatches": 15
         },
         {
           "player_id": 157135,
@@ -1659,7 +1659,7 @@
           "goals": 3,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 3236,
@@ -1671,7 +1671,7 @@
           "goals": 3,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 11
+          "playedMatches": 12
         },
         {
           "player_id": 175941,
@@ -1705,7 +1705,7 @@
           "team_ja": "レアル・マドリー",
           "team_crest": "https://crests.football-data.org/86.png",
           "goals": 3,
-          "assists": 2,
+          "assists": 3,
           "penalties": null,
           "playedMatches": 15
         },
@@ -1815,7 +1815,7 @@
           "goals": 2,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 14
+          "playedMatches": 15
         }
       ]
     },
