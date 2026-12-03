@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:02:17.905874+09:00",
+  "updated": "2026-12-03T10:14:33.727463+09:00",
   "date_from": "2026-11-26",
   "date_to": "2026-12-17",
   "match_count": 2159,
@@ -71062,6 +71062,15 @@
           "url": "https://www.video.unext.jp/lp/football_pack",
           "source": "league_guides"
         }
+      ],
+      "highlights": [
+        {
+          "broadcaster": "U-NEXT",
+          "video_id": "hWB7p-151EQ",
+          "url": "https://youtu.be/hWB7p-151EQ",
+          "title": "【鎌田大地が先発出場｜チェルシー v クリスタル・パレス｜ショートハイライト】プレミアリーグ2026/27 第13節",
+          "yt_published": "2026-12-02"
+        }
       ]
     },
     {
@@ -71109,7 +71118,7 @@
       "competition_category": "domestic_cup",
       "competition_flag": "🇩🇪",
       "kickoff_jst": "2026-12-03T04:45:00+09:00",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "stage": "Round of 16",
       "matchday": null,
       "home_id": 19,
@@ -71120,7 +71129,10 @@
       "away_ja": "ドルトムント",
       "away_en": "Dortmund",
       "away_crest": "https://crests.football-data.org/4.png",
-      "score": null,
+      "score": {
+        "home": 5,
+        "away": 2
+      },
       "japanese_players": [
         {
           "name_ja": "堂安律",
@@ -71173,6 +71185,15 @@
           "url": "https://www.video.unext.jp/lp/football_pack",
           "source": "league_guides"
         }
+      ],
+      "highlights": [
+        {
+          "broadcaster": "U-NEXT",
+          "video_id": "ebM0BnyKnJ4",
+          "url": "https://youtu.be/ebM0BnyKnJ4",
+          "title": "【🇯🇵鈴木彩艶が先発出場｜アストン・ヴィラ v エヴァートン｜ショートハイライト】プレミアリーグ2026/27 第13節",
+          "yt_published": "2026-12-03"
+        }
       ]
     },
     {
@@ -71194,7 +71215,7 @@
       "away_en": "Arsenal",
       "away_crest": "https://crests.football-data.org/57.png",
       "score": {
-        "home": 0,
+        "home": 1,
         "away": 1
       },
       "japanese_players": [],
@@ -71204,6 +71225,15 @@
           "label": "U-NEXT サッカーパック",
           "url": "https://www.video.unext.jp/lp/football_pack",
           "source": "league_guides"
+        }
+      ],
+      "highlights": [
+        {
+          "broadcaster": "U-NEXT",
+          "video_id": "1bSmoy0Rhqs",
+          "url": "https://youtu.be/1bSmoy0Rhqs",
+          "title": "【ブレントフォード v アーセナル｜ショートハイライト】プレミアリーグ2026/27 第13節",
+          "yt_published": "2026-12-03"
         }
       ]
     },
@@ -71226,8 +71256,8 @@
       "away_en": "Man United",
       "away_crest": "https://crests.football-data.org/66.png",
       "score": {
-        "home": 1,
-        "away": 0
+        "home": 2,
+        "away": 1
       },
       "japanese_players": [],
       "broadcasters": [
@@ -71297,7 +71327,7 @@
       "away_crest": "https://crests.football-data.org/78.png",
       "score": {
         "home": 2,
-        "away": 0
+        "away": 1
       },
       "japanese_players": [],
       "broadcasters": [
@@ -84787,8 +84817,8 @@
       "_source": "openligadb"
     }
   ],
-  "updated_openligadb": "2026-12-03T07:04:52.913965+09:00",
-  "updated_yt_highlights": "2026-12-03T07:05:23.818471+09:00",
-  "updated_uefa_secondary": "2026-12-03T07:06:01.070295+09:00",
-  "updated_domestic_cups": "2026-12-03T07:06:28.960767+09:00"
+  "updated_openligadb": "2026-12-03T10:17:08.821625+09:00",
+  "updated_yt_highlights": "2026-12-03T10:17:42.995806+09:00",
+  "updated_uefa_secondary": "2026-12-03T10:18:13.356644+09:00",
+  "updated_domestic_cups": "2026-12-03T10:18:30.243131+09:00"
 }
