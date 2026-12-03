@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T20:20:28.450093+09:00",
+  "updated": "2026-12-04T06:26:01.090742+09:00",
   "wikipedia_pages": {
     "64": {
       "title": "2026–27 Liverpool F.C. season",
@@ -682,10 +682,42 @@
           "date": "2026-12-02",
           "team1": "Liverpool",
           "team2": "Sunderland",
-          "score": "",
+          "score": "2–1",
           "round": "13",
-          "goals1": [],
-          "goals2": []
+          "goals1": [
+            {
+              "wiki_target": "Florian Wirtz",
+              "display": "Wirtz",
+              "goals": [
+                {
+                  "minute_raw": "9",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Bradley Barcola",
+              "display": "Barcola",
+              "goals": [
+                {
+                  "minute_raw": "90+5",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Wilson Isidor",
+              "display": "Isidor",
+              "goals": [
+                {
+                  "minute_raw": "33",
+                  "note": ""
+                }
+              ]
+            }
+          ]
         },
         {
           "date": "2026-12-05",
@@ -1325,7 +1357,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:18:27.842149+09:00"
+      "fetched_at": "2026-12-04T06:24:10.598729+09:00"
     },
     "397": {
       "title": "2026–27 Brighton & Hove Albion F.C. season",
@@ -2003,7 +2035,7 @@
           "date": "2026-12-02",
           "team1": "Bournemouth",
           "team2": "Brighton & Hove Albion",
-          "score": "",
+          "score": "0–0",
           "round": "13",
           "goals1": [],
           "goals2": []
@@ -2540,7 +2572,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:18:29.025339+09:00"
+      "fetched_at": "2026-12-04T06:24:11.810125+09:00"
     },
     "354": {
       "title": "2026–27 Crystal Palace F.C. season",
@@ -3369,10 +3401,42 @@
           "date": "2026-12-02",
           "team1": "Chelsea",
           "team2": "Crystal Palace",
-          "score": "",
+          "score": "2–1",
           "round": "13",
-          "goals1": [],
-          "goals2": []
+          "goals1": [
+            {
+              "wiki_target": "Levi Colwill",
+              "display": "Colwill",
+              "goals": [
+                {
+                  "minute_raw": "90+4",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Estêvão Willian",
+              "display": "Estêvão",
+              "goals": [
+                {
+                  "minute_raw": "90+6",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Jean-Philippe Mateta",
+              "display": "Mateta",
+              "goals": [
+                {
+                  "minute_raw": "49",
+                  "note": ""
+                }
+              ]
+            }
+          ]
         },
         {
           "date": "2026-12-05",
@@ -3789,7 +3853,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:18:30.166405+09:00"
+      "fetched_at": "2026-12-04T06:24:12.975904+09:00"
     },
     "341": {
       "title": "2026–27 Leeds United F.C. season",
@@ -4421,9 +4485,30 @@
           "date": "2026-12-02",
           "team1": "Manchester City",
           "team2": "Leeds United",
-          "score": "",
+          "score": "2–0",
           "round": "13",
-          "goals1": [],
+          "goals1": [
+            {
+              "wiki_target": "Enzo Fernández",
+              "display": "Fernández",
+              "goals": [
+                {
+                  "minute_raw": "28",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Erling Haaland",
+              "display": "Haaland",
+              "goals": [
+                {
+                  "minute_raw": "40",
+                  "note": ""
+                }
+              ]
+            }
+          ],
           "goals2": []
         },
         {
@@ -4636,7 +4721,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T02:18:32.316335+09:00"
+      "fetched_at": "2026-12-04T06:24:15.192662+09:00"
     },
     "73": {
       "title": "2025–26 Tottenham Hotspur F.C. season",
@@ -7796,7 +7881,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T02:18:33.466381+09:00"
+      "fetched_at": "2026-12-04T06:24:16.357887+09:00"
     },
     "1076": {
       "title": "2026–27 Coventry City F.C. season",
@@ -8404,7 +8489,7 @@
           "goals2": []
         },
         {
-          "date": "2026-12-26",
+          "date": "2026-12-27",
           "team1": "Coventry City",
           "team2": "Chelsea",
           "score": "",
@@ -8463,6 +8548,141 @@
           "team2": "Leeds United",
           "score": "",
           "round": "23",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2027-02-06",
+          "team1": "Crystal Palace",
+          "team2": "Coventry City",
+          "score": "",
+          "round": "24",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2027-02-10",
+          "team1": "Coventry City",
+          "team2": "Liverpool",
+          "score": "",
+          "round": "25",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2027-02-20",
+          "team1": "Brentford",
+          "team2": "Coventry City",
+          "score": "",
+          "round": "26",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2027-02-27",
+          "team1": "Coventry City",
+          "team2": "Bournemouth",
+          "score": "",
+          "round": "27",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2027-03-03",
+          "team1": "Chelsea",
+          "team2": "Coventry City",
+          "score": "",
+          "round": "28",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2027-03-13",
+          "team1": "Coventry City",
+          "team2": "Manchester City",
+          "score": "",
+          "round": "29",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2027-03-20",
+          "team1": "Brighton & Hove Albion",
+          "team2": "Coventry City",
+          "score": "",
+          "round": "30",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2027-04-10",
+          "team1": "Coventry City",
+          "team2": "Arsenal",
+          "score": "",
+          "round": "31",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2027-04-17",
+          "team1": "Hull City",
+          "team2": "Coventry City",
+          "score": "",
+          "round": "32",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2027-04-24",
+          "team1": "Aston Villa",
+          "team2": "Coventry City",
+          "score": "",
+          "round": "33",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2027-05-01",
+          "team1": "Coventry City",
+          "team2": "Manchester United",
+          "score": "",
+          "round": "34",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2027-05-08",
+          "team1": "Newcastle United",
+          "team2": "Coventry City",
+          "score": "",
+          "round": "35",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2027-05-15",
+          "team1": "Coventry City",
+          "team2": "Tottenham Hotspur",
+          "score": "",
+          "round": "36",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2027-05-23",
+          "team1": "Fulham",
+          "team2": "Coventry City",
+          "score": "",
+          "round": "37",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2027-05-30",
+          "team1": "Coventry City",
+          "team2": "Nottingham Forest",
+          "score": "",
+          "round": "38",
           "goals1": [],
           "goals2": []
         },
@@ -8583,7 +8803,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T02:18:36.162238+09:00"
+      "fetched_at": "2026-12-04T06:24:19.138238+09:00"
     },
     "322": {
       "title": "2026–27 Hull City A.F.C. season",
@@ -9136,10 +9356,32 @@
           "date": "2026-12-02",
           "team1": "Hull City",
           "team2": "Nottingham Forest",
-          "score": "",
+          "score": "1–1",
           "round": "13",
-          "goals1": [],
-          "goals2": []
+          "goals1": [
+            {
+              "wiki_target": "Oli McBurnie",
+              "display": "McBurnie",
+              "goals": [
+                {
+                  "minute_raw": "45+10",
+                  "note": "pen."
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Ryan Yates",
+              "display": "Yates",
+              "goals": [
+                {
+                  "minute_raw": "43",
+                  "note": ""
+                }
+              ]
+            }
+          ]
         },
         {
           "date": "2026-12-05",
@@ -9418,7 +9660,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:19:16.712532+09:00"
+      "fetched_at": "2026-12-04T06:25:00.699618+09:00"
     },
     "59": {
       "title": "2026–27 Blackburn Rovers F.C. season",
@@ -10468,7 +10710,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T02:18:39.966233+09:00"
+      "fetched_at": "2026-12-04T06:24:23.066451+09:00"
     },
     "69": {
       "title": "2026–27 Queens Park Rangers F.C. season",
@@ -11628,7 +11870,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T02:18:41.144511+09:00"
+      "fetched_at": "2026-12-04T06:24:24.230597+09:00"
     },
     "70": {
       "title": "2025–26 Stoke City F.C. season",
@@ -12905,7 +13147,7 @@
           "_wikitable": true
         }
       ],
-      "fetched_at": "2026-12-03T02:18:43.844818+09:00"
+      "fetched_at": "2026-12-04T06:24:26.924873+09:00"
     },
     "5533": {
       "title": null,
@@ -13572,10 +13814,51 @@
           "date": "2026-12-02",
           "team1": "Real Sociedad",
           "team2": "Real Madrid",
-          "score": "",
+          "score": "0–4",
           "round": "23",
           "goals1": [],
-          "goals2": []
+          "goals2": [
+            {
+              "wiki_target": "Eduardo Camavinga",
+              "display": "Camavinga",
+              "goals": [
+                {
+                  "minute_raw": "51",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Antonio Rüdiger",
+              "display": "Rüdiger",
+              "goals": [
+                {
+                  "minute_raw": "65",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Arda Güler",
+              "display": "Güler",
+              "goals": [
+                {
+                  "minute_raw": "71",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Vinícius Júnior",
+              "display": "Vinícius",
+              "goals": [
+                {
+                  "minute_raw": "76",
+                  "note": ""
+                }
+              ]
+            }
+          ]
         },
         {
           "date": "2026-12-05",
@@ -14023,7 +14306,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:18:44.474737+09:00"
+      "fetched_at": "2026-12-04T06:24:27.574290+09:00"
     },
     "89": {
       "title": null,
@@ -15427,7 +15710,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:18:46.689421+09:00"
+      "fetched_at": "2026-12-04T06:24:29.869444+09:00"
     },
     "19": {
       "title": "2026–27 Eintracht Frankfurt season",
@@ -16500,13 +16783,73 @@
           "date": "2026-12-02",
           "team1": "Eintracht Frankfurt",
           "team2": "Borussia Dortmund",
-          "score": "",
+          "score": "5–2",
           "round": "[[2026–27 DFB-Pokal#Round of 16|Round of 16]]",
-          "goals1": [],
-          "goals2": []
+          "goals1": [
+            {
+              "wiki_target": "Jonathan Burkardt",
+              "display": "Burkardt",
+              "goals": [
+                {
+                  "minute_raw": "16",
+                  "note": "pen."
+                }
+              ]
+            },
+            {
+              "wiki_target": "Younes Ebnoutalib",
+              "display": "Ebnoutalib",
+              "goals": [
+                {
+                  "minute_raw": "67",
+                  "note": ""
+                },
+                {
+                  "minute_raw": "81",
+                  "note": ""
+                },
+                {
+                  "minute_raw": "90+4",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Farès Chaïbi",
+              "display": "Chaibi",
+              "goals": [
+                {
+                  "minute_raw": "90+2",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Fábio Silva (footballer, born 2002)",
+              "display": "Silva",
+              "goals": [
+                {
+                  "minute_raw": "52",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Felix Nmecha",
+              "display": "Nmecha",
+              "goals": [
+                {
+                  "minute_raw": "86",
+                  "note": ""
+                }
+              ]
+            }
+          ]
         }
       ],
-      "fetched_at": "2026-12-03T02:18:47.325292+09:00"
+      "fetched_at": "2026-12-04T06:24:30.502107+09:00"
     },
     "17": {
       "title": "2026–27 SC Freiburg season",
@@ -17033,9 +17376,164 @@
               ]
             }
           ]
+        },
+        {
+          "date": "2026-08-23",
+          "team1": "Fortuna Düsseldorf",
+          "team2": "SC Freiburg",
+          "score": "1–5",
+          "round": "[[2026–27 DFB-Pokal#First round|First round]]",
+          "goals1": [
+            {
+              "wiki_target": "Fabian Schleusener",
+              "display": "Schleusener",
+              "goals": [
+                {
+                  "minute_raw": "76",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Lucas Höler",
+              "display": "Höler",
+              "goals": [
+                {
+                  "minute_raw": "18",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Igor Matanović",
+              "display": "Matanović",
+              "goals": [
+                {
+                  "minute_raw": "71",
+                  "note": ""
+                },
+                {
+                  "minute_raw": "90+4",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Lukas Kübler",
+              "display": "Kübler",
+              "goals": [
+                {
+                  "minute_raw": "74",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Jordy Makengo",
+              "display": "Makengo",
+              "goals": [
+                {
+                  "minute_raw": "80",
+                  "note": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-10-28",
+          "team1": "SC Freiburg",
+          "team2": "VfL Wolfsburg",
+          "score": "3–2",
+          "round": "[[2026–27 DFB-Pokal#FSecond round|Second round]]",
+          "goals1": [
+            {
+              "wiki_target": "Igor Matanović",
+              "display": "Matanović",
+              "goals": [
+                {
+                  "minute_raw": "6",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Keisuke Gotō",
+              "display": "Gotō",
+              "goals": [
+                {
+                  "minute_raw": "75",
+                  "note": ""
+                },
+                {
+                  "minute_raw": "90+2",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Kento Shiogai",
+              "display": "Shiogai",
+              "goals": [
+                {
+                  "minute_raw": "8",
+                  "note": ""
+                },
+                {
+                  "minute_raw": "43",
+                  "note": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "team1": "1. FC Kaiserslautern",
+          "team2": "SC Freiburg",
+          "score": "1–2",
+          "round": "[[2026–27 DFB-Pokal#Round of 16|Round of 16]]",
+          "goals1": [
+            {
+              "wiki_target": "Ibrahim Kanaté",
+              "display": "Kanaté",
+              "goals": [
+                {
+                  "minute_raw": "54",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Yuito Suzuki",
+              "display": "Suzuki",
+              "goals": [
+                {
+                  "minute_raw": "42",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Igor Matanović",
+              "display": "Matanović",
+              "goals": [
+                {
+                  "minute_raw": "71",
+                  "note": ""
+                }
+              ]
+            }
+          ]
         }
       ],
-      "fetched_at": "2026-12-03T02:18:47.969620+09:00"
+      "fetched_at": "2026-12-04T06:24:31.127375+09:00"
     },
     "15": {
       "title": "2026–27 1. FSV Mainz 05 season",
@@ -17710,7 +18208,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:18:50.156022+09:00"
+      "fetched_at": "2026-12-04T06:24:33.330655+09:00"
     },
     "12": {
       "title": "2025–26 SV Werder Bremen season",
@@ -19594,7 +20092,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T02:18:52.438097+09:00"
+      "fetched_at": "2026-12-04T06:24:35.671683+09:00"
     },
     "11": {
       "title": "2025–26 VfL Wolfsburg season",
@@ -24485,7 +24983,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:18:54.604478+09:00"
+      "fetched_at": "2026-12-04T06:24:38.017544+09:00"
     },
     "112": {
       "title": null,
@@ -25416,7 +25914,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:18:58.015549+09:00"
+      "fetched_at": "2026-12-04T06:24:41.456105+09:00"
     },
     "533": {
       "title": "2026–27 Le Havre AC season",
@@ -25787,7 +26285,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:19:00.163405+09:00"
+      "fetched_at": "2026-12-04T06:24:43.693923+09:00"
     },
     "678": {
       "title": "2025–26 AFC Ajax season",
@@ -29238,12 +29736,12 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:19:03.697471+09:00"
+      "fetched_at": "2026-12-04T06:24:47.230901+09:00"
     },
     "682": {
       "title": null,
       "boxes": [],
-      "fetched_at": "2026-12-03T20:19:04.927568+09:00"
+      "fetched_at": "2026-12-04T06:24:51.098992+09:00"
     },
     "1915": {
       "title": null,
@@ -29252,7 +29750,7 @@
     "6806": {
       "title": null,
       "boxes": [],
-      "fetched_at": "2026-12-03T20:19:09.855777+09:00"
+      "fetched_at": "2026-12-04T06:24:56.211683+09:00"
     },
     "498": {
       "title": "2025–26 Sporting CP season",
@@ -32328,12 +32826,12 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T02:18:37.308543+09:00"
+      "fetched_at": "2026-12-04T06:24:20.287302+09:00"
     },
     "674": {
       "title": null,
       "boxes": [],
-      "fetched_at": "2026-12-03T20:19:08.136539+09:00"
+      "fetched_at": "2026-12-04T06:24:54.433450+09:00"
     },
     "95": {
       "title": "2026–27 Valencia CF season",
@@ -33053,7 +33551,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:19:18.516623+09:00"
+      "fetched_at": "2026-12-04T06:25:02.967146+09:00"
     },
     "6": {
       "title": "2026–27 FC Schalke 04 season",
@@ -33988,12 +34486,12 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:19:19.200380+09:00"
+      "fetched_at": "2026-12-04T06:25:03.638978+09:00"
     },
     "712": {
       "title": null,
       "boxes": [],
-      "fetched_at": "2026-12-03T20:19:11.485622+09:00"
+      "fetched_at": "2026-12-04T06:25:06.095626+09:00"
     },
     "58": {
       "title": "2026–27 Aston Villa F.C. season",
@@ -34869,10 +35367,42 @@
           "date": "2026-12-02",
           "team1": "Aston Villa",
           "team2": "Everton",
-          "score": "",
+          "score": "2–1",
           "round": "13",
-          "goals1": [],
-          "goals2": []
+          "goals1": [
+            {
+              "wiki_target": "João Gomes (footballer, born 2001)",
+              "display": "João Gomes",
+              "goals": [
+                {
+                  "minute_raw": "60",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Brian Madjo",
+              "display": "Madjo",
+              "goals": [
+                {
+                  "minute_raw": "75",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Jake O'Brien (footballer)",
+              "display": "O'Brien",
+              "goals": [
+                {
+                  "minute_raw": "7",
+                  "note": ""
+                }
+              ]
+            }
+          ]
         },
         {
           "date": "2026-12-05",
@@ -35467,7 +35997,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:18:55.779948+09:00"
+      "fetched_at": "2026-12-04T06:24:39.204264+09:00"
     },
     "349": {
       "title": "2026–27 Ipswich Town F.C. season",
@@ -36578,12 +37108,12 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-03T02:19:17.891610+09:00"
+      "fetched_at": "2026-12-04T06:25:02.007815+09:00"
     },
     "104": {
       "title": null,
       "boxes": [],
-      "fetched_at": "2026-12-03T20:19:01.745188+09:00"
+      "fetched_at": "2026-12-04T06:24:35.514335+09:00"
     },
     "523": {
       "title": "2026–27 Olympique Lyonnais season",
@@ -37842,7 +38372,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:19:00.824878+09:00"
+      "fetched_at": "2026-12-04T06:24:44.349986+09:00"
     },
     "521": {
       "title": "2026–27 Lille OSC season",
@@ -38659,7 +39189,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:19:03.018976+09:00"
+      "fetched_at": "2026-12-04T06:24:46.582604+09:00"
     },
     "60": {
       "title": "2026–27 Bolton Wanderers F.C. season",
@@ -40041,7 +40571,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:19:14.567997+09:00"
+      "fetched_at": "2026-12-04T06:24:58.504481+09:00"
     },
     "328": {
       "title": "2026–27 Burnley F.C. season",
@@ -41156,7 +41686,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-03T02:19:22.043049+09:00"
+      "fetched_at": "2026-12-04T06:25:06.751860+09:00"
     }
   },
   "events": {
@@ -52149,6 +52679,16 @@
       },
       {
         "type": "goal",
+        "player_ja": "Santos Daiber",
+        "player_en": "Santos Daiber",
+        "is_japanese": false,
+        "minute": 93,
+        "minute_raw": "90+3",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
         "player_ja": "Żukowski",
         "player_en": "Żukowski",
         "is_japanese": false,
@@ -55913,12 +56453,188 @@
         "side": "away"
       }
     ],
-    "564855": [],
-    "560663": [],
-    "560664": [],
-    "560665": [],
-    "560669": [],
-    "560666": [],
+    "564855": [
+      {
+        "type": "goal",
+        "player_ja": "Camavinga",
+        "player_en": "Camavinga",
+        "is_japanese": false,
+        "minute": 51,
+        "minute_raw": "51",
+        "note": "",
+        "side": "away"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Rüdiger",
+        "player_en": "Rüdiger",
+        "is_japanese": false,
+        "minute": 65,
+        "minute_raw": "65",
+        "note": "",
+        "side": "away"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Güler",
+        "player_en": "Güler",
+        "is_japanese": false,
+        "minute": 71,
+        "minute_raw": "71",
+        "note": "",
+        "side": "away"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Vinícius",
+        "player_en": "Vinícius",
+        "is_japanese": false,
+        "minute": 76,
+        "minute_raw": "76",
+        "note": "",
+        "side": "away"
+      }
+    ],
+    "560663": [
+      {
+        "type": "goal",
+        "player_ja": "Wirtz",
+        "player_en": "Wirtz",
+        "is_japanese": false,
+        "minute": 9,
+        "minute_raw": "9",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Barcola",
+        "player_en": "Barcola",
+        "is_japanese": false,
+        "minute": 95,
+        "minute_raw": "90+5",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Isidor",
+        "player_en": "Isidor",
+        "is_japanese": false,
+        "minute": 33,
+        "minute_raw": "33",
+        "note": "",
+        "side": "away"
+      }
+    ],
+    "560664": [
+      {
+        "type": "goal",
+        "player_ja": "McBurnie",
+        "player_en": "McBurnie",
+        "is_japanese": false,
+        "minute": 55,
+        "minute_raw": "45+10",
+        "note": "pen.",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Yates",
+        "player_en": "Yates",
+        "is_japanese": false,
+        "minute": 43,
+        "minute_raw": "43",
+        "note": "",
+        "side": "away"
+      }
+    ],
+    "560665": [
+      {
+        "type": "goal",
+        "player_ja": "Colwill",
+        "player_en": "Colwill",
+        "is_japanese": false,
+        "minute": 94,
+        "minute_raw": "90+4",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Estêvão",
+        "player_en": "Estêvão",
+        "is_japanese": false,
+        "minute": 96,
+        "minute_raw": "90+6",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Mateta",
+        "player_en": "Mateta",
+        "is_japanese": false,
+        "minute": 49,
+        "minute_raw": "49",
+        "note": "",
+        "side": "away"
+      }
+    ],
+    "560669": [
+      {
+        "type": "goal",
+        "player_ja": "Fernández",
+        "player_en": "Fernández",
+        "is_japanese": false,
+        "minute": 28,
+        "minute_raw": "28",
+        "note": "",
+        "side": "away"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Haaland",
+        "player_en": "Haaland",
+        "is_japanese": false,
+        "minute": 40,
+        "minute_raw": "40",
+        "note": "",
+        "side": "away"
+      }
+    ],
+    "560666": [
+      {
+        "type": "goal",
+        "player_ja": "João Gomes",
+        "player_en": "João Gomes",
+        "is_japanese": false,
+        "minute": 60,
+        "minute_raw": "60",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Madjo",
+        "player_en": "Madjo",
+        "is_japanese": false,
+        "minute": 75,
+        "minute_raw": "75",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "O'Brien",
+        "player_en": "O'Brien",
+        "is_japanese": false,
+        "minute": 7,
+        "minute_raw": "7",
+        "note": "",
+        "side": "away"
+      }
+    ],
     "560671": [],
     "CUP_DFB_2026-12-02_FCKais_SCFrei": [
       {
