@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T20:22:42.525246+09:00",
+  "updated": "2026-12-06T02:59:18.181417+09:00",
   "wikipedia_pages": {
     "64": {
       "title": "2026–27 Liverpool F.C. season",
@@ -723,9 +723,40 @@
           "date": "2026-12-05",
           "team1": "Chelsea",
           "team2": "Liverpool",
-          "score": "",
+          "score": "3–0",
           "round": "[[Chelsea F.C.–Liverpool F.C. rivalry|14]]",
-          "goals1": [],
+          "goals1": [
+            {
+              "wiki_target": "Moisés Caicedo",
+              "display": "Caicedo",
+              "goals": [
+                {
+                  "minute_raw": "17",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Emmanuel Emegha",
+              "display": "Emegha",
+              "goals": [
+                {
+                  "minute_raw": "82",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Estêvão Willian",
+              "display": "Estêvão",
+              "goals": [
+                {
+                  "minute_raw": "87",
+                  "note": ""
+                }
+              ]
+            }
+          ],
           "goals2": []
         },
         {
@@ -1357,7 +1388,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:55:27.012932+09:00"
+      "fetched_at": "2026-12-06T02:57:07.449179+09:00"
     },
     "397": {
       "title": "2026–27 Brighton & Hove Albion F.C. season",
@@ -2572,7 +2603,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:55:28.464958+09:00"
+      "fetched_at": "2026-12-06T02:57:08.625289+09:00"
     },
     "354": {
       "title": "2026–27 Crystal Palace F.C. season",
@@ -3442,10 +3473,66 @@
           "date": "2026-12-05",
           "team1": "Aston Villa",
           "team2": "Crystal Palace",
-          "score": "",
+          "score": "3–3",
           "round": "14",
-          "goals1": [],
-          "goals2": []
+          "goals1": [
+            {
+              "wiki_target": "Alysson (footballer, born 2006)",
+              "display": "Alysson",
+              "goals": [
+                {
+                  "minute_raw": "79",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Brian Madjo",
+              "display": "Madjo",
+              "goals": [
+                {
+                  "minute_raw": "84",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Ibrahim Mbaye",
+              "display": "Mbaye",
+              "goals": [
+                {
+                  "minute_raw": "90+5",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Jean-Philippe Mateta",
+              "display": "Mateta",
+              "goals": [
+                {
+                  "minute_raw": "13",
+                  "note": ""
+                },
+                {
+                  "minute_raw": "42",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Yeremy Pino",
+              "display": "Pino",
+              "goals": [
+                {
+                  "minute_raw": "35",
+                  "note": ""
+                }
+              ]
+            }
+          ]
         },
         {
           "date": "2026-12-13",
@@ -3796,7 +3883,7 @@
               "display": "Mateta",
               "goals": [
                 {
-                  "minute_raw": "72",
+                  "minute_raw": "73",
                   "note": "pen."
                 }
               ]
@@ -3806,7 +3893,7 @@
               "display": "McNeil",
               "goals": [
                 {
-                  "minute_raw": "81",
+                  "minute_raw": "82",
                   "note": ""
                 }
               ]
@@ -3853,7 +3940,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:55:29.872582+09:00"
+      "fetched_at": "2026-12-06T02:57:09.761967+09:00"
     },
     "341": {
       "title": "2026–27 Leeds United F.C. season",
@@ -4515,10 +4602,36 @@
           "date": "2026-12-05",
           "team1": "Leeds United",
           "team2": "Ipswich Town",
-          "score": "",
+          "score": "2–1",
           "round": "14",
-          "goals1": [],
-          "goals2": []
+          "goals1": [
+            {
+              "wiki_target": "Dominic Calvert-Lewin",
+              "display": "Calvert-Lewin",
+              "goals": [
+                {
+                  "minute_raw": "4",
+                  "note": ""
+                },
+                {
+                  "minute_raw": "90+1",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Florentino Luís",
+              "display": "Florentino",
+              "goals": [
+                {
+                  "minute_raw": "68",
+                  "note": ""
+                }
+              ]
+            }
+          ]
         },
         {
           "date": "2026-12-12",
@@ -4721,7 +4834,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-05T02:55:32.390205+09:00"
+      "fetched_at": "2026-12-06T02:57:11.923091+09:00"
     },
     "73": {
       "title": "2025–26 Tottenham Hotspur F.C. season",
@@ -7655,10 +7768,62 @@
           "date": "2026-12-05",
           "team1": "Wolverhampton Wanderers",
           "team2": "Southampton",
-          "score": "",
+          "score": "4–1",
           "round": "19",
-          "goals1": [],
-          "goals2": []
+          "goals1": [
+            {
+              "wiki_target": "Jack Stephens (footballer)",
+              "display": "Stephens",
+              "goals": [
+                {
+                  "minute_raw": "15",
+                  "note": "o.g."
+                }
+              ]
+            },
+            {
+              "wiki_target": "Mateus Mané",
+              "display": "Mané",
+              "goals": [
+                {
+                  "minute_raw": "24",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Adam Armstrong (footballer)",
+              "display": "Armstrong",
+              "goals": [
+                {
+                  "minute_raw": "46",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Fer López",
+              "display": "López",
+              "goals": [
+                {
+                  "minute_raw": "54",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Finn Azaz",
+              "display": "Azaz",
+              "goals": [
+                {
+                  "minute_raw": "90",
+                  "note": ""
+                }
+              ]
+            }
+          ]
         },
         {
           "date": "2026-12-09",
@@ -7881,7 +8046,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-05T02:55:33.791390+09:00"
+      "fetched_at": "2026-12-06T02:57:14.593839+09:00"
     },
     "1076": {
       "title": "2026–27 Coventry City F.C. season",
@@ -8803,7 +8968,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-05T02:55:36.956607+09:00"
+      "fetched_at": "2026-12-06T02:57:17.285748+09:00"
     },
     "322": {
       "title": "2026–27 Hull City A.F.C. season",
@@ -9387,10 +9552,31 @@
           "date": "2026-12-05",
           "team1": "Bournemouth",
           "team2": "Hull City",
-          "score": "",
+          "score": "0–2",
           "round": "14",
           "goals1": [],
-          "goals2": []
+          "goals2": [
+            {
+              "wiki_target": "Lucas Gourna-Douath",
+              "display": "Gourna-Douath",
+              "goals": [
+                {
+                  "minute_raw": "29",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Mohamed Belloumi",
+              "display": "Belloumi",
+              "goals": [
+                {
+                  "minute_raw": "67",
+                  "note": ""
+                }
+              ]
+            }
+          ]
         },
         {
           "date": "2026-12-14",
@@ -9660,7 +9846,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:56:24.428364+09:00"
+      "fetched_at": "2026-12-06T02:58:00.763226+09:00"
     },
     "59": {
       "title": "2026–27 Blackburn Rovers F.C. season",
@@ -10710,7 +10896,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-05T02:55:41.402937+09:00"
+      "fetched_at": "2026-12-06T02:57:22.903100+09:00"
     },
     "69": {
       "title": "2026–27 Queens Park Rangers F.C. season",
@@ -11870,7 +12056,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-05T02:55:42.739861+09:00"
+      "fetched_at": "2026-12-06T02:57:24.064601+09:00"
     },
     "70": {
       "title": "2025–26 Stoke City F.C. season",
@@ -12972,7 +13158,28 @@
           "team2": "Bolton Wanderers",
           "score": "",
           "round": "",
-          "goals1": [],
+          "goals1": [
+            {
+              "wiki_target": "Christoph Klarer",
+              "display": "Klarer",
+              "goals": [
+                {
+                  "minute_raw": "8",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "August Priske",
+              "display": "Priske",
+              "goals": [
+                {
+                  "minute_raw": "56",
+                  "note": ""
+                }
+              ]
+            }
+          ],
           "goals2": [],
           "_wikitable": true
         },
@@ -13147,7 +13354,7 @@
           "_wikitable": true
         }
       ],
-      "fetched_at": "2026-12-05T02:55:45.838222+09:00"
+      "fetched_at": "2026-12-06T02:57:26.729785+09:00"
     },
     "5533": {
       "title": null,
@@ -14068,15 +14275,6 @@
           "goals2": []
         },
         {
-          "date": "2027-02-02",
-          "team1": "",
-          "team2": "",
-          "score": "",
-          "round": "",
-          "goals1": [],
-          "goals2": []
-        },
-        {
           "date": "2026-09-17",
           "team1": "Real Sociedad",
           "team2": "Bournemouth",
@@ -14306,7 +14504,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:55:46.635206+09:00"
+      "fetched_at": "2026-12-06T02:57:27.376884+09:00"
     },
     "89": {
       "title": null,
@@ -15133,9 +15331,20 @@
           "date": "2026-12-04",
           "team1": "Bayern Munich",
           "team2": "SC Paderborn",
-          "score": "",
+          "score": "1–0",
           "round": "12",
-          "goals1": [],
+          "goals1": [
+            {
+              "wiki_target": "Michael Olise",
+              "display": "Olise",
+              "goals": [
+                {
+                  "minute_raw": "11",
+                  "note": ""
+                }
+              ]
+            }
+          ],
           "goals2": []
         },
         {
@@ -15710,7 +15919,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:55:49.195903+09:00"
+      "fetched_at": "2026-12-06T02:57:29.576807+09:00"
     },
     "19": {
       "title": "2026–27 Eintracht Frankfurt season",
@@ -16849,7 +17058,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-05T02:55:50.021713+09:00"
+      "fetched_at": "2026-12-06T02:57:30.204109+09:00"
     },
     "17": {
       "title": "2026–27 SC Freiburg season",
@@ -16924,6 +17133,14 @@
                 {
                   "minute_raw": "29",
                   "note": ""
+                },
+                {
+                  "minute_raw": "48",
+                  "note": ""
+                },
+                {
+                  "minute_raw": "55",
+                  "note": ""
                 }
               ]
             },
@@ -16933,26 +17150,6 @@
               "goals": [
                 {
                   "minute_raw": "45",
-                  "note": ""
-                }
-              ]
-            },
-            {
-              "wiki_target": "Yuito Suzuki",
-              "display": "Suzuki",
-              "goals": [
-                {
-                  "minute_raw": "48",
-                  "note": ""
-                }
-              ]
-            },
-            {
-              "wiki_target": "Yuito Suzuki",
-              "display": "Suzuki",
-              "goals": [
-                {
-                  "minute_raw": "55",
                   "note": ""
                 }
               ]
@@ -17005,6 +17202,10 @@
                 {
                   "minute_raw": "23",
                   "note": ""
+                },
+                {
+                  "minute_raw": "79",
+                  "note": ""
                 }
               ]
             },
@@ -17015,25 +17216,9 @@
                 {
                   "minute_raw": "29",
                   "note": ""
-                }
-              ]
-            },
-            {
-              "wiki_target": "Igor Matanović",
-              "display": "Matanović",
-              "goals": [
+                },
                 {
                   "minute_raw": "77",
-                  "note": ""
-                }
-              ]
-            },
-            {
-              "wiki_target": "Yannik Engelhardt",
-              "display": "Engelhardt",
-              "goals": [
-                {
-                  "minute_raw": "79",
                   "note": ""
                 }
               ]
@@ -17378,6 +17563,37 @@
           ]
         },
         {
+          "date": "2026-12-05",
+          "team1": "SC Freiburg",
+          "team2": "TSG Hoffenheim",
+          "score": "1–1",
+          "round": "12",
+          "goals1": [
+            {
+              "wiki_target": "Vincenzo Grifo",
+              "display": "Grifo",
+              "goals": [
+                {
+                  "minute_raw": "26",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Adam Daghim",
+              "display": "Daghim",
+              "goals": [
+                {
+                  "minute_raw": "37",
+                  "note": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
           "date": "2026-08-23",
           "team1": "Fortuna Düsseldorf",
           "team2": "SC Freiburg",
@@ -17533,7 +17749,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-05T02:55:50.716360+09:00"
+      "fetched_at": "2026-12-06T02:57:30.823813+09:00"
     },
     "15": {
       "title": "2026–27 1. FSV Mainz 05 season",
@@ -18066,6 +18282,57 @@
           ]
         },
         {
+          "date": "2026-12-05",
+          "team1": "RB Leipzig",
+          "team2": "Mainz 05",
+          "score": "1–3",
+          "round": "12",
+          "goals1": [
+            {
+              "wiki_target": "Rocco Reitz",
+              "display": "Reitz",
+              "goals": [
+                {
+                  "minute_raw": "10",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Phillip Tietz",
+              "display": "Tietz",
+              "goals": [
+                {
+                  "minute_raw": "3",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Lee Jae-sung",
+              "display": "Lee Jae-sung",
+              "goals": [
+                {
+                  "minute_raw": "82",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Max Finkgräfe",
+              "display": "Finkgräfe",
+              "goals": [
+                {
+                  "minute_raw": "85",
+                  "note": "o.g."
+                }
+              ]
+            }
+          ]
+        },
+        {
           "date": "2026-12-19",
           "team1": "Mainz 05",
           "team2": "1. FC Köln",
@@ -18208,7 +18475,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:55:53.241721+09:00"
+      "fetched_at": "2026-12-06T02:57:32.987089+09:00"
     },
     "12": {
       "title": "2025–26 SV Werder Bremen season",
@@ -19763,10 +20030,40 @@
           "date": "2026-12-05",
           "team1": "Bayer Leverkusen",
           "team2": "Borussia Mönchengladbach",
-          "score": "",
+          "score": "3–1",
           "round": "12",
-          "goals1": [],
-          "goals2": []
+          "goals1": [
+            {
+              "wiki_target": "Patrik Schick",
+              "display": "Schick",
+              "goals": [
+                {
+                  "minute_raw": "80",
+                  "note": "pen."
+                },
+                {
+                  "minute_raw": "89",
+                  "note": ""
+                },
+                {
+                  "minute_raw": "90+6",
+                  "note": "pen."
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Wael Mohya",
+              "display": "Mohya",
+              "goals": [
+                {
+                  "minute_raw": "4",
+                  "note": ""
+                }
+              ]
+            }
+          ]
         },
         {
           "date": "2026-12-12",
@@ -20092,7 +20389,7 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-05T02:55:55.977866+09:00"
+      "fetched_at": "2026-12-06T02:57:35.318257+09:00"
     },
     "11": {
       "title": "2025–26 VfL Wolfsburg season",
@@ -24707,6 +25004,37 @@
           ]
         },
         {
+          "date": "2026-12-05",
+          "team1": "SC Freiburg",
+          "team2": "TSG Hoffenheim",
+          "score": "1–1",
+          "round": "12",
+          "goals1": [
+            {
+              "wiki_target": "Vincenzo Grifo",
+              "display": "Grifo",
+              "goals": [
+                {
+                  "minute_raw": "26",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Adam Daghim",
+              "display": "Daghim",
+              "goals": [
+                {
+                  "minute_raw": "37",
+                  "note": ""
+                }
+              ]
+            }
+          ]
+        },
+        {
           "date": "2027-05-22",
           "team1": "RB Leipzig",
           "team2": "TSG Hoffenheim",
@@ -24983,7 +25311,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:55:58.523380+09:00"
+      "fetched_at": "2026-12-06T02:57:37.492377+09:00"
     },
     "112": {
       "title": null,
@@ -25914,7 +26242,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:56:02.479591+09:00"
+      "fetched_at": "2026-12-06T02:57:40.901769+09:00"
     },
     "533": {
       "title": "2026–27 Le Havre AC season",
@@ -26285,7 +26613,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:56:04.965202+09:00"
+      "fetched_at": "2026-12-06T02:57:43.129837+09:00"
     },
     "678": {
       "title": "2025–26 AFC Ajax season",
@@ -29494,6 +29822,33 @@
           ]
         },
         {
+          "date": "2026-12-05",
+          "team1": "Willem II",
+          "team2": "Feyenoord",
+          "score": "",
+          "round": "15",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2026-12-13",
+          "team1": "FC Groningen",
+          "team2": "Feyenoord",
+          "score": "",
+          "round": "16",
+          "goals1": [],
+          "goals2": []
+        },
+        {
+          "date": "2026-12-20",
+          "team1": "Feyenoord",
+          "team2": "FC Twente",
+          "score": "",
+          "round": "17",
+          "goals1": [],
+          "goals2": []
+        },
+        {
           "date": "2027-12-16",
           "team1": "GVVV",
           "team2": "Feyenoord",
@@ -29736,12 +30091,12 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:56:09.048729+09:00"
+      "fetched_at": "2026-12-06T02:57:47.665145+09:00"
     },
     "682": {
       "title": null,
       "boxes": [],
-      "fetched_at": "2026-12-05T20:21:38.215787+09:00"
+      "fetched_at": "2026-12-06T02:57:51.340274+09:00"
     },
     "1915": {
       "title": null,
@@ -29750,7 +30105,7 @@
     "6806": {
       "title": null,
       "boxes": [],
-      "fetched_at": "2026-12-05T20:21:43.719220+09:00"
+      "fetched_at": "2026-12-06T02:57:56.281341+09:00"
     },
     "498": {
       "title": "2025–26 Sporting CP season",
@@ -32826,12 +33181,12 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-05T02:55:38.336886+09:00"
+      "fetched_at": "2026-12-06T02:57:20.135417+09:00"
     },
     "674": {
       "title": null,
       "boxes": [],
-      "fetched_at": "2026-12-05T20:21:41.818335+09:00"
+      "fetched_at": "2026-12-06T02:57:54.610070+09:00"
     },
     "95": {
       "title": "2026–27 Valencia CF season",
@@ -33551,7 +33906,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:56:26.604515+09:00"
+      "fetched_at": "2026-12-06T02:58:02.640837+09:00"
     },
     "6": {
       "title": "2026–27 FC Schalke 04 season",
@@ -34486,12 +34841,12 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:56:27.409486+09:00"
+      "fetched_at": "2026-12-06T02:58:03.279085+09:00"
     },
     "712": {
       "title": null,
       "boxes": [],
-      "fetched_at": "2026-12-05T20:21:45.586169+09:00"
+      "fetched_at": "2026-12-06T02:58:05.547074+09:00"
     },
     "58": {
       "title": "2026–27 Aston Villa F.C. season",
@@ -35408,10 +35763,66 @@
           "date": "2026-12-05",
           "team1": "Aston Villa",
           "team2": "Crystal Palace",
-          "score": "",
+          "score": "3–3",
           "round": "14",
-          "goals1": [],
-          "goals2": []
+          "goals1": [
+            {
+              "wiki_target": "Alysson (footballer, born 2006)",
+              "display": "Alysson",
+              "goals": [
+                {
+                  "minute_raw": "79",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Brian Madjo",
+              "display": "Madjo",
+              "goals": [
+                {
+                  "minute_raw": "84",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Ibrahim Mbaye",
+              "display": "Mbaye",
+              "goals": [
+                {
+                  "minute_raw": "90+5",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Jean-Philippe Mateta",
+              "display": "Mateta",
+              "goals": [
+                {
+                  "minute_raw": "13",
+                  "note": ""
+                },
+                {
+                  "minute_raw": "42",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Yeremy Pino",
+              "display": "Pino",
+              "goals": [
+                {
+                  "minute_raw": "35",
+                  "note": ""
+                }
+              ]
+            }
+          ]
         },
         {
           "date": "2026-12-13",
@@ -35997,7 +36408,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:55:59.917233+09:00"
+      "fetched_at": "2026-12-06T02:57:38.679059+09:00"
     },
     "349": {
       "title": "2026–27 Ipswich Town F.C. season",
@@ -36776,10 +37187,36 @@
           "date": "2026-12-05",
           "team1": "Leeds United",
           "team2": "Ipswich Town",
-          "score": "",
+          "score": "2–1",
           "round": "14",
-          "goals1": [],
-          "goals2": []
+          "goals1": [
+            {
+              "wiki_target": "Dominic Calvert-Lewin",
+              "display": "Calvert-Lewin",
+              "goals": [
+                {
+                  "minute_raw": "4",
+                  "note": ""
+                },
+                {
+                  "minute_raw": "90+1",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Florentino Luís",
+              "display": "Florentino",
+              "goals": [
+                {
+                  "minute_raw": "68",
+                  "note": ""
+                }
+              ]
+            }
+          ]
         },
         {
           "date": "2026-12-12",
@@ -37108,12 +37545,12 @@
           ]
         }
       ],
-      "fetched_at": "2026-12-05T02:56:25.876227+09:00"
+      "fetched_at": "2026-12-06T02:58:02.016939+09:00"
     },
     "104": {
       "title": null,
       "boxes": [],
-      "fetched_at": "2026-12-05T20:21:34.630883+09:00"
+      "fetched_at": "2026-12-06T02:57:35.178333+09:00"
     },
     "523": {
       "title": "2026–27 Olympique Lyonnais season",
@@ -38372,7 +38809,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:56:05.785219+09:00"
+      "fetched_at": "2026-12-06T02:57:43.800825+09:00"
     },
     "521": {
       "title": "2026–27 Lille OSC season",
@@ -39189,7 +39626,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:56:08.256708+09:00"
+      "fetched_at": "2026-12-06T02:57:46.021636+09:00"
     },
     "60": {
       "title": "2026–27 Bolton Wanderers F.C. season",
@@ -40302,10 +40739,52 @@
           "date": "2026-12-05",
           "team1": "Bolton Wanderers",
           "team2": "Blackburn Rovers",
-          "score": "",
+          "score": "3–1",
           "round": "19",
-          "goals1": [],
-          "goals2": []
+          "goals1": [
+            {
+              "wiki_target": "Rúben Rodrigues (footballer, born 1996)",
+              "display": "Rodrigues",
+              "goals": [
+                {
+                  "minute_raw": "28",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Samuel Iling-Junior",
+              "display": "Iling-Junior",
+              "goals": [
+                {
+                  "minute_raw": "25",
+                  "note": ""
+                }
+              ]
+            },
+            {
+              "wiki_target": "Chris Forino-Joseph",
+              "display": "Forino-Joseph",
+              "goals": [
+                {
+                  "minute_raw": "42",
+                  "note": ""
+                }
+              ]
+            }
+          ],
+          "goals2": [
+            {
+              "wiki_target": "Todd Cantwell",
+              "display": "Cantwell",
+              "goals": [
+                {
+                  "minute_raw": "53",
+                  "note": ""
+                }
+              ]
+            }
+          ]
         },
         {
           "date": "2026-12-08",
@@ -40571,7 +41050,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:56:21.720234+09:00"
+      "fetched_at": "2026-12-06T02:57:58.505776+09:00"
     },
     "328": {
       "title": "2026–27 Burnley F.C. season",
@@ -41686,7 +42165,7 @@
           "goals2": []
         }
       ],
-      "fetched_at": "2026-12-05T02:56:30.831815+09:00"
+      "fetched_at": "2026-12-06T02:58:08.568803+09:00"
     }
   },
   "events": {
@@ -44056,16 +44535,6 @@
       },
       {
         "type": "goal",
-        "player_ja": "Matanović",
-        "player_en": "Matanović",
-        "is_japanese": false,
-        "minute": 45,
-        "minute_raw": "45",
-        "note": "",
-        "side": "home"
-      },
-      {
-        "type": "goal",
         "player_ja": "鈴木唯人",
         "player_en": "Suzuki",
         "is_japanese": true,
@@ -44081,6 +44550,16 @@
         "is_japanese": true,
         "minute": 55,
         "minute_raw": "55",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Matanović",
+        "player_en": "Matanović",
+        "is_japanese": false,
+        "minute": 45,
+        "minute_raw": "45",
         "note": "",
         "side": "home"
       },
@@ -45643,6 +46122,16 @@
       },
       {
         "type": "goal",
+        "player_ja": "Engelhardt",
+        "player_en": "Engelhardt",
+        "is_japanese": false,
+        "minute": 79,
+        "minute_raw": "79",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
         "player_ja": "Matanović",
         "player_en": "Matanović",
         "is_japanese": false,
@@ -45658,16 +46147,6 @@
         "is_japanese": false,
         "minute": 77,
         "minute_raw": "77",
-        "note": "",
-        "side": "home"
-      },
-      {
-        "type": "goal",
-        "player_ja": "Engelhardt",
-        "player_en": "Engelhardt",
-        "is_japanese": false,
-        "minute": 79,
-        "minute_raw": "79",
         "note": "",
         "side": "home"
       },
@@ -55533,8 +56012,8 @@
         "player_ja": "Mateta",
         "player_en": "Mateta",
         "is_japanese": false,
-        "minute": 72,
-        "minute_raw": "72",
+        "minute": 73,
+        "minute_raw": "73",
         "note": "pen.",
         "side": "home"
       },
@@ -55543,8 +56022,8 @@
         "player_ja": "McNeil",
         "player_en": "McNeil",
         "is_japanese": false,
-        "minute": 81,
-        "minute_raw": "81",
+        "minute": 82,
+        "minute_raw": "82",
         "note": "",
         "side": "home"
       },
@@ -55833,7 +56312,28 @@
         "side": "away"
       }
     ],
-    "561970": [],
+    "561970": [
+      {
+        "type": "goal",
+        "player_ja": "Klarer",
+        "player_en": "Klarer",
+        "is_japanese": false,
+        "minute": 8,
+        "minute_raw": "8",
+        "note": "",
+        "side": "unknown"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Priske",
+        "player_en": "Priske",
+        "is_japanese": false,
+        "minute": 56,
+        "minute_raw": "56",
+        "note": "",
+        "side": "unknown"
+      }
+    ],
     "561975": [],
     "567362": [],
     "560653": [
@@ -56762,7 +57262,18 @@
         "side": "away"
       }
     ],
-    "565882": [],
+    "565882": [
+      {
+        "type": "goal",
+        "player_ja": "Olise",
+        "player_en": "Olise",
+        "is_japanese": false,
+        "minute": 11,
+        "minute_raw": "11",
+        "note": "",
+        "side": "home"
+      }
+    ],
     "CUP_BEL_2026-12-04_UnionS_Wester": [
       {
         "type": "goal",
@@ -56814,6 +57325,215 @@
         "note": "",
         "side": "away"
       }
-    ]
+    ],
+    "BL2_83738": [],
+    "560676": [
+      {
+        "type": "goal",
+        "player_ja": "Caicedo",
+        "player_en": "Caicedo",
+        "is_japanese": false,
+        "minute": 17,
+        "minute_raw": "17",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Emegha",
+        "player_en": "Emegha",
+        "is_japanese": false,
+        "minute": 82,
+        "minute_raw": "82",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Estêvão",
+        "player_en": "Estêvão",
+        "is_japanese": false,
+        "minute": 87,
+        "minute_raw": "87",
+        "note": "",
+        "side": "home"
+      }
+    ],
+    "561977": [],
+    "561983": [],
+    "560674": [
+      {
+        "type": "goal",
+        "player_ja": "Calvert-Lewin",
+        "player_en": "Calvert-Lewin",
+        "is_japanese": false,
+        "minute": 4,
+        "minute_raw": "4",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Calvert-Lewin",
+        "player_en": "Calvert-Lewin",
+        "is_japanese": false,
+        "minute": 91,
+        "minute_raw": "90+1",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Florentino",
+        "player_en": "Florentino",
+        "is_japanese": false,
+        "minute": 68,
+        "minute_raw": "68",
+        "note": "",
+        "side": "away"
+      }
+    ],
+    "560678": [
+      {
+        "type": "goal",
+        "player_ja": "Gourna-Douath",
+        "player_en": "Gourna-Douath",
+        "is_japanese": false,
+        "minute": 29,
+        "minute_raw": "29",
+        "note": "",
+        "side": "away"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Belloumi",
+        "player_en": "Belloumi",
+        "is_japanese": false,
+        "minute": 67,
+        "minute_raw": "67",
+        "note": "",
+        "side": "away"
+      }
+    ],
+    "560679": [
+      {
+        "type": "goal",
+        "player_ja": "Alysson",
+        "player_en": "Alysson",
+        "is_japanese": false,
+        "minute": 79,
+        "minute_raw": "79",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Madjo",
+        "player_en": "Madjo",
+        "is_japanese": false,
+        "minute": 84,
+        "minute_raw": "84",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Mbaye",
+        "player_en": "Mbaye",
+        "is_japanese": false,
+        "minute": 95,
+        "minute_raw": "90+5",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Mateta",
+        "player_en": "Mateta",
+        "is_japanese": false,
+        "minute": 13,
+        "minute_raw": "13",
+        "note": "",
+        "side": "away"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Mateta",
+        "player_en": "Mateta",
+        "is_japanese": false,
+        "minute": 42,
+        "minute_raw": "42",
+        "note": "",
+        "side": "away"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Pino",
+        "player_en": "Pino",
+        "is_japanese": false,
+        "minute": 35,
+        "minute_raw": "35",
+        "note": "",
+        "side": "away"
+      }
+    ],
+    "561981": [],
+    "561982": [
+      {
+        "type": "goal",
+        "player_ja": "Stephens",
+        "player_en": "Stephens",
+        "is_japanese": false,
+        "minute": 15,
+        "minute_raw": "15",
+        "note": "o.g.",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Mané",
+        "player_en": "Mané",
+        "is_japanese": false,
+        "minute": 24,
+        "minute_raw": "24",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Armstrong",
+        "player_en": "Armstrong",
+        "is_japanese": false,
+        "minute": 46,
+        "minute_raw": "46",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "López",
+        "player_en": "López",
+        "is_japanese": false,
+        "minute": 54,
+        "minute_raw": "54",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Azaz",
+        "player_en": "Azaz",
+        "is_japanese": false,
+        "minute": 90,
+        "minute_raw": "90",
+        "note": "",
+        "side": "away"
+      }
+    ],
+    "561986": [],
+    "559606": [],
+    "560673": [],
+    "560680": [],
+    "564776": []
   }
 }
