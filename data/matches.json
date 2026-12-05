@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T07:01:29.954218+09:00",
+  "updated": "2026-12-05T12:22:02.837846+09:00",
   "date_from": "2026-11-28",
   "date_to": "2026-12-19",
   "match_count": 2199,
@@ -71518,6 +71518,15 @@
           "url": "https://www.dazn.com/ja-JP/welcome",
           "source": "league_guides"
         }
+      ],
+      "highlights": [
+        {
+          "broadcaster": "DAZN",
+          "video_id": "bBx4ALTCsio",
+          "url": "https://youtu.be/bBx4ALTCsio",
+          "title": "【伊藤洋輝が途中出場｜バイエルン×パーダーボルン｜ハイライト】ブンデスリーガ第12節｜2026-27シーズン",
+          "yt_published": "2026-12-04"
+        }
       ]
     },
     {
@@ -71591,6 +71600,15 @@
           "url": "https://www.dazn.com/ja-JP/welcome",
           "source": "league_guides"
         }
+      ],
+      "highlights": [
+        {
+          "broadcaster": "DAZN",
+          "video_id": "yWpV8mzmuio",
+          "url": "https://youtu.be/yWpV8mzmuio",
+          "title": "【トゥールーズ×PSG｜ハイライト】リーグアン第13節｜2026-27シーズン",
+          "yt_published": "2026-12-04"
+        }
       ]
     },
     {
@@ -71644,7 +71662,7 @@
       "away_en": "Espanyol",
       "away_crest": "https://crests.football-data.org/80.png",
       "score": {
-        "home": 1,
+        "home": 2,
         "away": 2
       },
       "japanese_players": [],
@@ -71661,6 +71679,15 @@
           "url": "https://www.dazn.com/ja-JP/welcome",
           "source": "league_guides"
         }
+      ],
+      "highlights": [
+        {
+          "broadcaster": "DAZN",
+          "video_id": "-ugJJUzUtIU",
+          "url": "https://youtu.be/-ugJJUzUtIU",
+          "title": "【アラベス×エスパニョール｜ハイライト】ラ・リーガ第15節｜2026-27シーズン",
+          "yt_published": "2026-12-04"
+        }
       ]
     },
     {
@@ -71670,7 +71697,7 @@
       "competition_category": "domestic_cup",
       "competition_flag": "🇧🇪",
       "kickoff_jst": "2026-12-05T05:00:00+09:00",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "stage": "Eighth round",
       "matchday": null,
       "home_id": null,
@@ -71681,7 +71708,10 @@
       "away_ja": "ウェステルロー",
       "away_en": "Westerlo",
       "away_crest": null,
-      "score": null,
+      "score": {
+        "home": 3,
+        "away": 2
+      },
       "japanese_players": [
         {
           "name_ja": "ハーフナー・ニッキ",
@@ -71715,7 +71745,7 @@
       "competition_category": "league",
       "competition_flag": "🇵🇹",
       "kickoff_jst": "2026-12-05T05:15:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 13,
       "home_id": 498,
@@ -71726,7 +71756,10 @@
       "away_ja": "Marítimo",
       "away_en": "Marítimo",
       "away_crest": "https://crests.football-data.org/5575.png",
-      "score": null,
+      "score": {
+        "home": 3,
+        "away": 2
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -86246,8 +86279,8 @@
       "_source": "openligadb"
     }
   ],
-  "updated_openligadb": "2026-12-05T07:03:56.416628+09:00",
-  "updated_yt_highlights": "2026-12-05T07:04:26.502799+09:00",
-  "updated_uefa_secondary": "2026-12-05T07:04:58.037183+09:00",
-  "updated_domestic_cups": "2026-12-05T07:05:15.166808+09:00"
+  "updated_openligadb": "2026-12-05T12:24:39.299143+09:00",
+  "updated_yt_highlights": "2026-12-05T12:25:14.657774+09:00",
+  "updated_uefa_secondary": "2026-12-05T12:25:49.732150+09:00",
+  "updated_domestic_cups": "2026-12-05T12:26:07.288946+09:00"
 }
