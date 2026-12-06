@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T11:59:34.056615+09:00",
+  "updated": "2026-12-06T20:05:48.183199+09:00",
   "date_from": "2026-11-29",
   "date_to": "2026-12-20",
   "match_count": 2224,
@@ -71833,7 +71833,7 @@
       "competition_category": "league",
       "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "kickoff_jst": "2026-12-05T21:30:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 14,
       "home_id": 61,
@@ -71844,7 +71844,10 @@
       "away_ja": "リヴァプール",
       "away_en": "Liverpool",
       "away_crest": "https://crests.football-data.org/64.png",
-      "score": null,
+      "score": {
+        "home": 3,
+        "away": 0
+      },
       "japanese_players": [
         {
           "name_ja": "遠藤航",
@@ -72357,57 +72360,13 @@
       ]
     },
     {
-      "id": 560673,
-      "competition_id": 39,
-      "competition_ja": "プレミアリーグ",
-      "competition_category": "league",
-      "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "kickoff_jst": "2026-12-06T00:00:00+09:00",
-      "status": "TIMED",
-      "stage": "REGULAR_SEASON",
-      "matchday": 14,
-      "home_id": 66,
-      "home_ja": "マンチェスター・ユナイテッド",
-      "home_en": "Man United",
-      "home_crest": "https://crests.football-data.org/66.png",
-      "away_id": 1076,
-      "away_ja": "コヴェントリー",
-      "away_en": "Coventry City",
-      "away_crest": "https://crests.football-data.org/1076.png",
-      "score": null,
-      "japanese_players": [
-        {
-          "name_ja": "坂元達裕",
-          "position": "MF",
-          "side": "away"
-        }
-      ],
-      "broadcasters": [
-        {
-          "name": "U-NEXT",
-          "label": "U-NEXT サッカーパック",
-          "url": "https://www.video.unext.jp/lp/football_pack",
-          "source": "league_guides"
-        }
-      ],
-      "highlights": [
-        {
-          "broadcaster": "DAZN Football",
-          "video_id": "s9xUfQ7APhs",
-          "url": "https://youtu.be/s9xUfQ7APhs",
-          "title": "👀 How close was Haaland to signing with Man United instead of Man City? 🔜#AskFabrizioRomano",
-          "yt_published": "2026-12-05"
-        }
-      ]
-    },
-    {
       "id": 560674,
       "competition_id": 39,
       "competition_ja": "プレミアリーグ",
       "competition_category": "league",
       "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "kickoff_jst": "2026-12-06T00:00:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 14,
       "home_id": 341,
@@ -72418,7 +72377,10 @@
       "away_ja": "イプスウィッチ",
       "away_en": "Ipswich Town",
       "away_crest": "https://crests.football-data.org/349.png",
-      "score": null,
+      "score": {
+        "home": 2,
+        "away": 1
+      },
       "japanese_players": [
         {
           "name_ja": "田中碧",
@@ -72456,7 +72418,7 @@
       "competition_category": "league",
       "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "kickoff_jst": "2026-12-06T00:00:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 14,
       "home_id": 1044,
@@ -72467,7 +72429,10 @@
       "away_ja": "ハル・シティ",
       "away_en": "Hull City",
       "away_crest": "https://crests.football-data.org/322.png",
-      "score": null,
+      "score": {
+        "home": 0,
+        "away": 2
+      },
       "japanese_players": [
         {
           "name_ja": "守田英正",
@@ -72491,7 +72456,7 @@
       "competition_category": "league",
       "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "kickoff_jst": "2026-12-06T00:00:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 14,
       "home_id": 58,
@@ -72502,7 +72467,10 @@
       "away_ja": "クリスタル・パレス",
       "away_en": "Crystal Palace",
       "away_crest": "https://crests.football-data.org/354.png",
-      "score": null,
+      "score": {
+        "home": 3,
+        "away": 3
+      },
       "japanese_players": [
         {
           "name_ja": "鈴木彩艶",
@@ -72981,6 +72949,53 @@
       "_source_page": "2026–27 Belgian Cup"
     },
     {
+      "id": 560673,
+      "competition_id": 39,
+      "competition_ja": "プレミアリーグ",
+      "competition_category": "league",
+      "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "kickoff_jst": "2026-12-06T01:35:00+09:00",
+      "status": "FINISHED",
+      "stage": "REGULAR_SEASON",
+      "matchday": 14,
+      "home_id": 66,
+      "home_ja": "マンチェスター・ユナイテッド",
+      "home_en": "Man United",
+      "home_crest": "https://crests.football-data.org/66.png",
+      "away_id": 1076,
+      "away_ja": "コヴェントリー",
+      "away_en": "Coventry City",
+      "away_crest": "https://crests.football-data.org/1076.png",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "japanese_players": [
+        {
+          "name_ja": "坂元達裕",
+          "position": "MF",
+          "side": "away"
+        }
+      ],
+      "broadcasters": [
+        {
+          "name": "U-NEXT",
+          "label": "U-NEXT サッカーパック",
+          "url": "https://www.video.unext.jp/lp/football_pack",
+          "source": "league_guides"
+        }
+      ],
+      "highlights": [
+        {
+          "broadcaster": "DAZN Football",
+          "video_id": "s9xUfQ7APhs",
+          "url": "https://youtu.be/s9xUfQ7APhs",
+          "title": "👀 How close was Haaland to signing with Man United instead of Man City? 🔜#AskFabrizioRomano",
+          "yt_published": "2026-12-05"
+        }
+      ]
+    },
+    {
       "id": 558501,
       "competition_id": 135,
       "competition_ja": "セリエA",
@@ -73019,7 +73034,7 @@
       "competition_category": "league",
       "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "kickoff_jst": "2026-12-06T02:30:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 14,
       "home_id": 351,
@@ -73030,7 +73045,10 @@
       "away_ja": "ブライトン",
       "away_en": "Brighton Hove",
       "away_crest": "https://crests.football-data.org/397.png",
-      "score": null,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "japanese_players": [
         {
           "name_ja": "三笘薫",
@@ -73539,7 +73557,7 @@
       "competition_category": "league",
       "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "kickoff_jst": "2026-12-06T05:00:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 14,
       "home_id": 402,
@@ -73550,7 +73568,10 @@
       "away_ja": "マンチェスター・シティ",
       "away_en": "Man City",
       "away_crest": "https://crests.football-data.org/65.png",
-      "score": null,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -87403,8 +87424,8 @@
       "_source": "openligadb"
     }
   ],
-  "updated_openligadb": "2026-12-06T12:01:56.881290+09:00",
-  "updated_yt_highlights": "2026-12-06T12:02:30.567378+09:00",
-  "updated_uefa_secondary": "2026-12-06T12:03:06.013089+09:00",
-  "updated_domestic_cups": "2026-12-06T12:03:23.609966+09:00"
+  "updated_openligadb": "2026-12-06T20:08:27.991704+09:00",
+  "updated_yt_highlights": "2026-12-06T20:09:07.259368+09:00",
+  "updated_uefa_secondary": "2026-12-06T20:09:40.877286+09:00",
+  "updated_domestic_cups": "2026-12-06T20:09:58.902733+09:00"
 }
