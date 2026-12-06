@@ -88,7 +88,10 @@
     .wc-table tr.wc-hl{background:#fff8e1}
     .wc-table td.num,.wc-table th.num{text-align:right;white-space:nowrap}
     .wc-note{font-size:13px;color:#666;line-height:1.7}
-    @media (max-width:600px){.wc-table{font-size:13px}.wc-table th,.wc-table td{padding:6px 4px}}
+    @media (max-width:600px){.wc-table{font-size:13px}.wc-table th,.wc-table td{padding:6px 4px}
+      .wc-stack thead{display:none}.wc-stack tr{display:block;border-bottom:1px solid var(--c-border,#e5e7eb);padding:8px 4px}
+      .wc-stack td{display:block;border:0;padding:2px 0;white-space:normal}
+      .wc-stack td[data-label]::before{content:attr(data-label) "：";color:#666;font-weight:400}}
   </style>
 </head>
 <body data-view="column">
@@ -191,17 +194,17 @@
         <h2>日本代表W杯成績一覧｜全8大会の早見表（1998-2026）</h2>
         <p>日本代表が出場した8大会の成績を1つの表にまとめた（出典：football-jp W杯アーカイブ、FIFA公式記録、2026年大会はJFA公式）。</p>
         <div class="wc-table-wrap">
-          <table class="wc-table">
+          <table class="wc-table wc-stack">
             <thead><tr><th>大会</th><th>成績</th><th>試合結果（日本のスコアが先）</th><th>監督</th></tr></thead>
             <tbody>
-              <tr><td>1998 フランス</td><td>グループ敗退</td><td>アルゼンチン 0-1／クロアチア 0-1／ジャマイカ 1-2</td><td>岡田武史</td></tr>
-              <tr><td>2002 日本・韓国</td><td>ベスト16</td><td>ベルギー 2-2／ロシア 1-0／チュニジア 2-0／トルコ 0-1</td><td>フィリップ・トルシエ</td></tr>
-              <tr><td>2006 ドイツ</td><td>グループ敗退</td><td>オーストラリア 1-3／クロアチア 0-0／ブラジル 1-4</td><td>ジーコ</td></tr>
-              <tr><td>2010 南アフリカ</td><td>ベスト16</td><td>カメルーン 1-0／オランダ 0-1／デンマーク 3-1／パラグアイ 0-0（PK3-5）</td><td>岡田武史</td></tr>
-              <tr><td>2014 ブラジル</td><td>グループ敗退</td><td>コートジボワール 1-2／ギリシャ 0-0／コロンビア 1-4</td><td>アルベルト・ザッケローニ</td></tr>
-              <tr><td>2018 ロシア</td><td>ベスト16</td><td>コロンビア 2-1／セネガル 2-2／ポーランド 0-1／ベルギー 2-3</td><td>西野朗</td></tr>
-              <tr><td>2022 カタール</td><td>ベスト16</td><td>ドイツ 2-1／コスタリカ 0-1／スペイン 2-1／クロアチア 1-1（PK1-3）</td><td>森保一</td></tr>
-              <tr class="wc-hl"><td>2026 北中米</td><td>ラウンド32</td><td>オランダ 2-2／チュニジア 4-0／スウェーデン 1-1／ブラジル 1-2</td><td>森保一</td></tr>
+              <tr><td>1998 フランス</td><td data-label="成績">グループ敗退</td><td data-label="試合結果">アルゼンチン 0-1／クロアチア 0-1／ジャマイカ 1-2</td><td data-label="監督">岡田武史</td></tr>
+              <tr><td>2002 日本・韓国</td><td data-label="成績">ベスト16</td><td data-label="試合結果">ベルギー 2-2／ロシア 1-0／チュニジア 2-0／トルコ 0-1</td><td data-label="監督">フィリップ・トルシエ</td></tr>
+              <tr><td>2006 ドイツ</td><td data-label="成績">グループ敗退</td><td data-label="試合結果">オーストラリア 1-3／クロアチア 0-0／ブラジル 1-4</td><td data-label="監督">ジーコ</td></tr>
+              <tr><td>2010 南アフリカ</td><td data-label="成績">ベスト16</td><td data-label="試合結果">カメルーン 1-0／オランダ 0-1／デンマーク 3-1／パラグアイ 0-0（PK3-5）</td><td data-label="監督">岡田武史</td></tr>
+              <tr><td>2014 ブラジル</td><td data-label="成績">グループ敗退</td><td data-label="試合結果">コートジボワール 1-2／ギリシャ 0-0／コロンビア 1-4</td><td data-label="監督">アルベルト・ザッケローニ</td></tr>
+              <tr><td>2018 ロシア</td><td data-label="成績">ベスト16</td><td data-label="試合結果">コロンビア 2-1／セネガル 2-2／ポーランド 0-1／ベルギー 2-3</td><td data-label="監督">西野朗</td></tr>
+              <tr><td>2022 カタール</td><td data-label="成績">ベスト16</td><td data-label="試合結果">ドイツ 2-1／コスタリカ 0-1／スペイン 2-1／クロアチア 1-1（PK1-3）</td><td data-label="監督">森保一</td></tr>
+              <tr class="wc-hl"><td>2026 北中米</td><td data-label="成績">ラウンド32</td><td data-label="試合結果">オランダ 2-2／チュニジア 4-0／スウェーデン 1-1／ブラジル 1-2</td><td data-label="監督">森保一</td></tr>
             </tbody>
           </table>
         </div>
@@ -294,13 +297,13 @@
         <h2>2026年北中米大会｜グループF突破とベスト32</h2>
         <p>カナダ・メキシコ・アメリカの3か国開催で、出場国が48に増えた最初の大会。森保一監督が2大会続けて指揮を執り、日本はグループFでオランダ・チュニジア・スウェーデンと戦った。</p>
         <div class="wc-table-wrap">
-          <table class="wc-table">
+          <table class="wc-table wc-stack">
             <thead><tr><th>日付（日本時間）</th><th>試合</th><th>結果</th><th>日本の得点者</th></tr></thead>
             <tbody>
-              <tr><td>6/15（月）</td><td>グループF 第1戦 オランダ戦（ダラス）</td><td>2-2</td><td>中村敬斗、鎌田大地</td></tr>
-              <tr><td>6/21（日）</td><td>グループF 第2戦 チュニジア戦（モンテレイ）</td><td>4-0</td><td>鎌田大地、上田綺世×2、伊東純也</td></tr>
-              <tr><td>6/26（金）</td><td>グループF 第3戦 スウェーデン戦（ダラス）</td><td>1-1</td><td>前田大然</td></tr>
-              <tr class="wc-hl"><td>6/30（火）</td><td>ラウンド32 ブラジル戦（ヒューストン）</td><td>1-2</td><td>佐野海舟</td></tr>
+              <tr><td>6/15（月）</td><td data-label="試合">グループF 第1戦 オランダ戦（ダラス）</td><td data-label="結果">2-2</td><td data-label="日本の得点者">中村敬斗、鎌田大地</td></tr>
+              <tr><td>6/21（日）</td><td data-label="試合">グループF 第2戦 チュニジア戦（モンテレイ）</td><td data-label="結果">4-0</td><td data-label="日本の得点者">鎌田大地、上田綺世×2、伊東純也</td></tr>
+              <tr><td>6/26（金）</td><td data-label="試合">グループF 第3戦 スウェーデン戦（ダラス）</td><td data-label="結果">1-1</td><td data-label="日本の得点者">前田大然</td></tr>
+              <tr class="wc-hl"><td>6/30（火）</td><td data-label="試合">ラウンド32 ブラジル戦（ヒューストン）</td><td data-label="結果">1-2</td><td data-label="日本の得点者">佐野海舟</td></tr>
             </tbody>
           </table>
         </div>
