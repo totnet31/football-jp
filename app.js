@@ -391,13 +391,69 @@
       groups.get(k).push(m);
     }
     const today = todayKey();
+    const tomorrow = shiftKey(today, 1);
     const html = [];
     for (const [key, ms] of groups) {
       const isToday = key === today;
-      html.push(`<h2 class="date-heading${isToday ? ' today' : ''}">${fmtDateHeading(key)}${isToday ? (IS_EN ? ' · Today' : ' ・ 今日') : ''}</h2>`);
+      let heading;
+      if (IS_EN) {
+        heading = `${fmtDateHeading(key)}${isToday ? ' · Today' : ''}`;
+      } else {
+        // 今日・明日は日付の前に置く（2026-12-07 トップを「今日の試合日程」の入口に）
+        const rel = isToday ? '今日' : (key === tomorrow ? '明日' : '');
+        heading = rel ? `<span class="dh-rel">${rel}</span> ${fmtDateHeading(key)}` : fmtDateHeading(key);
+      }
+      html.push(`<h2 class="date-heading${isToday ? ' today' : ''}" id="d-${key}">${heading}</h2>`);
       for (const m of ms) html.push(renderMatch(m, isToday));
     }
     scheduleEl.innerHTML = html.join('');
+    renderTodayQuick();
+  }
+
+  // YYYY-MM-DD を n 日ずらす
+  function shiftKey(key, n) {
+    const [y, m, d] = key.split('-').map(Number);
+    const dt = new Date(y, m - 1, d + n);
+    return `${dt.getFullYear()}-${pad(dt.getMonth()+1)}-${pad(dt.getDate())}`;
+  }
+
+  // ===== 今日・明日・今週末の試合数（トップのみ・日本語ページのみ・2026-12-07） =====
+  // 数は data/matches.json の試合から数える（絞り込みの前の全試合。両チーム未定の試合は除く）
+  function renderTodayQuick() {
+    const box = document.getElementById('todayQuick');
+    if (!box || IS_EN) return;
+    const today = todayKey();
+    const dow = new Date().getDay();
+    const sat = dow === 0 ? shiftKey(today, -1) : shiftKey(today, 6 - dow);
+    const sun = shiftKey(sat, 1);
+    const all = allMatches.filter(m => !(m.home_ja === '未定' && m.away_ja === '未定'));
+    const count = (keys) => {
+      const ms = all.filter(m => keys.includes(dateKey(m.kickoff_jst)));
+      return { n: ms.length, jp: ms.filter(m => m.japanese_players && m.japanese_players.length > 0).length };
+    };
+    const shortDate = (key) => {
+      const [y, mo, d] = key.split('-').map(Number);
+      return `${mo}/${d}（${WEEKDAY[new Date(y, mo - 1, d).getDay()]}）`;
+    };
+    const items = [
+      { label: '今日', sub: shortDate(today), keys: [today] },
+      { label: '明日', sub: shortDate(shiftKey(today, 1)), keys: [shiftKey(today, 1)] },
+    ];
+    // 今日が土日なら「今週末」は明日と重なるので、土日以外の日だけ出す
+    if (dow !== 0 && dow !== 6) items.push({ label: '今週末', sub: `${shortDate(sat)}〜${shortDate(sun)}`, keys: [sat, sun] });
+    const cells = items.map(it => {
+      const c = count(it.keys);
+      // 予定の一覧にその日の見出しがあれば押して飛べる
+      const target = it.keys.map(k => document.getElementById(`d-${k}`)).find(Boolean);
+      const inner = `<span class="tq-label">${it.label}<small>${escape(it.sub)}</small></span>
+        <span class="tq-num"><strong>${c.n}</strong>試合</span>
+        <span class="tq-jp">🇯🇵 日本人選手の試合 ${c.jp}</span>`;
+      return target
+        ? `<a class="tq-item" href="#${target.id}">${inner}</a>`
+        : `<div class="tq-item">${inner}</div>`;
+    });
+    box.innerHTML = `<div class="tq-row">${cells.join('')}</div>`;
+    box.hidden = false;
   }
 
   // ===== Results view =====
