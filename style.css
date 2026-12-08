@@ -2360,3 +2360,24 @@ header .top-lead {
   .today-quick .tq-num strong { font-size: 20px; }
   .today-quick .tq-jp { font-size: 11px; }
 }
+
+/* トップ：注目コラム（2026-12-08・色はコラム一覧のカードとサイト紹介のものを使う） */
+.top-featured {
+  width: calc(100% - 32px);
+  max-width: 720px;
+  margin: 16px auto 4px;
+}
+.top-featured h2 { font-size: 16px; margin: 0 0 8px; }
+.top-featured-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+@media (min-width: 601px) {
+  .top-featured-list { grid-template-columns: 1fr 1fr; }
+}
+.top-featured .column-card-link { padding: 12px 14px; }
+.top-featured .column-card-title { font-size: 15px; margin: 0 0 4px; }
+.top-featured .column-card-excerpt { -webkit-line-clamp: 2; }
+.top-featured-more { margin: 8px 0 0; font-size: 14px; text-align: right; }
+.top-featured-more a { color: var(--accent); }
