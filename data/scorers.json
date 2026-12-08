@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T22:47:44.921375+09:00",
+  "updated": "2026-12-09T06:19:39.981697+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -618,7 +618,7 @@
           "team_id": 343,
           "team_ja": "ミドルズブラ",
           "team_crest": "https://crests.football-data.org/343.png",
-          "goals": 15,
+          "goals": 16,
           "assists": null,
           "penalties": null,
           "playedMatches": 7
@@ -630,7 +630,7 @@
           "team_id": 715,
           "team_ja": "Cardiff",
           "team_crest": "https://crests.football-data.org/715.png",
-          "goals": 12,
+          "goals": 13,
           "assists": 3,
           "penalties": 3,
           "playedMatches": 9
@@ -645,6 +645,18 @@
           "goals": 11,
           "assists": 1,
           "penalties": null,
+          "playedMatches": 7
+        },
+        {
+          "player_id": 176016,
+          "player_name": "August Priske",
+          "nationality": "Denmark",
+          "team_id": 332,
+          "team_ja": "バーミンガム",
+          "team_crest": "https://crests.football-data.org/332.png",
+          "goals": 9,
+          "assists": 1,
+          "penalties": 1,
           "playedMatches": 7
         },
         {
@@ -670,18 +682,6 @@
           "assists": 1,
           "penalties": null,
           "playedMatches": 4
-        },
-        {
-          "player_id": 176016,
-          "player_name": "August Priske",
-          "nationality": "Denmark",
-          "team_id": 332,
-          "team_ja": "バーミンガム",
-          "team_crest": "https://crests.football-data.org/332.png",
-          "goals": 8,
-          "assists": 1,
-          "penalties": 1,
-          "playedMatches": 7
         },
         {
           "player_id": 189593,
@@ -768,6 +768,18 @@
           "playedMatches": 9
         },
         {
+          "player_id": 38373,
+          "player_name": "Aune Heggebø",
+          "nationality": "Norway",
+          "team_id": 74,
+          "team_ja": "WBA",
+          "team_crest": "https://crests.football-data.org/74.png",
+          "goals": 6,
+          "assists": 2,
+          "penalties": 1,
+          "playedMatches": 6
+        },
+        {
           "player_id": 170340,
           "player_name": "Yousef Salech",
           "nationality": "Denmark",
@@ -775,7 +787,7 @@
           "team_ja": "Cardiff",
           "team_crest": "https://crests.football-data.org/715.png",
           "goals": 6,
-          "assists": 1,
+          "assists": 2,
           "penalties": null,
           "playedMatches": 7
         },
@@ -790,18 +802,6 @@
           "assists": 2,
           "penalties": null,
           "playedMatches": 8
-        },
-        {
-          "player_id": 38373,
-          "player_name": "Aune Heggebø",
-          "nationality": "Norway",
-          "team_id": 74,
-          "team_ja": "WBA",
-          "team_crest": "https://crests.football-data.org/74.png",
-          "goals": 5,
-          "assists": 2,
-          "penalties": 1,
-          "playedMatches": 6
         },
         {
           "player_id": 145327,
@@ -4854,6 +4854,18 @@
       "flag": "🇪🇺",
       "scorers": [
         {
+          "player_id": 177321,
+          "player_name": "Nicolo Tresoldi",
+          "nationality": "Italy",
+          "team_id": 851,
+          "team_ja": "クラブ・ブルッヘ",
+          "team_crest": "https://crests.football-data.org/851.png",
+          "goals": 6,
+          "assists": null,
+          "penalties": 2,
+          "playedMatches": 6
+        },
+        {
           "player_id": 3374,
           "player_name": "Kylian Mbappé",
           "nationality": "France",
@@ -4875,7 +4887,7 @@
           "goals": 6,
           "assists": null,
           "penalties": 3,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 43285,
@@ -4890,18 +4902,6 @@
           "playedMatches": 5
         },
         {
-          "player_id": 177321,
-          "player_name": "Nicolo Tresoldi",
-          "nationality": "Italy",
-          "team_id": 851,
-          "team_ja": "クラブ・ブルッヘ",
-          "team_crest": "https://crests.football-data.org/851.png",
-          "goals": 5,
-          "assists": null,
-          "penalties": 2,
-          "playedMatches": 5
-        },
-        {
           "player_id": 38101,
           "player_name": "Erling Haaland",
           "nationality": "Norway",
@@ -4911,7 +4911,7 @@
           "goals": 5,
           "assists": null,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 7457,
@@ -4923,7 +4923,7 @@
           "goals": 5,
           "assists": 2,
           "penalties": 3,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 211,
@@ -4947,7 +4947,7 @@
           "goals": 4,
           "assists": null,
           "penalties": null,
-          "playedMatches": 4
+          "playedMatches": 5
         },
         {
           "player_id": 33242,
@@ -4971,7 +4971,7 @@
           "goals": 4,
           "assists": 3,
           "penalties": 1,
-          "playedMatches": 4
+          "playedMatches": 5
         },
         {
           "player_id": 22,
@@ -5007,7 +5007,7 @@
           "goals": 4,
           "assists": null,
           "penalties": 2,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 205981,
@@ -5017,9 +5017,9 @@
           "team_ja": "ガラタサライ",
           "team_crest": "https://crests.football-data.org/610.png",
           "goals": 4,
-          "assists": null,
+          "assists": 1,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 152515,
@@ -5031,7 +5031,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 96,
@@ -5055,7 +5055,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 202283,
@@ -5091,7 +5091,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 30842,
@@ -5103,7 +5103,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 4
+          "playedMatches": 5
         },
         {
           "player_id": 3220,
@@ -5127,7 +5127,31 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
+        },
+        {
+          "player_id": 81019,
+          "player_name": "Peter Christiansen",
+          "nationality": "Denmark",
+          "team_id": 5720,
+          "team_ja": "Viking",
+          "team_crest": "https://crests.football-data.org/5720.png",
+          "goals": 3,
+          "assists": 1,
+          "penalties": null,
+          "playedMatches": 6
+        },
+        {
+          "player_id": 136646,
+          "player_name": "Georges Mikautadze",
+          "nationality": "Georgia",
+          "team_id": 94,
+          "team_ja": "ビジャレアル",
+          "team_crest": "https://crests.football-data.org/94.png",
+          "goals": 3,
+          "assists": 2,
+          "penalties": null,
+          "playedMatches": 6
         },
         {
           "player_id": 172762,
@@ -5163,7 +5187,7 @@
           "goals": 3,
           "assists": 1,
           "penalties": 1,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 32415,
@@ -5187,7 +5211,7 @@
           "goals": 3,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 7905,
@@ -5199,7 +5223,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 4
+          "playedMatches": 5
         },
         {
           "player_id": 203511,
@@ -5235,7 +5259,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 31941,
@@ -5247,7 +5271,7 @@
           "goals": 2,
           "assists": null,
           "penalties": 1,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 167689,
@@ -5271,7 +5295,7 @@
           "goals": 2,
           "assists": null,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 119460,
@@ -5307,7 +5331,7 @@
           "goals": 2,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 44024,
@@ -5317,9 +5341,9 @@
           "team_ja": "Viking",
           "team_crest": "https://crests.football-data.org/5720.png",
           "goals": 2,
-          "assists": 3,
+          "assists": 4,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 176219,
@@ -5355,7 +5379,7 @@
           "goals": 2,
           "assists": null,
           "penalties": null,
-          "playedMatches": 4
+          "playedMatches": 5
         },
         {
           "player_id": 113765,
@@ -5367,7 +5391,7 @@
           "goals": 2,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 3
+          "playedMatches": 4
         },
         {
           "player_id": 156912,
@@ -5427,31 +5451,7 @@
           "goals": 2,
           "assists": null,
           "penalties": null,
-          "playedMatches": 5
-        },
-        {
-          "player_id": 216459,
-          "player_name": "Joy-Lance Mickels",
-          "nationality": "Germany",
-          "team_id": 10233,
-          "team_ja": "Sabah FK",
-          "team_crest": "https://crests.football-data.org/10233.png",
-          "goals": 2,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 5
-        },
-        {
-          "player_id": 4032,
-          "player_name": "Eberechi Eze",
-          "nationality": "England",
-          "team_id": 57,
-          "team_ja": "アーセナル",
-          "team_crest": "https://crests.football-data.org/57.png",
-          "goals": 2,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         }
       ]
     }
