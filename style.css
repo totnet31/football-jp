@@ -2381,3 +2381,14 @@ header .top-lead {
 .top-featured .column-card-excerpt { -webkit-line-clamp: 2; }
 .top-featured-more { margin: 8px 0 0; font-size: 14px; text-align: right; }
 .top-featured-more a { color: var(--accent); }
+
+/* トップ：見方・配信ガイドのリンク列（2026-12-08・紹介文の箱の代わり） */
+.top-guide-links {
+  width: calc(100% - 32px);
+  max-width: 688px;
+  margin: 20px auto 8px;
+  font-size: 13px;
+}
+.top-guide-links h2 { font-size: 14px; margin: 0 0 6px; }
+.top-guide-list { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.top-guide-list a { color: var(--accent); }
