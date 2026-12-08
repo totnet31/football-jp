@@ -604,13 +604,23 @@ function escapeHtml(s) {{
 
 
 # ============================
-# _redirects 追記内容生成
+# /worldcup/country.html?tla=XXX の転送表（2026-12-08）
+# Cloudflare Pages の _redirects は ?tla= を見分けられず、全部が1行目（アルジェリア）へ
+# 飛んでいた。転送は worldcup/country.html の頭のスクリプトで行い、ここでその表を書き換える。
+# （以前はここで _redirects の末尾を書き換えていたが、その後ろのコラム統合の 301 まで消す作りだった）
 # ============================
-def build_redirect_lines(slug_map: dict) -> list:
-    lines = []
-    for tla, slug in sorted(slug_map.items()):
-        lines.append(f"/worldcup/country.html?tla={tla}  /worldcup/countries/{slug}/  301")
-    return lines
+COUNTRY_HTML = REPO_ROOT / "worldcup" / "country.html"
+TLA_MAP_START = "    var M="
+TLA_MAP_END = ";\n"
+
+
+def update_country_html_map(slug_map: dict) -> int:
+    html = COUNTRY_HTML.read_text(encoding="utf-8")
+    i = html.index(TLA_MAP_START) + len(TLA_MAP_START)
+    j = html.index(TLA_MAP_END, i)
+    js = json.dumps(dict(sorted(slug_map.items())), ensure_ascii=False, separators=(",", ":"))
+    COUNTRY_HTML.write_text(html[:i] + js + html[j:], encoding="utf-8")
+    return len(slug_map)
 
 
 # ============================
@@ -653,23 +663,9 @@ def main():
     avg_size = total_size // len(generated) if generated else 0
     print(f"   平均ファイルサイズ: {avg_size:,} bytes")
 
-    # _redirects 更新
-    print(f"\n📝 _redirects 更新中: {REDIRECTS_FILE}")
-    with open(REDIRECTS_FILE, encoding="utf-8") as f:
-        existing = f.read()
-
-    redirect_lines = build_redirect_lines(slug_map)
-    marker = "\n# [自動生成] /worldcup/country.html?tla=XXX → 静的ページ 301リダイレクト\n"
-
-    # 既存の自動生成ブロックを削除してから追記
-    if marker in existing:
-        existing = existing[: existing.index(marker)]
-
-    new_content = existing.rstrip() + "\n" + marker + "\n".join(redirect_lines) + "\n"
-    with open(REDIRECTS_FILE, "w", encoding="utf-8") as f:
-        f.write(new_content)
-
-    print(f"   {len(redirect_lines)} 行の301リダイレクトを追記")
+    # country.html の転送表を更新（_redirects には書かない）
+    n = update_country_html_map(slug_map)
+    print(f"\n📝 {COUNTRY_HTML} の転送表を {n} か国で更新")
 
     # slug一覧を出力
     print("\n🗂️  生成済みslug一覧:")
