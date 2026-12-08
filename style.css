@@ -2364,7 +2364,7 @@ header .top-lead {
 /* トップ：注目コラム（2026-12-08・色はコラム一覧のカードとサイト紹介のものを使う） */
 .top-featured {
   width: calc(100% - 32px);
-  max-width: 720px;
+  max-width: 688px;
   margin: 16px auto 4px;
 }
 .top-featured h2 { font-size: 16px; margin: 0 0 8px; }
