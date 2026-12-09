@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T00:42:31.975313+09:00",
+  "updated": "2026-12-10T07:03:19.499210+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -864,6 +864,18 @@
           "playedMatches": 8
         },
         {
+          "player_id": 6329,
+          "player_name": "Recco Hackett-Fairchild",
+          "nationality": "Saint Lucia",
+          "team_id": 1126,
+          "team_ja": "Lincoln City",
+          "team_crest": "https://crests.football-data.org/1126.png",
+          "goals": 5,
+          "assists": 1,
+          "penalties": 2,
+          "playedMatches": 6
+        },
+        {
           "player_id": 11601,
           "player_name": "Todd Cantwell",
           "nationality": "England",
@@ -1032,6 +1044,18 @@
           "playedMatches": 8
         },
         {
+          "player_id": 5578,
+          "player_name": "Samuel Szmodics",
+          "nationality": "Ireland",
+          "team_id": 342,
+          "team_ja": "ダービー",
+          "team_crest": "https://crests.football-data.org/342.png",
+          "goals": 4,
+          "assists": 1,
+          "penalties": null,
+          "playedMatches": 6
+        },
+        {
           "player_id": 127875,
           "player_name": "Terry Devlin",
           "nationality": "Northern Ireland",
@@ -1056,18 +1080,6 @@
           "playedMatches": 8
         },
         {
-          "player_id": 6329,
-          "player_name": "Recco Hackett-Fairchild",
-          "nationality": "Saint Lucia",
-          "team_id": 1126,
-          "team_ja": "Lincoln City",
-          "team_crest": "https://crests.football-data.org/1126.png",
-          "goals": 4,
-          "assists": 1,
-          "penalties": 2,
-          "playedMatches": 6
-        },
-        {
           "player_id": 67978,
           "player_name": "Joël Piroe",
           "nationality": "Netherlands",
@@ -1078,6 +1090,18 @@
           "assists": 2,
           "penalties": null,
           "playedMatches": 8
+        },
+        {
+          "player_id": 186708,
+          "player_name": "Bobby Clark",
+          "nationality": "England",
+          "team_id": 342,
+          "team_ja": "ダービー",
+          "team_crest": "https://crests.football-data.org/342.png",
+          "goals": 4,
+          "assists": 3,
+          "penalties": null,
+          "playedMatches": 7
         },
         {
           "player_id": 136351,
@@ -1176,40 +1200,16 @@
           "playedMatches": 10
         },
         {
-          "player_id": 177571,
-          "player_name": "Kuryu Matsuki",
-          "nationality": "Japan",
-          "team_id": 340,
-          "team_ja": "サウサンプトン",
-          "team_crest": "https://crests.football-data.org/340.png",
+          "player_id": 122313,
+          "player_name": "Zeki Amdouni",
+          "nationality": "Switzerland",
+          "team_id": 328,
+          "team_ja": "バーンリー",
+          "team_crest": "https://crests.football-data.org/328.png",
           "goals": 4,
           "assists": 1,
           "penalties": null,
           "playedMatches": 9
-        },
-        {
-          "player_id": 188234,
-          "player_name": "Moussa Kounfolo Yeo",
-          "nationality": "Mali",
-          "team_id": 72,
-          "team_ja": "スウォンジー",
-          "team_crest": "https://crests.football-data.org/72.png",
-          "goals": 4,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 8
-        },
-        {
-          "player_id": 15742,
-          "player_name": "Tomáš Souček",
-          "nationality": "Czech Republic",
-          "team_id": 563,
-          "team_ja": "ウェストハム",
-          "team_crest": "https://crests.football-data.org/563.png",
-          "goals": 4,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 3
         }
       ]
     },
@@ -1410,6 +1410,18 @@
           "playedMatches": 15
         },
         {
+          "player_id": 2294,
+          "player_name": "Álex Berenguer",
+          "nationality": "Spain",
+          "team_id": 77,
+          "team_ja": "アスレティック・ビルバオ",
+          "team_crest": "https://crests.football-data.org/77.png",
+          "goals": 6,
+          "assists": 6,
+          "penalties": 2,
+          "playedMatches": 15
+        },
+        {
           "player_id": 213043,
           "player_name": "Isaac",
           "nationality": "Spain",
@@ -1456,18 +1468,6 @@
           "assists": 1,
           "penalties": null,
           "playedMatches": 14
-        },
-        {
-          "player_id": 2294,
-          "player_name": "Álex Berenguer",
-          "nationality": "Spain",
-          "team_id": 77,
-          "team_ja": "アスレティック・ビルバオ",
-          "team_crest": "https://crests.football-data.org/77.png",
-          "goals": 5,
-          "assists": 5,
-          "penalties": 2,
-          "playedMatches": 15
         },
         {
           "player_id": 8924,
@@ -1647,7 +1647,19 @@
           "goals": 3,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 13
+          "playedMatches": 14
+        },
+        {
+          "player_id": 126878,
+          "player_name": "Oihan Sancet",
+          "nationality": "Spain",
+          "team_id": 77,
+          "team_ja": "アスレティック・ビルバオ",
+          "team_crest": "https://crests.football-data.org/77.png",
+          "goals": 3,
+          "assists": 1,
+          "penalties": null,
+          "playedMatches": 12
         },
         {
           "player_id": 25,
@@ -1681,7 +1693,7 @@
           "team_ja": "アスレティック・ビルバオ",
           "team_crest": "https://crests.football-data.org/77.png",
           "goals": 3,
-          "assists": 3,
+          "assists": 4,
           "penalties": null,
           "playedMatches": 15
         },
@@ -1804,18 +1816,6 @@
           "assists": 3,
           "penalties": null,
           "playedMatches": 12
-        },
-        {
-          "player_id": 180137,
-          "player_name": "Mikel Oyarzabal",
-          "nationality": "Spain",
-          "team_id": 92,
-          "team_ja": "レアル・ソシエダ",
-          "team_crest": "https://crests.football-data.org/92.png",
-          "goals": 3,
-          "assists": 5,
-          "penalties": null,
-          "playedMatches": 15
         }
       ]
     },
@@ -4854,6 +4854,18 @@
       "flag": "🇪🇺",
       "scorers": [
         {
+          "player_id": 3374,
+          "player_name": "Kylian Mbappé",
+          "nationality": "France",
+          "team_id": 86,
+          "team_ja": "レアル・マドリー",
+          "team_crest": "https://crests.football-data.org/86.png",
+          "goals": 8,
+          "assists": 2,
+          "penalties": null,
+          "playedMatches": 6
+        },
+        {
           "player_id": 177321,
           "player_name": "Nicolo Tresoldi",
           "nationality": "Italy",
@@ -4864,18 +4876,6 @@
           "assists": null,
           "penalties": 2,
           "playedMatches": 6
-        },
-        {
-          "player_id": 3374,
-          "player_name": "Kylian Mbappé",
-          "nationality": "France",
-          "team_id": 86,
-          "team_ja": "レアル・マドリー",
-          "team_crest": "https://crests.football-data.org/86.png",
-          "goals": 6,
-          "assists": 2,
-          "penalties": null,
-          "playedMatches": 5
         },
         {
           "player_id": 38101,
@@ -4911,7 +4911,19 @@
           "goals": 6,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
+        },
+        {
+          "player_id": 211,
+          "player_name": "Sehrou Guirassy",
+          "nationality": "Guinea",
+          "team_id": 4,
+          "team_ja": "ドルトムント",
+          "team_crest": "https://crests.football-data.org/4.png",
+          "goals": 5,
+          "assists": null,
+          "penalties": 2,
+          "playedMatches": 6
         },
         {
           "player_id": 37428,
@@ -4938,18 +4950,6 @@
           "playedMatches": 6
         },
         {
-          "player_id": 211,
-          "player_name": "Sehrou Guirassy",
-          "nationality": "Guinea",
-          "team_id": 4,
-          "team_ja": "ドルトムント",
-          "team_crest": "https://crests.football-data.org/4.png",
-          "goals": 4,
-          "assists": null,
-          "penalties": 1,
-          "playedMatches": 5
-        },
-        {
           "player_id": 33242,
           "player_name": "Ermedin Demirovic",
           "nationality": "Bosnia-Herzegovina",
@@ -4959,7 +4959,7 @@
           "goals": 4,
           "assists": null,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 3373,
@@ -5041,9 +5041,21 @@
           "team_ja": "レアル・マドリー",
           "team_crest": "https://crests.football-data.org/86.png",
           "goals": 3,
+          "assists": 1,
+          "penalties": null,
+          "playedMatches": 6
+        },
+        {
+          "player_id": 119460,
+          "player_name": "Ayase Ueda",
+          "nationality": "Japan",
+          "team_id": 521,
+          "team_ja": "リール",
+          "team_crest": "https://crests.football-data.org/521.png",
+          "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 4
         },
         {
           "player_id": 82515,
@@ -5079,7 +5091,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 33154,
@@ -5118,6 +5130,18 @@
           "playedMatches": 5
         },
         {
+          "player_id": 3370,
+          "player_name": "Florian Thauvin",
+          "nationality": "France",
+          "team_id": 546,
+          "team_ja": "ランス",
+          "team_crest": "https://crests.football-data.org/546.png",
+          "goals": 3,
+          "assists": 3,
+          "penalties": null,
+          "playedMatches": 6
+        },
+        {
           "player_id": 3220,
           "player_name": "Lautaro Martínez",
           "nationality": "Argentina",
@@ -5125,9 +5149,9 @@
           "team_ja": "インテル",
           "team_crest": "https://crests.football-data.org/108.png",
           "goals": 3,
-          "assists": 1,
+          "assists": 2,
           "penalties": null,
-          "playedMatches": 3
+          "playedMatches": 4
         },
         {
           "player_id": 7848,
@@ -5173,9 +5197,9 @@
           "team_ja": "リヴァプール",
           "team_crest": "https://crests.football-data.org/64.png",
           "goals": 3,
-          "assists": null,
+          "assists": 1,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 177522,
@@ -5211,7 +5235,19 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 3
+          "playedMatches": 4
+        },
+        {
+          "player_id": 101075,
+          "player_name": "Mason Greenwood",
+          "nationality": "England",
+          "team_id": 613,
+          "team_ja": "Fenerbahçe",
+          "team_crest": "https://crests.football-data.org/613.png",
+          "goals": 3,
+          "assists": 1,
+          "penalties": null,
+          "playedMatches": 6
         },
         {
           "player_id": 7888,
@@ -5220,6 +5256,18 @@
           "team_id": 65,
           "team_ja": "マンチェスター・シティ",
           "team_crest": "https://crests.football-data.org/65.png",
+          "goals": 3,
+          "assists": 1,
+          "penalties": null,
+          "playedMatches": 6
+        },
+        {
+          "player_id": 19334,
+          "player_name": "Florian Wirtz",
+          "nationality": "Germany",
+          "team_id": 64,
+          "team_ja": "リヴァプール",
+          "team_crest": "https://crests.football-data.org/64.png",
           "goals": 3,
           "assists": 1,
           "penalties": null,
@@ -5247,7 +5295,19 @@
           "goals": 3,
           "assists": 5,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
+        },
+        {
+          "player_id": 125010,
+          "player_name": "Jude Bellingham",
+          "nationality": "England",
+          "team_id": 86,
+          "team_ja": "レアル・マドリー",
+          "team_crest": "https://crests.football-data.org/86.png",
+          "goals": 3,
+          "assists": 1,
+          "penalties": null,
+          "playedMatches": 6
         },
         {
           "player_id": 6486,
@@ -5259,7 +5319,7 @@
           "goals": 3,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 4
+          "playedMatches": 5
         },
         {
           "player_id": 169295,
@@ -5270,6 +5330,18 @@
           "team_crest": "https://crests.football-data.org/721.png",
           "goals": 3,
           "assists": null,
+          "penalties": null,
+          "playedMatches": 6
+        },
+        {
+          "player_id": 8279,
+          "player_name": "Viktor Gyökeres",
+          "nationality": "Sweden",
+          "team_id": 57,
+          "team_ja": "アーセナル",
+          "team_crest": "https://crests.football-data.org/57.png",
+          "goals": 3,
+          "assists": 2,
           "penalties": null,
           "playedMatches": 6
         },
@@ -5310,18 +5382,6 @@
           "playedMatches": 6
         },
         {
-          "player_id": 119460,
-          "player_name": "Ayase Ueda",
-          "nationality": "Japan",
-          "team_id": 521,
-          "team_ja": "リール",
-          "team_crest": "https://crests.football-data.org/521.png",
-          "goals": 2,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 3
-        },
-        {
           "player_id": 33038,
           "player_name": "Bartra",
           "nationality": "Spain",
@@ -5331,7 +5391,7 @@
           "goals": 2,
           "assists": null,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 3236,
@@ -5358,6 +5418,18 @@
           "playedMatches": 6
         },
         {
+          "player_id": 7427,
+          "player_name": "Martin Ødegaard",
+          "nationality": "Norway",
+          "team_id": 57,
+          "team_ja": "アーセナル",
+          "team_crest": "https://crests.football-data.org/57.png",
+          "goals": 2,
+          "assists": 1,
+          "penalties": null,
+          "playedMatches": 6
+        },
+        {
           "player_id": 176219,
           "player_name": "Archie Brown",
           "nationality": "England",
@@ -5365,9 +5437,9 @@
           "team_ja": "Fenerbahçe",
           "team_crest": "https://crests.football-data.org/613.png",
           "goals": 2,
-          "assists": 1,
+          "assists": 2,
           "penalties": null,
-          "playedMatches": 5
+          "playedMatches": 6
         },
         {
           "player_id": 250265,
@@ -5379,79 +5451,7 @@
           "goals": 2,
           "assists": null,
           "penalties": null,
-          "playedMatches": 4
-        },
-        {
-          "player_id": 21288,
-          "player_name": "Alphonso Davies",
-          "nationality": "Canada",
-          "team_id": 5,
-          "team_ja": "バイエルン",
-          "team_crest": "https://crests.football-data.org/5.png",
-          "goals": 2,
-          "assists": null,
-          "penalties": null,
           "playedMatches": 5
-        },
-        {
-          "player_id": 156912,
-          "player_name": "Martin Baturina",
-          "nationality": "Croatia",
-          "team_id": 7397,
-          "team_ja": "コモ",
-          "team_crest": "https://crests.football-data.org/7397.png",
-          "goals": 2,
-          "assists": 2,
-          "penalties": null,
-          "playedMatches": 5
-        },
-        {
-          "player_id": 218474,
-          "player_name": "Assane Diao",
-          "nationality": "Senegal",
-          "team_id": 7397,
-          "team_ja": "コモ",
-          "team_crest": "https://crests.football-data.org/7397.png",
-          "goals": 2,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 2
-        },
-        {
-          "player_id": 183277,
-          "player_name": "Danijel Sturm",
-          "nationality": "Slovenia",
-          "team_id": 930,
-          "team_ja": "スラビア・プラハ",
-          "team_crest": "https://crests.football-data.org/930.png",
-          "goals": 2,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 4
-        },
-        {
-          "player_id": 8372,
-          "player_name": "Ruben Aguilar",
-          "nationality": "France",
-          "team_id": 546,
-          "team_ja": "ランス",
-          "team_crest": "https://crests.football-data.org/546.png",
-          "goals": 2,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 4
-        },
-        {
-          "player_id": 188816,
-          "player_name": "Issa Doumbia",
-          "nationality": "Italy",
-          "team_id": 498,
-          "team_ja": "スポルティングCP",
-          "team_crest": "https://crests.football-data.org/498.png",
-          "goals": 2,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 6
         }
       ]
     }
