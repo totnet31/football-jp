@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-10T19:10:47.672721+09:00",
-  "date_from": "2026-12-03",
-  "date_to": "2026-12-24",
+  "updated": "2026-12-11T02:26:04.054165+09:00",
+  "date_from": "2026-12-04",
+  "date_to": "2026-12-25",
   "match_count": 2234,
   "_note": "累積保持モード：フェッチ窓外の過去試合データはそのまま保持される。",
   "matches": [
@@ -75633,7 +75633,7 @@
       "competition_category": "europe",
       "competition_flag": "🇪🇺",
       "kickoff_jst": "2026-12-10T02:45:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "LEAGUE_STAGE",
       "matchday": 6,
       "home_id": 90,
@@ -75644,7 +75644,10 @@
       "away_ja": "コモ",
       "away_en": "Como 1907",
       "away_crest": "https://crests.football-data.org/7397.png",
-      "score": null,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -75669,7 +75672,7 @@
       "competition_category": "europe",
       "competition_flag": "🇪🇺",
       "kickoff_jst": "2026-12-10T02:45:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "LEAGUE_STAGE",
       "matchday": 6,
       "home_id": 7509,
@@ -75680,7 +75683,10 @@
       "away_ja": "Shaktar",
       "away_en": "Shaktar",
       "away_crest": "https://crests.football-data.org/1887.png",
-      "score": null,
+      "score": {
+        "home": 0,
+        "away": 3
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -75897,7 +75903,7 @@
       "competition_category": "europe",
       "competition_flag": "🇪🇺",
       "kickoff_jst": "2026-12-10T05:00:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "LEAGUE_STAGE",
       "matchday": 6,
       "home_id": 57,
@@ -75908,7 +75914,10 @@
       "away_ja": "レアル・マドリー",
       "away_en": "Real Madrid",
       "away_crest": "https://crests.football-data.org/86.png",
-      "score": null,
+      "score": {
+        "home": 2,
+        "away": 4
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -75942,7 +75951,7 @@
       "competition_category": "europe",
       "competition_flag": "🇪🇺",
       "kickoff_jst": "2026-12-10T05:00:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "LEAGUE_STAGE",
       "matchday": 6,
       "home_id": 4,
@@ -75953,7 +75962,10 @@
       "away_ja": "インテル",
       "away_en": "Inter",
       "away_crest": "https://crests.football-data.org/108.png",
-      "score": null,
+      "score": {
+        "home": 2,
+        "away": 1
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -75978,7 +75990,7 @@
       "competition_category": "europe",
       "competition_flag": "🇪🇺",
       "kickoff_jst": "2026-12-10T05:00:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "LEAGUE_STAGE",
       "matchday": 6,
       "home_id": 674,
@@ -75989,7 +76001,10 @@
       "away_ja": "アトレティコ・マドリー",
       "away_en": "Atleti",
       "away_crest": "https://crests.football-data.org/78.png",
-      "score": null,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
       "japanese_players": [
         {
           "name_ja": "佐野航大",
@@ -76020,7 +76035,7 @@
       "competition_category": "europe",
       "competition_flag": "🇪🇺",
       "kickoff_jst": "2026-12-10T05:00:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "LEAGUE_STAGE",
       "matchday": 6,
       "home_id": 64,
@@ -76031,7 +76046,10 @@
       "away_ja": "ポルト",
       "away_en": "Porto",
       "away_crest": "https://crests.football-data.org/503.png",
-      "score": null,
+      "score": {
+        "home": 1,
+        "away": 2
+      },
       "japanese_players": [
         {
           "name_ja": "遠藤航",
@@ -76062,7 +76080,7 @@
       "competition_category": "europe",
       "competition_flag": "🇪🇺",
       "kickoff_jst": "2026-12-10T05:00:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "LEAGUE_STAGE",
       "matchday": 6,
       "home_id": 546,
@@ -76073,7 +76091,10 @@
       "away_ja": "ボデ／グリムト",
       "away_en": "Bodø/Glimt",
       "away_crest": "https://crests.football-data.org/5721.png",
-      "score": null,
+      "score": {
+        "home": 4,
+        "away": 0
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -76098,7 +76119,7 @@
       "competition_category": "europe",
       "competition_flag": "🇪🇺",
       "kickoff_jst": "2026-12-10T05:00:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "LEAGUE_STAGE",
       "matchday": 6,
       "home_id": 2016,
@@ -76109,7 +76130,10 @@
       "away_ja": "Fenerbahçe",
       "away_en": "Fenerbahçe",
       "away_crest": "https://crests.football-data.org/613.png",
-      "score": null,
+      "score": {
+        "home": 2,
+        "away": 2
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -76134,7 +76158,7 @@
       "competition_category": "europe",
       "competition_flag": "🇪🇺",
       "kickoff_jst": "2026-12-10T05:00:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "LEAGUE_STAGE",
       "matchday": 6,
       "home_id": 10,
@@ -76145,7 +76169,10 @@
       "away_ja": "リール",
       "away_en": "Lille",
       "away_crest": "https://crests.football-data.org/521.png",
-      "score": null,
+      "score": {
+        "home": 0,
+        "away": 1
+      },
       "japanese_players": [
         {
           "name_ja": "上田綺世",
@@ -76166,6 +76193,15 @@
           "label": "Lemino（Leminoプレミアム）",
           "url": "https://lemino.docomo.ne.jp/leminonews/articles/lemino-uefa-champions-league-2026-27-livestreaming-all-matches-announcement",
           "source": "league_guides"
+        }
+      ],
+      "highlights": [
+        {
+          "broadcaster": "WOWOW",
+          "video_id": "Fozfu_6uzXI",
+          "url": "https://youtu.be/Fozfu_6uzXI",
+          "title": "【CLトピック】リール 上田綺世 試合開始直後に決勝弾炸裂でPlayer of the Match！【WOWOW】",
+          "yt_published": "2026-12-10"
         }
       ]
     },
@@ -88034,8 +88070,8 @@
       "_source": "openligadb"
     }
   ],
-  "updated_openligadb": "2026-12-10T19:13:32.359495+09:00",
-  "updated_yt_highlights": "2026-12-10T19:14:14.105037+09:00",
-  "updated_uefa_secondary": "2026-12-10T19:14:49.233816+09:00",
-  "updated_domestic_cups": "2026-12-10T19:15:07.723335+09:00"
+  "updated_openligadb": "2026-12-11T02:28:35.475997+09:00",
+  "updated_yt_highlights": "2026-12-11T02:29:14.186422+09:00",
+  "updated_uefa_secondary": "2026-12-11T02:30:04.052857+09:00",
+  "updated_domestic_cups": "2026-12-11T02:30:22.487739+09:00"
 }
