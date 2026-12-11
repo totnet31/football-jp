@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:49:44.581861+09:00",
+  "updated": "2026-12-12T07:01:33.896157+09:00",
   "date_from": "2026-12-05",
   "date_to": "2026-12-26",
   "match_count": 2249,
@@ -77707,7 +77707,7 @@
       "competition_category": "league",
       "competition_flag": "🇩🇪",
       "kickoff_jst": "2026-12-12T04:30:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 13,
       "home_id": 7,
@@ -77718,7 +77718,10 @@
       "away_ja": "Schalke",
       "away_en": "Schalke",
       "away_crest": "https://crests.football-data.org/6.png",
-      "score": null,
+      "score": {
+        "home": 1,
+        "away": 3
+      },
       "japanese_players": [
         {
           "name_ja": "田中聡",
@@ -77777,7 +77780,7 @@
       "competition_category": "league",
       "competition_flag": "🇫🇷",
       "kickoff_jst": "2026-12-12T04:45:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 14,
       "home_id": 519,
@@ -77788,7 +77791,10 @@
       "away_ja": "トゥールーズ",
       "away_en": "Toulouse",
       "away_crest": "https://crests.football-data.org/511.png",
-      "score": null,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -77806,7 +77812,7 @@
       "competition_category": "league",
       "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "kickoff_jst": "2026-12-12T05:00:00+09:00",
-      "status": "SCHEDULED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 21,
       "home_id": 60,
@@ -77817,7 +77823,10 @@
       "away_ja": "レクサム",
       "away_en": "Wrexham",
       "away_crest": "https://crests.football-data.org/404.png",
-      "score": null,
+      "score": {
+        "home": 1,
+        "away": 0
+      },
       "japanese_players": [
         {
           "name_ja": "伊藤敦樹",
@@ -77841,7 +77850,7 @@
       "competition_category": "league",
       "competition_flag": "🇪🇸",
       "kickoff_jst": "2026-12-12T05:00:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 16,
       "home_id": 285,
@@ -77852,7 +77861,10 @@
       "away_ja": "セビージャ",
       "away_en": "Sevilla FC",
       "away_crest": "https://crests.football-data.org/559.png",
-      "score": null,
+      "score": {
+        "home": 0,
+        "away": 0
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -77876,7 +77888,7 @@
       "competition_category": "league",
       "competition_flag": "🇵🇹",
       "kickoff_jst": "2026-12-12T05:15:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 14,
       "home_id": 5527,
@@ -77887,7 +77899,10 @@
       "away_ja": "アロウカ",
       "away_en": "Arouca",
       "away_crest": "https://crests.football-data.org/712.png",
-      "score": null,
+      "score": {
+        "home": 0,
+        "away": 1
+      },
       "japanese_players": [
         {
           "name_ja": "福井太智",
@@ -88686,8 +88701,8 @@
       "_source": "openligadb"
     }
   ],
-  "updated_openligadb": "2026-12-12T03:52:24.021950+09:00",
-  "updated_yt_highlights": "2026-12-12T03:53:40.083243+09:00",
-  "updated_uefa_secondary": "2026-12-12T03:54:15.604942+09:00",
-  "updated_domestic_cups": "2026-12-12T03:54:32.784664+09:00"
+  "updated_openligadb": "2026-12-12T07:04:26.935427+09:00",
+  "updated_yt_highlights": "2026-12-12T07:05:04.018466+09:00",
+  "updated_uefa_secondary": "2026-12-12T07:05:34.940511+09:00",
+  "updated_domestic_cups": "2026-12-12T07:05:52.096224+09:00"
 }
