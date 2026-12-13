@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:02:38.652003+09:00",
+  "updated": "2026-12-13T10:05:23.255322+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -4332,6 +4332,18 @@
           "playedMatches": 13
         },
         {
+          "player_id": 121007,
+          "player_name": "Rodrigo Zalazar",
+          "nationality": "Uruguay",
+          "team_id": 498,
+          "team_ja": "スポルティングCP",
+          "team_crest": "https://crests.football-data.org/498.png",
+          "goals": 5,
+          "assists": 1,
+          "penalties": null,
+          "playedMatches": 12
+        },
+        {
           "player_id": 182080,
           "player_name": "Leandro Antonetti",
           "nationality": "Spain",
@@ -4486,18 +4498,6 @@
           "assists": null,
           "penalties": null,
           "playedMatches": 10
-        },
-        {
-          "player_id": 121007,
-          "player_name": "Rodrigo Zalazar",
-          "nationality": "Uruguay",
-          "team_id": 498,
-          "team_ja": "スポルティングCP",
-          "team_crest": "https://crests.football-data.org/498.png",
-          "goals": 3,
-          "assists": 1,
-          "penalties": null,
-          "playedMatches": 12
         },
         {
           "player_id": 263535,
@@ -4723,7 +4723,7 @@
           "team_ja": "スポルティングCP",
           "team_crest": "https://crests.football-data.org/498.png",
           "goals": 2,
-          "assists": 2,
+          "assists": 3,
           "penalties": null,
           "playedMatches": 13
         },
