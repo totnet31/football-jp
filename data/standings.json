@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:54:46.917174+09:00",
+  "updated": "2026-12-15T03:12:27.804541+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -1429,6 +1429,21 @@
             },
             {
               "position": 9,
+              "team_id": 102,
+              "team_ja": "アタランタ",
+              "team_crest": "https://crests.football-data.org/102.png",
+              "playedGames": 15,
+              "won": 6,
+              "draw": 4,
+              "lost": 5,
+              "points": 22,
+              "goalsFor": 26,
+              "goalsAgainst": 27,
+              "goalDifference": -1,
+              "form": null
+            },
+            {
+              "position": 10,
               "team_id": 113,
               "team_ja": "ナポリ",
               "team_crest": "https://crests.football-data.org/113.png",
@@ -1443,33 +1458,18 @@
               "form": null
             },
             {
-              "position": 10,
-              "team_id": 102,
-              "team_ja": "アタランタ",
-              "team_crest": "https://crests.football-data.org/102.png",
-              "playedGames": 14,
-              "won": 5,
-              "draw": 4,
-              "lost": 5,
-              "points": 19,
-              "goalsFor": 25,
-              "goalsAgainst": 27,
-              "goalDifference": -2,
-              "form": null
-            },
-            {
               "position": 11,
               "team_id": 107,
               "team_ja": "ジェノア",
               "team_crest": "https://crests.football-data.org/107.png",
-              "playedGames": 14,
+              "playedGames": 15,
               "won": 5,
               "draw": 2,
-              "lost": 7,
+              "lost": 8,
               "points": 17,
               "goalsFor": 15,
-              "goalsAgainst": 22,
-              "goalDifference": -7,
+              "goalsAgainst": 23,
+              "goalDifference": -8,
               "form": null
             },
             {
