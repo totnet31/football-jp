@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:08:10.471351+09:00",
+  "updated": "2026-12-15T07:01:23.375070+09:00",
   "date_from": "2026-12-08",
   "date_to": "2026-12-29",
   "match_count": 2288,
@@ -80785,7 +80785,7 @@
       "competition_category": "league",
       "competition_flag": "🇮🇹",
       "kickoff_jst": "2026-12-15T02:30:00+09:00",
-      "status": "FINISHED",
+      "status": "TIMED",
       "stage": "REGULAR_SEASON",
       "matchday": 15,
       "home_id": 102,
@@ -80796,10 +80796,7 @@
       "away_ja": "ジェノア",
       "away_en": "Genoa",
       "away_crest": "https://crests.football-data.org/107.png",
-      "score": {
-        "home": 1,
-        "away": 0
-      },
+      "score": null,
       "japanese_players": [],
       "broadcasters": [
         {
@@ -80846,7 +80843,7 @@
       "competition_category": "league",
       "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
       "kickoff_jst": "2026-12-15T05:00:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 15,
       "home_id": 322,
@@ -80857,7 +80854,10 @@
       "away_ja": "トッテナム",
       "away_en": "Tottenham",
       "away_crest": "https://crests.football-data.org/73.png",
-      "score": null,
+      "score": {
+        "home": 2,
+        "away": 0
+      },
       "japanese_players": [
         {
           "name_ja": "守田英正",
@@ -80881,7 +80881,7 @@
       "competition_category": "league",
       "competition_flag": "🇪🇸",
       "kickoff_jst": "2026-12-15T05:00:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 16,
       "home_id": 80,
@@ -80892,7 +80892,10 @@
       "away_ja": "セルタ",
       "away_en": "Celta",
       "away_crest": "https://crests.football-data.org/558.png",
-      "score": null,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -80916,7 +80919,7 @@
       "competition_category": "league",
       "competition_flag": "🇵🇹",
       "kickoff_jst": "2026-12-15T05:15:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 14,
       "home_id": 1903,
@@ -80927,7 +80930,10 @@
       "away_ja": "ブラガ",
       "away_en": "Braga",
       "away_crest": "https://crests.football-data.org/5613.png",
-      "score": null,
+      "score": {
+        "home": 2,
+        "away": 2
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -90506,8 +90512,8 @@
       "_source": "openligadb"
     }
   ],
-  "updated_openligadb": "2026-12-15T03:10:56.421138+09:00",
-  "updated_yt_highlights": "2026-12-15T03:12:27.210832+09:00",
-  "updated_uefa_secondary": "2026-12-15T03:13:02.788851+09:00",
-  "updated_domestic_cups": "2026-12-15T03:13:21.884919+09:00"
+  "updated_openligadb": "2026-12-15T07:04:10.102209+09:00",
+  "updated_yt_highlights": "2026-12-15T07:04:45.545287+09:00",
+  "updated_uefa_secondary": "2026-12-15T07:05:20.959282+09:00",
+  "updated_domestic_cups": "2026-12-15T07:05:38.505844+09:00"
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T03:09:17.859222+09:00",
+  "updated": "2026-12-15T07:02:30.155366+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -66,6 +66,18 @@
           "playedMatches": 15
         },
         {
+          "player_id": 4359,
+          "player_name": "Oliver McBurnie",
+          "nationality": "Scotland",
+          "team_id": 322,
+          "team_ja": "ハル・シティ",
+          "team_crest": "https://crests.football-data.org/322.png",
+          "goals": 7,
+          "assists": 3,
+          "penalties": 3,
+          "playedMatches": 14
+        },
+        {
           "player_id": 6396,
           "player_name": "Marcus Tavernier",
           "nationality": "England",
@@ -124,18 +136,6 @@
           "assists": 5,
           "penalties": null,
           "playedMatches": 15
-        },
-        {
-          "player_id": 4359,
-          "player_name": "Oliver McBurnie",
-          "nationality": "Scotland",
-          "team_id": 322,
-          "team_ja": "ハル・シティ",
-          "team_crest": "https://crests.football-data.org/322.png",
-          "goals": 6,
-          "assists": 3,
-          "penalties": 2,
-          "playedMatches": 13
         },
         {
           "player_id": 171,
@@ -303,7 +303,7 @@
           "goals": 4,
           "assists": 3,
           "penalties": null,
-          "playedMatches": 13
+          "playedMatches": 14
         },
         {
           "player_id": 264300,
@@ -1297,9 +1297,9 @@
           "team_ja": "エスパニョール",
           "team_crest": "https://crests.football-data.org/80.png",
           "goals": 8,
-          "assists": null,
+          "assists": 1,
           "penalties": null,
-          "playedMatches": 15
+          "playedMatches": 16
         },
         {
           "player_id": 16739,
@@ -1803,7 +1803,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 15
+          "playedMatches": 16
         },
         {
           "player_id": 32415,
@@ -2451,7 +2451,7 @@
           "goals": 12,
           "assists": 1,
           "penalties": 3,
-          "playedMatches": 13
+          "playedMatches": 14
         },
         {
           "player_id": 120679,
@@ -2460,7 +2460,7 @@
           "team_id": 102,
           "team_ja": "アタランタ",
           "team_crest": "https://crests.football-data.org/102.png",
-          "goals": 9,
+          "goals": 10,
           "assists": 2,
           "penalties": null,
           "playedMatches": 15
@@ -2778,6 +2778,18 @@
           "playedMatches": 14
         },
         {
+          "player_id": 133547,
+          "player_name": "Nick Woltemade",
+          "nationality": "Germany",
+          "team_id": 109,
+          "team_ja": "ユヴェントス",
+          "team_crest": "https://crests.football-data.org/109.png",
+          "goals": 4,
+          "assists": 1,
+          "penalties": null,
+          "playedMatches": 13
+        },
+        {
           "player_id": 120722,
           "player_name": "Tomáš Bobček",
           "nationality": "Slovakia",
@@ -2811,7 +2823,7 @@
           "goals": 3,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 14
+          "playedMatches": 15
         },
         {
           "player_id": 192382,
@@ -2883,7 +2895,7 @@
           "goals": 3,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 14
+          "playedMatches": 15
         },
         {
           "player_id": 299423,
@@ -3016,18 +3028,6 @@
           "assists": 4,
           "penalties": null,
           "playedMatches": 15
-        },
-        {
-          "player_id": 217678,
-          "player_name": "Samuel Mbangula",
-          "nationality": "Belgium",
-          "team_id": 103,
-          "team_ja": "ボローニャ",
-          "team_crest": "https://crests.football-data.org/103.png",
-          "goals": 3,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 12
         }
       ]
     },
@@ -4257,7 +4257,7 @@
           "goals": 16,
           "assists": 4,
           "penalties": 4,
-          "playedMatches": 13
+          "playedMatches": 14
         },
         {
           "player_id": 32386,
@@ -4293,7 +4293,7 @@
           "goals": 8,
           "assists": 4,
           "penalties": null,
-          "playedMatches": 13
+          "playedMatches": 14
         },
         {
           "player_id": 81391,
@@ -4327,6 +4327,18 @@
           "team_ja": "ポルト",
           "team_crest": "https://crests.football-data.org/503.png",
           "goals": 7,
+          "assists": 2,
+          "penalties": null,
+          "playedMatches": 14
+        },
+        {
+          "player_id": 144579,
+          "player_name": "Pau Victor Delgado",
+          "nationality": "Spain",
+          "team_id": 5613,
+          "team_ja": "ブラガ",
+          "team_crest": "https://crests.football-data.org/5613.png",
+          "goals": 6,
           "assists": 2,
           "penalties": null,
           "playedMatches": 14
@@ -4366,18 +4378,6 @@
           "assists": 1,
           "penalties": null,
           "playedMatches": 14
-        },
-        {
-          "player_id": 144579,
-          "player_name": "Pau Victor Delgado",
-          "nationality": "Spain",
-          "team_id": 5613,
-          "team_ja": "ブラガ",
-          "team_crest": "https://crests.football-data.org/5613.png",
-          "goals": 5,
-          "assists": 2,
-          "penalties": null,
-          "playedMatches": 13
         },
         {
           "player_id": 45366,
@@ -4668,6 +4668,18 @@
           "playedMatches": 14
         },
         {
+          "player_id": 45401,
+          "player_name": "Ricardo Horta",
+          "nationality": "Portugal",
+          "team_id": 5613,
+          "team_ja": "ブラガ",
+          "team_crest": "https://crests.football-data.org/5613.png",
+          "goals": 3,
+          "assists": 1,
+          "penalties": 1,
+          "playedMatches": 11
+        },
+        {
           "player_id": 186459,
           "player_name": "Fotis Ioannidis",
           "nationality": "Greece",
@@ -4737,7 +4749,7 @@
           "goals": 2,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 13
+          "playedMatches": 14
         },
         {
           "player_id": 28770,
@@ -4834,18 +4846,6 @@
           "assists": 1,
           "penalties": null,
           "playedMatches": 14
-        },
-        {
-          "player_id": 227024,
-          "player_name": "Luis Fernando",
-          "nationality": "Brazil",
-          "team_id": 5530,
-          "team_ja": "サンタクララ",
-          "team_crest": "https://crests.football-data.org/5530.png",
-          "goals": 2,
-          "assists": null,
-          "penalties": 1,
-          "playedMatches": 12
         }
       ]
     },
