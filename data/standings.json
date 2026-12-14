@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T07:04:45.146156+09:00",
+  "updated": "2026-12-14T09:48:08.003354+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -2201,13 +2201,13 @@
               "team_ja": "ポルト",
               "team_crest": "https://crests.football-data.org/503.png",
               "playedGames": 14,
-              "won": 12,
-              "draw": 2,
+              "won": 13,
+              "draw": 1,
               "lost": 0,
-              "points": 38,
-              "goalsFor": 33,
+              "points": 40,
+              "goalsFor": 34,
               "goalsAgainst": 9,
-              "goalDifference": 24,
+              "goalDifference": 25,
               "form": null
             },
             {
@@ -2362,21 +2362,6 @@
             },
             {
               "position": 12,
-              "team_id": 9136,
-              "team_ja": "アマドーラ",
-              "team_crest": "https://crests.football-data.org/9136.png",
-              "playedGames": 14,
-              "won": 3,
-              "draw": 6,
-              "lost": 5,
-              "points": 15,
-              "goalsFor": 21,
-              "goalsAgainst": 25,
-              "goalDifference": -4,
-              "form": null
-            },
-            {
-              "position": 13,
               "team_id": 583,
               "team_ja": "モレイレンセ",
               "team_crest": "https://crests.football-data.org/583.png",
@@ -2391,7 +2376,7 @@
               "form": null
             },
             {
-              "position": 14,
+              "position": 13,
               "team_id": 5543,
               "team_ja": "ヴィトーリア",
               "team_crest": "https://crests.football-data.org/5543.png",
@@ -2403,6 +2388,21 @@
               "goalsFor": 14,
               "goalsAgainst": 14,
               "goalDifference": 0,
+              "form": null
+            },
+            {
+              "position": 14,
+              "team_id": 9136,
+              "team_ja": "アマドーラ",
+              "team_crest": "https://crests.football-data.org/9136.png",
+              "playedGames": 14,
+              "won": 3,
+              "draw": 5,
+              "lost": 6,
+              "points": 14,
+              "goalsFor": 21,
+              "goalsAgainst": 26,
+              "goalDifference": -5,
               "form": null
             },
             {
