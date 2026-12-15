@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:56:10.645283+09:00",
+  "updated": "2026-12-16T07:01:25.754220+09:00",
   "date_from": "2026-12-09",
   "date_to": "2026-12-30",
   "match_count": 2296,
@@ -80878,7 +80878,7 @@
       "competition_category": "league",
       "competition_flag": "🇪🇸",
       "kickoff_jst": "2026-12-15T05:00:00+09:00",
-      "status": "TIMED",
+      "status": "FINISHED",
       "stage": "REGULAR_SEASON",
       "matchday": 16,
       "home_id": 80,
@@ -80889,7 +80889,10 @@
       "away_ja": "セルタ",
       "away_en": "Celta",
       "away_crest": "https://crests.football-data.org/558.png",
-      "score": null,
+      "score": {
+        "home": 1,
+        "away": 1
+      },
       "japanese_players": [],
       "broadcasters": [
         {
@@ -86047,27 +86050,69 @@
       "_source_page": "2026–27 FA Cup"
     },
     {
-      "id": "CUP_FAC_2027-01-09_Brentf_HullCi",
+      "id": "CUP_FAC_2027-01-09_Shrews_Birmin",
       "competition_id": 45,
       "competition_ja": "FAカップ",
       "competition_category": "domestic_cup",
       "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "kickoff_jst": "2027-01-10T00:00:00+09:00",
+      "kickoff_jst": "2027-01-09T21:15:00+09:00",
       "status": "SCHEDULED",
       "stage": "Third round",
       "matchday": null,
-      "home_id": 402,
-      "home_ja": "ブレントフォード",
-      "home_en": "Brentford",
-      "home_crest": "https://crests.football-data.org/402.png",
-      "away_id": 322,
-      "away_ja": "ハル・シティ",
-      "away_en": "Hull City",
-      "away_crest": "https://crests.football-data.org/322.png",
+      "home_id": null,
+      "home_ja": "Shrewsbury Town",
+      "home_en": "Shrewsbury Town",
+      "home_crest": null,
+      "away_id": 332,
+      "away_ja": "バーミンガム",
+      "away_en": "Birmingham",
+      "away_crest": "https://crests.football-data.org/332.png",
       "score": null,
       "japanese_players": [
         {
-          "name_ja": "守田英正",
+          "name_ja": "岩田智輝",
+          "position": "DF",
+          "side": "away"
+        }
+      ],
+      "broadcasters": [
+        {
+          "name": "U-NEXT",
+          "label": "U-NEXT",
+          "url": "https://video.unext.jp/",
+          "source": "broadcasters_json"
+        }
+      ],
+      "_source": "wikipedia",
+      "_source_page": "2026–27 FA Cup"
+    },
+    {
+      "id": "CUP_FAC_2027-01-09_Bolton_Burnle",
+      "competition_id": 45,
+      "competition_ja": "FAカップ",
+      "competition_category": "domestic_cup",
+      "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "kickoff_jst": "2027-01-09T21:15:00+09:00",
+      "status": "SCHEDULED",
+      "stage": "Third round",
+      "matchday": null,
+      "home_id": 60,
+      "home_ja": "ボルトン",
+      "home_en": "Bolton",
+      "home_crest": "https://crests.football-data.org/60.png",
+      "away_id": 328,
+      "away_ja": "バーンリー",
+      "away_en": "Burnley",
+      "away_crest": "https://crests.football-data.org/328.png",
+      "score": null,
+      "japanese_players": [
+        {
+          "name_ja": "伊藤敦樹",
+          "position": "MF",
+          "side": "home"
+        },
+        {
+          "name_ja": "旗手怜央",
           "position": "MF",
           "side": "away"
         }
@@ -86107,132 +86152,6 @@
           "name_ja": "前田大然",
           "position": "FW",
           "side": "home"
-        }
-      ],
-      "broadcasters": [
-        {
-          "name": "U-NEXT",
-          "label": "U-NEXT",
-          "url": "https://video.unext.jp/",
-          "source": "broadcasters_json"
-        }
-      ],
-      "_source": "wikipedia",
-      "_source_page": "2026–27 FA Cup"
-    },
-    {
-      "id": "CUP_FAC_2027-01-09_LeedsU_Crysta",
-      "competition_id": 45,
-      "competition_ja": "FAカップ",
-      "competition_category": "domestic_cup",
-      "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "kickoff_jst": "2027-01-10T00:00:00+09:00",
-      "status": "SCHEDULED",
-      "stage": "Third round",
-      "matchday": null,
-      "home_id": 341,
-      "home_ja": "リーズ",
-      "home_en": "Leeds United",
-      "home_crest": "https://crests.football-data.org/341.png",
-      "away_id": 354,
-      "away_ja": "クリスタル・パレス",
-      "away_en": "Crystal Palace",
-      "away_crest": "https://crests.football-data.org/354.png",
-      "score": null,
-      "japanese_players": [
-        {
-          "name_ja": "田中碧",
-          "position": "MF",
-          "side": "home"
-        },
-        {
-          "name_ja": "鎌田大地",
-          "position": "MF",
-          "side": "away"
-        },
-        {
-          "name_ja": "冨安健洋",
-          "position": "DF",
-          "side": "away"
-        }
-      ],
-      "broadcasters": [
-        {
-          "name": "U-NEXT",
-          "label": "U-NEXT",
-          "url": "https://video.unext.jp/",
-          "source": "broadcasters_json"
-        }
-      ],
-      "_source": "wikipedia",
-      "_source_page": "2026–27 FA Cup"
-    },
-    {
-      "id": "CUP_FAC_2027-01-09_AstonV_Bristo",
-      "competition_id": 45,
-      "competition_ja": "FAカップ",
-      "competition_category": "domestic_cup",
-      "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "kickoff_jst": "2027-01-10T00:00:00+09:00",
-      "status": "SCHEDULED",
-      "stage": "Third round",
-      "matchday": null,
-      "home_id": 58,
-      "home_ja": "アストン・ヴィラ",
-      "home_en": "Aston Villa",
-      "home_crest": "https://crests.football-data.org/58.png",
-      "away_id": 387,
-      "away_ja": "ブリストル・シティ",
-      "away_en": "Bristol City",
-      "away_crest": "https://crests.football-data.org/387.png",
-      "score": null,
-      "japanese_players": [
-        {
-          "name_ja": "鈴木彩艶",
-          "position": "GK",
-          "side": "home"
-        },
-        {
-          "name_ja": "平河悠",
-          "position": "FW/MF",
-          "side": "away"
-        }
-      ],
-      "broadcasters": [
-        {
-          "name": "U-NEXT",
-          "label": "U-NEXT",
-          "url": "https://video.unext.jp/",
-          "source": "broadcasters_json"
-        }
-      ],
-      "_source": "wikipedia",
-      "_source_page": "2026–27 FA Cup"
-    },
-    {
-      "id": "CUP_FAC_2027-01-09_Shrews_Birmin",
-      "competition_id": 45,
-      "competition_ja": "FAカップ",
-      "competition_category": "domestic_cup",
-      "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "kickoff_jst": "2027-01-10T00:00:00+09:00",
-      "status": "SCHEDULED",
-      "stage": "Third round",
-      "matchday": null,
-      "home_id": null,
-      "home_ja": "Shrewsbury Town",
-      "home_en": "Shrewsbury Town",
-      "home_crest": null,
-      "away_id": 332,
-      "away_ja": "バーミンガム",
-      "away_en": "Birmingham",
-      "away_crest": "https://crests.football-data.org/332.png",
-      "score": null,
-      "japanese_players": [
-        {
-          "name_ja": "岩田智輝",
-          "position": "DF",
-          "side": "away"
         }
       ],
       "broadcasters": [
@@ -86321,48 +86240,6 @@
       "_source_page": "2026–27 FA Cup"
     },
     {
-      "id": "CUP_FAC_2027-01-09_Bolton_Burnle",
-      "competition_id": 45,
-      "competition_ja": "FAカップ",
-      "competition_category": "domestic_cup",
-      "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
-      "kickoff_jst": "2027-01-10T00:00:00+09:00",
-      "status": "SCHEDULED",
-      "stage": "Third round",
-      "matchday": null,
-      "home_id": 60,
-      "home_ja": "ボルトン",
-      "home_en": "Bolton",
-      "home_crest": "https://crests.football-data.org/60.png",
-      "away_id": 328,
-      "away_ja": "バーンリー",
-      "away_en": "Burnley",
-      "away_crest": "https://crests.football-data.org/328.png",
-      "score": null,
-      "japanese_players": [
-        {
-          "name_ja": "伊藤敦樹",
-          "position": "MF",
-          "side": "home"
-        },
-        {
-          "name_ja": "旗手怜央",
-          "position": "MF",
-          "side": "away"
-        }
-      ],
-      "broadcasters": [
-        {
-          "name": "U-NEXT",
-          "label": "U-NEXT",
-          "url": "https://video.unext.jp/",
-          "source": "broadcasters_json"
-        }
-      ],
-      "_source": "wikipedia",
-      "_source_page": "2026–27 FA Cup"
-    },
-    {
       "id": "CUP_FAC_2027-01-09_Nottin_Liverp",
       "competition_id": 45,
       "competition_ja": "FAカップ",
@@ -86385,6 +86262,95 @@
         {
           "name_ja": "遠藤航",
           "position": "DF/MF",
+          "side": "away"
+        }
+      ],
+      "broadcasters": [
+        {
+          "name": "U-NEXT",
+          "label": "U-NEXT",
+          "url": "https://video.unext.jp/",
+          "source": "broadcasters_json"
+        }
+      ],
+      "_source": "wikipedia",
+      "_source_page": "2026–27 FA Cup"
+    },
+    {
+      "id": "CUP_FAC_2027-01-09_LeedsU_Crysta",
+      "competition_id": 45,
+      "competition_ja": "FAカップ",
+      "competition_category": "domestic_cup",
+      "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "kickoff_jst": "2027-01-10T02:45:00+09:00",
+      "status": "SCHEDULED",
+      "stage": "Third round",
+      "matchday": null,
+      "home_id": 341,
+      "home_ja": "リーズ",
+      "home_en": "Leeds United",
+      "home_crest": "https://crests.football-data.org/341.png",
+      "away_id": 354,
+      "away_ja": "クリスタル・パレス",
+      "away_en": "Crystal Palace",
+      "away_crest": "https://crests.football-data.org/354.png",
+      "score": null,
+      "japanese_players": [
+        {
+          "name_ja": "田中碧",
+          "position": "MF",
+          "side": "home"
+        },
+        {
+          "name_ja": "鎌田大地",
+          "position": "MF",
+          "side": "away"
+        },
+        {
+          "name_ja": "冨安健洋",
+          "position": "DF",
+          "side": "away"
+        }
+      ],
+      "broadcasters": [
+        {
+          "name": "U-NEXT",
+          "label": "U-NEXT",
+          "url": "https://video.unext.jp/",
+          "source": "broadcasters_json"
+        }
+      ],
+      "_source": "wikipedia",
+      "_source_page": "2026–27 FA Cup"
+    },
+    {
+      "id": "CUP_FAC_2027-01-09_AstonV_Bristo",
+      "competition_id": 45,
+      "competition_ja": "FAカップ",
+      "competition_category": "domestic_cup",
+      "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "kickoff_jst": "2027-01-10T02:45:00+09:00",
+      "status": "SCHEDULED",
+      "stage": "Third round",
+      "matchday": null,
+      "home_id": 58,
+      "home_ja": "アストン・ヴィラ",
+      "home_en": "Aston Villa",
+      "home_crest": "https://crests.football-data.org/58.png",
+      "away_id": 387,
+      "away_ja": "ブリストル・シティ",
+      "away_en": "Bristol City",
+      "away_crest": "https://crests.football-data.org/387.png",
+      "score": null,
+      "japanese_players": [
+        {
+          "name_ja": "鈴木彩艶",
+          "position": "GK",
+          "side": "home"
+        },
+        {
+          "name_ja": "平河悠",
+          "position": "FW/MF",
           "side": "away"
         }
       ],
@@ -86423,6 +86389,43 @@
           "name_ja": "坂元達裕",
           "position": "MF",
           "side": "home"
+        }
+      ],
+      "broadcasters": [
+        {
+          "name": "U-NEXT",
+          "label": "U-NEXT",
+          "url": "https://video.unext.jp/",
+          "source": "broadcasters_json"
+        }
+      ],
+      "_source": "wikipedia",
+      "_source_page": "2026–27 FA Cup"
+    },
+    {
+      "id": "CUP_FAC_2027-01-10_Brentf_HullCi",
+      "competition_id": 45,
+      "competition_ja": "FAカップ",
+      "competition_category": "domestic_cup",
+      "competition_flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+      "kickoff_jst": "2027-01-10T23:30:00+09:00",
+      "status": "SCHEDULED",
+      "stage": "Third round",
+      "matchday": null,
+      "home_id": 402,
+      "home_ja": "ブレントフォード",
+      "home_en": "Brentford",
+      "home_crest": "https://crests.football-data.org/402.png",
+      "away_id": 322,
+      "away_ja": "ハル・シティ",
+      "away_en": "Hull City",
+      "away_crest": "https://crests.football-data.org/322.png",
+      "score": null,
+      "japanese_players": [
+        {
+          "name_ja": "守田英正",
+          "position": "MF",
+          "side": "away"
         }
       ],
       "broadcasters": [
@@ -90769,8 +90772,8 @@
       "_source": "openligadb"
     }
   ],
-  "updated_openligadb": "2026-12-16T00:58:55.630847+09:00",
-  "updated_yt_highlights": "2026-12-16T01:00:09.919917+09:00",
-  "updated_uefa_secondary": "2026-12-16T01:00:42.633646+09:00",
-  "updated_domestic_cups": "2026-12-16T01:00:59.725385+09:00"
+  "updated_openligadb": "2026-12-16T07:04:01.622529+09:00",
+  "updated_yt_highlights": "2026-12-16T07:04:36.925880+09:00",
+  "updated_uefa_secondary": "2026-12-16T07:05:16.441959+09:00",
+  "updated_domestic_cups": "2026-12-16T07:05:35.269068+09:00"
 }
