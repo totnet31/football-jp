@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:05:35.730409+09:00",
+  "updated": "2026-12-17T11:07:50.192899+09:00",
   "wikipedia_pages": {
     "64": {
       "title": "2026–27 Liverpool F.C. season",
@@ -31424,7 +31424,7 @@
     "682": {
       "title": null,
       "boxes": [],
-      "fetched_at": "2026-12-17T07:04:33.323923+09:00"
+      "fetched_at": "2026-12-17T11:06:40.827132+09:00"
     },
     "1915": {
       "title": null,
@@ -31433,7 +31433,7 @@
     "6806": {
       "title": null,
       "boxes": [],
-      "fetched_at": "2026-12-17T07:04:38.986421+09:00"
+      "fetched_at": "2026-12-17T11:06:46.479682+09:00"
     },
     "498": {
       "title": "2025–26 Sporting CP season",
@@ -34633,7 +34633,7 @@
     "674": {
       "title": null,
       "boxes": [],
-      "fetched_at": "2026-12-17T07:04:36.999885+09:00"
+      "fetched_at": "2026-12-17T11:06:44.503180+09:00"
     },
     "95": {
       "title": "2026–27 Valencia CF season",
@@ -36346,7 +36346,7 @@
     "712": {
       "title": null,
       "boxes": [],
-      "fetched_at": "2026-12-17T07:04:40.947654+09:00"
+      "fetched_at": "2026-12-17T11:06:48.407564+09:00"
     },
     "58": {
       "title": "2026–27 Aston Villa F.C. season",
@@ -39158,7 +39158,7 @@
     "104": {
       "title": null,
       "boxes": [],
-      "fetched_at": "2026-12-17T07:04:29.659775+09:00"
+      "fetched_at": "2026-12-17T11:06:37.109065+09:00"
     },
     "523": {
       "title": "2026–27 Olympique Lyonnais season",
@@ -61263,7 +61263,18 @@
         "side": "away"
       }
     ],
-    "CUP_EFL_2026-12-16_Crysta_Sunder": [],
+    "CUP_EFL_2026-12-16_Crysta_Sunder": [
+      {
+        "type": "goal",
+        "player_ja": "Timber",
+        "player_en": "Timber",
+        "is_japanese": false,
+        "minute": 42,
+        "minute_raw": "42",
+        "note": "",
+        "side": "home"
+      }
+    ],
     "CUP_KNVB_2026-12-16_GVVV_Feyeno": [
       {
         "type": "goal",
@@ -61336,6 +61347,132 @@
         "minute_raw": "90+3",
         "note": "pen.",
         "side": "away"
+      }
+    ],
+    "CUP_CDR_2026-12-16_SantAn_Valenc": [
+      {
+        "type": "goal",
+        "player_ja": "García",
+        "player_en": "García",
+        "is_japanese": false,
+        "minute": 31,
+        "minute_raw": "31",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Duro",
+        "player_en": "Duro",
+        "is_japanese": false,
+        "minute": 58,
+        "minute_raw": "58",
+        "note": "",
+        "side": "away"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Duro",
+        "player_en": "Duro",
+        "is_japanese": false,
+        "minute": 91,
+        "minute_raw": "90+1",
+        "note": "pen.",
+        "side": "away"
+      }
+    ],
+    "CUP_EFL_2026-12-16_Liverp_Bourne": [
+      {
+        "type": "goal",
+        "player_ja": "McConnell",
+        "player_en": "McConnell",
+        "is_japanese": false,
+        "minute": 36,
+        "minute_raw": "36",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Muñoz",
+        "player_en": "Muñoz",
+        "is_japanese": false,
+        "minute": 40,
+        "minute_raw": "40",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Muñoz",
+        "player_en": "Muñoz",
+        "is_japanese": false,
+        "minute": 50,
+        "minute_raw": "50",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Nyoni",
+        "player_en": "Nyoni",
+        "is_japanese": false,
+        "minute": 58,
+        "minute_raw": "58",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Diakité",
+        "player_en": "Diakité",
+        "is_japanese": false,
+        "minute": 62,
+        "minute_raw": "62",
+        "note": "",
+        "side": "away"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Adli",
+        "player_en": "Adli",
+        "is_japanese": false,
+        "minute": 73,
+        "minute_raw": "73",
+        "note": "",
+        "side": "away"
+      }
+    ],
+    "CUP_KNVB_2026-12-16_PSVEin_Vitess": [
+      {
+        "type": "goal",
+        "player_ja": "Lammers",
+        "player_en": "Lammers",
+        "is_japanese": false,
+        "minute": 56,
+        "minute_raw": "56",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Lammers",
+        "player_en": "Lammers",
+        "is_japanese": false,
+        "minute": 62,
+        "minute_raw": "62",
+        "note": "",
+        "side": "home"
+      },
+      {
+        "type": "goal",
+        "player_ja": "Pepi",
+        "player_en": "Pepi",
+        "is_japanese": false,
+        "minute": 60,
+        "minute_raw": "60",
+        "note": "",
+        "side": "home"
       }
     ]
   }
