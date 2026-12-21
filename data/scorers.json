@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:51:33.120806+09:00",
+  "updated": "2026-12-22T07:02:31.437093+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -39,7 +39,7 @@
           "goals": 9,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 14
+          "playedMatches": 15
         },
         {
           "player_id": 8076,
@@ -52,6 +52,18 @@
           "assists": 3,
           "penalties": 1,
           "playedMatches": 16
+        },
+        {
+          "player_id": 260718,
+          "player_name": "Alysson",
+          "nationality": "Brazil",
+          "team_id": 58,
+          "team_ja": "アストン・ヴィラ",
+          "team_crest": "https://crests.football-data.org/58.png",
+          "goals": 8,
+          "assists": null,
+          "penalties": null,
+          "playedMatches": 15
         },
         {
           "player_id": 171995,
@@ -135,7 +147,7 @@
           "goals": 6,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 15
+          "playedMatches": 16
         },
         {
           "player_id": 8273,
@@ -148,18 +160,6 @@
           "assists": 4,
           "penalties": 2,
           "playedMatches": 16
-        },
-        {
-          "player_id": 260718,
-          "player_name": "Alysson",
-          "nationality": "Brazil",
-          "team_id": 58,
-          "team_ja": "アストン・ヴィラ",
-          "team_crest": "https://crests.football-data.org/58.png",
-          "goals": 6,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 14
         },
         {
           "player_id": 131260,
@@ -207,7 +207,7 @@
           "goals": 5,
           "assists": 3,
           "penalties": null,
-          "playedMatches": 6
+          "playedMatches": 7
         },
         {
           "player_id": 133242,
@@ -279,7 +279,7 @@
           "goals": 4,
           "assists": 3,
           "penalties": 1,
-          "playedMatches": 15
+          "playedMatches": 16
         },
         {
           "player_id": 77641,
@@ -519,7 +519,7 @@
           "goals": 3,
           "assists": 5,
           "penalties": null,
-          "playedMatches": 15
+          "playedMatches": 16
         },
         {
           "player_id": 99120,
@@ -1431,7 +1431,7 @@
           "goals": 6,
           "assists": 6,
           "penalties": 2,
-          "playedMatches": 16
+          "playedMatches": 17
         },
         {
           "player_id": 11733,
@@ -1527,7 +1527,7 @@
           "goals": 5,
           "assists": null,
           "penalties": null,
-          "playedMatches": 13
+          "playedMatches": 14
         },
         {
           "player_id": 133276,
@@ -1614,6 +1614,18 @@
           "playedMatches": 16
         },
         {
+          "player_id": 157135,
+          "player_name": "Nico Williams",
+          "nationality": "Spain",
+          "team_id": 77,
+          "team_ja": "アスレティック・ビルバオ",
+          "team_crest": "https://crests.football-data.org/77.png",
+          "goals": 4,
+          "assists": 2,
+          "penalties": null,
+          "playedMatches": 16
+        },
+        {
           "player_id": 156746,
           "player_name": "Iván Romero",
           "nationality": "Spain",
@@ -1635,7 +1647,7 @@
           "goals": 4,
           "assists": 2,
           "penalties": 1,
-          "playedMatches": 16
+          "playedMatches": 17
         },
         {
           "player_id": 180137,
@@ -1695,7 +1707,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 16
+          "playedMatches": 17
         },
         {
           "player_id": 33132,
@@ -1743,7 +1755,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 16
+          "playedMatches": 17
         },
         {
           "player_id": 7672,
@@ -1758,16 +1770,16 @@
           "playedMatches": 10
         },
         {
-          "player_id": 157135,
-          "player_name": "Nico Williams",
+          "player_id": 101870,
+          "player_name": "Roberto Navarro",
           "nationality": "Spain",
           "team_id": 77,
           "team_ja": "アスレティック・ビルバオ",
           "team_crest": "https://crests.football-data.org/77.png",
           "goals": 3,
-          "assists": 2,
+          "assists": null,
           "penalties": null,
-          "playedMatches": 15
+          "playedMatches": 17
         },
         {
           "player_id": 126878,
@@ -1777,9 +1789,9 @@
           "team_ja": "アスレティック・ビルバオ",
           "team_crest": "https://crests.football-data.org/77.png",
           "goals": 3,
-          "assists": 1,
+          "assists": 2,
           "penalties": null,
-          "playedMatches": 13
+          "playedMatches": 14
         },
         {
           "player_id": 25,
@@ -1804,18 +1816,6 @@
           "assists": 2,
           "penalties": null,
           "playedMatches": 17
-        },
-        {
-          "player_id": 32629,
-          "player_name": "Iñaki Williams",
-          "nationality": "Ghana",
-          "team_id": 77,
-          "team_ja": "アスレティック・ビルバオ",
-          "team_crest": "https://crests.football-data.org/77.png",
-          "goals": 3,
-          "assists": 4,
-          "penalties": null,
-          "playedMatches": 16
         }
       ]
     },
@@ -4254,9 +4254,9 @@
           "team_id": 1903,
           "team_ja": "ベンフィカ",
           "team_crest": "https://crests.football-data.org/1903.png",
-          "goals": 16,
-          "assists": 4,
-          "penalties": 4,
+          "goals": 18,
+          "assists": 5,
+          "penalties": 6,
           "playedMatches": 15
         },
         {
@@ -4281,7 +4281,7 @@
           "goals": 8,
           "assists": null,
           "penalties": 2,
-          "playedMatches": 14
+          "playedMatches": 15
         },
         {
           "player_id": 81391,
@@ -4308,6 +4308,18 @@
           "playedMatches": 15
         },
         {
+          "player_id": 127034,
+          "player_name": "Borja Sainz",
+          "nationality": "Spain",
+          "team_id": 503,
+          "team_ja": "ポルト",
+          "team_crest": "https://crests.football-data.org/503.png",
+          "goals": 8,
+          "assists": 2,
+          "penalties": null,
+          "playedMatches": 15
+        },
+        {
           "player_id": 150519,
           "player_name": "Gabriel Veiga",
           "nationality": "Spain",
@@ -4315,21 +4327,9 @@
           "team_ja": "ポルト",
           "team_crest": "https://crests.football-data.org/503.png",
           "goals": 7,
-          "assists": 4,
+          "assists": 5,
           "penalties": 1,
-          "playedMatches": 14
-        },
-        {
-          "player_id": 127034,
-          "player_name": "Borja Sainz",
-          "nationality": "Spain",
-          "team_id": 503,
-          "team_ja": "ポルト",
-          "team_crest": "https://crests.football-data.org/503.png",
-          "goals": 7,
-          "assists": 2,
-          "penalties": null,
-          "playedMatches": 14
+          "playedMatches": 15
         },
         {
           "player_id": 182080,
@@ -4425,7 +4425,7 @@
           "goals": 5,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 13
+          "playedMatches": 14
         },
         {
           "player_id": 1760,
@@ -4437,7 +4437,7 @@
           "goals": 4,
           "assists": 2,
           "penalties": 1,
-          "playedMatches": 14
+          "playedMatches": 15
         },
         {
           "player_id": 32309,
@@ -4476,6 +4476,18 @@
           "playedMatches": 15
         },
         {
+          "player_id": 243745,
+          "player_name": "Tamble Monteiro",
+          "nationality": "Portugal",
+          "team_id": 496,
+          "team_ja": "リオアヴェ",
+          "team_crest": "https://crests.football-data.org/496.png",
+          "goals": 4,
+          "assists": null,
+          "penalties": null,
+          "playedMatches": 15
+        },
+        {
           "player_id": 286507,
           "player_name": "João Guilherme",
           "nationality": "Brazil",
@@ -4509,6 +4521,30 @@
           "goals": 4,
           "assists": null,
           "penalties": 1,
+          "playedMatches": 9
+        },
+        {
+          "player_id": 154741,
+          "player_name": "Óscar Aranda",
+          "nationality": "Spain",
+          "team_id": 5531,
+          "team_ja": "ファマリカン",
+          "team_crest": "https://crests.football-data.org/5531.png",
+          "goals": 4,
+          "assists": 1,
+          "penalties": 1,
+          "playedMatches": 14
+        },
+        {
+          "player_id": 215434,
+          "player_name": "Samu Aghehowa",
+          "nationality": "Spain",
+          "team_id": 503,
+          "team_ja": "ポルト",
+          "team_crest": "https://crests.football-data.org/503.png",
+          "goals": 4,
+          "assists": 1,
+          "penalties": null,
           "playedMatches": 9
         },
         {
@@ -4582,18 +4618,6 @@
           "assists": 1,
           "penalties": null,
           "playedMatches": 14
-        },
-        {
-          "player_id": 243745,
-          "player_name": "Tamble Monteiro",
-          "nationality": "Portugal",
-          "team_id": 496,
-          "team_ja": "リオアヴェ",
-          "team_crest": "https://crests.football-data.org/496.png",
-          "goals": 3,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 15
         },
         {
           "player_id": 169646,
@@ -4704,6 +4728,18 @@
           "playedMatches": 11
         },
         {
+          "player_id": 206908,
+          "player_name": "Claudio Echeverri",
+          "nationality": "Argentina",
+          "team_id": 1903,
+          "team_ja": "ベンフィカ",
+          "team_crest": "https://crests.football-data.org/1903.png",
+          "goals": 3,
+          "assists": 3,
+          "penalties": null,
+          "playedMatches": 11
+        },
+        {
           "player_id": 186459,
           "player_name": "Fotis Ioannidis",
           "nationality": "Greece",
@@ -4810,42 +4846,6 @@
           "assists": 4,
           "penalties": null,
           "playedMatches": 14
-        },
-        {
-          "player_id": 39102,
-          "player_name": "William da Silva",
-          "nationality": "Brazil",
-          "team_id": 503,
-          "team_ja": "ポルト",
-          "team_crest": "https://crests.football-data.org/503.png",
-          "goals": 2,
-          "assists": 2,
-          "penalties": null,
-          "playedMatches": 11
-        },
-        {
-          "player_id": 137985,
-          "player_name": "Chiquinho",
-          "nationality": "Portugal",
-          "team_id": 7822,
-          "team_ja": "アルヴェルカ",
-          "team_crest": "https://crests.football-data.org/7822.png",
-          "goals": 2,
-          "assists": 6,
-          "penalties": 1,
-          "playedMatches": 12
-        },
-        {
-          "player_id": 82403,
-          "player_name": "Leandro Barreiro Martins",
-          "nationality": "Luxembourg",
-          "team_id": 1903,
-          "team_ja": "ベンフィカ",
-          "team_crest": "https://crests.football-data.org/1903.png",
-          "goals": 2,
-          "assists": 1,
-          "penalties": null,
-          "playedMatches": 8
         }
       ]
     },
