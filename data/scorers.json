@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:02:36.699758+09:00",
+  "updated": "2026-12-21T09:57:11.617364+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -4632,6 +4632,18 @@
           "playedMatches": 13
         },
         {
+          "player_id": 227024,
+          "player_name": "Luis Fernando",
+          "nationality": "Brazil",
+          "team_id": 5530,
+          "team_ja": "サンタクララ",
+          "team_crest": "https://crests.football-data.org/5530.png",
+          "goals": 3,
+          "assists": null,
+          "penalties": 2,
+          "playedMatches": 13
+        },
+        {
           "player_id": 180185,
           "player_name": "Gabriel Martínez",
           "nationality": "Spain",
@@ -4834,18 +4846,6 @@
           "assists": 1,
           "penalties": null,
           "playedMatches": 8
-        },
-        {
-          "player_id": 177273,
-          "player_name": "Tiago Ribeiro",
-          "nationality": "Portugal",
-          "team_id": 5530,
-          "team_ja": "サンタクララ",
-          "team_crest": "https://crests.football-data.org/5530.png",
-          "goals": 2,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 12
         }
       ]
     },
