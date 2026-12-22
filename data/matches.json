@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-22T07:01:25.442421+09:00",
+  "updated": "2026-12-22T12:02:04.283460+09:00",
   "date_from": "2026-12-15",
   "date_to": "2027-01-05",
-  "match_count": 2370,
+  "match_count": 2373,
   "_note": "累積保持モード：フェッチ窓外の過去試合データはそのまま保持される。",
   "matches": [
     {
@@ -83193,6 +83193,49 @@
       ]
     },
     {
+      "id": "CUP_CDF_2026-12-19_Racing_LeHavr",
+      "competition_id": 66,
+      "competition_ja": "クープ・ドゥ・フランス",
+      "competition_category": "domestic_cup",
+      "competition_flag": "🇫🇷",
+      "kickoff_jst": "2026-12-20T01:00:00+09:00",
+      "status": "FINISHED",
+      "stage": "Round of 64 / Group C",
+      "matchday": null,
+      "home_id": null,
+      "home_ja": "Racing Club de France",
+      "home_en": "Racing Club de France",
+      "home_crest": null,
+      "away_id": 533,
+      "away_ja": "ル・アーヴル",
+      "away_en": "Le Havre",
+      "away_crest": "https://crests.football-data.org/533.png",
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "japanese_players": [
+        {
+          "name_ja": "瀬古歩夢",
+          "position": "DF",
+          "side": "away"
+        },
+        {
+          "name_ja": "中村草太",
+          "position": "FW",
+          "side": "away"
+        },
+        {
+          "name_ja": "水多海斗",
+          "position": "MF",
+          "side": "away"
+        }
+      ],
+      "broadcasters": [],
+      "_source": "wikipedia",
+      "_source_page": "2026–27 Coupe de France"
+    },
+    {
       "id": 558479,
       "competition_id": 135,
       "competition_ja": "セリエA",
@@ -83703,6 +83746,76 @@
       ],
       "broadcasters": [],
       "_source": "openligadb"
+    },
+    {
+      "id": "CUP_CDF_2026-12-20_Lyon_Nancy",
+      "competition_id": 66,
+      "competition_ja": "クープ・ドゥ・フランス",
+      "competition_category": "domestic_cup",
+      "competition_flag": "🇫🇷",
+      "kickoff_jst": "2026-12-20T21:45:00+09:00",
+      "status": "FINISHED",
+      "stage": "Round of 64 / Group C",
+      "matchday": null,
+      "home_id": 523,
+      "home_ja": "リヨン",
+      "home_en": "Olympique Lyon",
+      "home_crest": "https://crests.football-data.org/523.png",
+      "away_id": null,
+      "away_ja": "Nancy",
+      "away_en": "Nancy",
+      "away_crest": null,
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "japanese_players": [
+        {
+          "name_ja": "中村敬斗",
+          "position": "MF",
+          "side": "home"
+        }
+      ],
+      "broadcasters": [],
+      "_source": "wikipedia",
+      "_source_page": "2026–27 Coupe de France",
+      "penalties": {
+        "home": 4,
+        "away": 1
+      }
+    },
+    {
+      "id": "CUP_CDF_2026-12-20_Valenc_Lille",
+      "competition_id": 66,
+      "competition_ja": "クープ・ドゥ・フランス",
+      "competition_category": "domestic_cup",
+      "competition_flag": "🇫🇷",
+      "kickoff_jst": "2026-12-20T21:45:00+09:00",
+      "status": "FINISHED",
+      "stage": "Round of 64 / Group C",
+      "matchday": null,
+      "home_id": null,
+      "home_ja": "Valenciennes",
+      "home_en": "Valenciennes",
+      "home_crest": null,
+      "away_id": 521,
+      "away_ja": "リール",
+      "away_en": "Lille",
+      "away_crest": "https://crests.football-data.org/521.png",
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "japanese_players": [
+        {
+          "name_ja": "上田綺世",
+          "position": "FW",
+          "side": "away"
+        }
+      ],
+      "broadcasters": [],
+      "_source": "wikipedia",
+      "_source_page": "2026–27 Coupe de France"
     },
     {
       "id": 564795,
@@ -84304,7 +84417,16 @@
       ],
       "broadcasters": [],
       "_source": "wikipedia",
-      "_source_page": "2026–27 Coupe de France"
+      "_source_page": "2026–27 Coupe de France",
+      "highlights": [
+        {
+          "broadcaster": "DAZN",
+          "video_id": "lia-UPLU2Ag",
+          "url": "https://youtu.be/lia-UPLU2Ag",
+          "title": "【南野拓実が華麗なヒールパスでゴール演出！｜リヴィエラFC×モナコ｜ハイライト】フランス・カップ ラウンド64｜2026-27シーズン",
+          "yt_published": "2026-12-20"
+        }
+      ]
     },
     {
       "id": 558485,
@@ -84745,6 +84867,15 @@
           "url": "https://www.video.unext.jp/lp/football_pack",
           "source": "league_guides"
         }
+      ],
+      "highlights": [
+        {
+          "broadcaster": "U-NEXT",
+          "video_id": "y0uylvBOs-0",
+          "url": "https://youtu.be/y0uylvBOs-0",
+          "title": "【🇯🇵鈴木彩艶がフル出場｜チェルシー v アストン・ヴィラ｜ショートハイライト】プレミアリーグ2026/27 第16節",
+          "yt_published": "2026-12-21"
+        }
       ]
     },
     {
@@ -84783,6 +84914,15 @@
           "url": "https://www.dazn.com/ja-JP/welcome",
           "source": "league_guides"
         }
+      ],
+      "highlights": [
+        {
+          "broadcaster": "DAZN Fussball",
+          "video_id": "6TnbE38HPJU",
+          "url": "https://youtu.be/6TnbE38HPJU",
+          "title": "Unterzahl-Drama in Bilbao: Athletic Bilbao - Real Betis | 17. Spieltag | LALIGA | DAZN Highlight",
+          "yt_published": "2026-12-21"
+        }
       ]
     },
     {
@@ -84804,8 +84944,8 @@
       "away_en": "Porto",
       "away_crest": "https://crests.football-data.org/503.png",
       "score": {
-        "home": 1,
-        "away": 3
+        "home": 3,
+        "away": 4
       },
       "japanese_players": [],
       "broadcasters": [
@@ -93763,8 +93903,8 @@
       "_source": "openligadb"
     }
   ],
-  "updated_openligadb": "2026-12-22T07:04:04.168103+09:00",
-  "updated_yt_highlights": "2026-12-22T07:04:36.393502+09:00",
-  "updated_uefa_secondary": "2026-12-22T07:05:13.567138+09:00",
-  "updated_domestic_cups": "2026-12-22T07:05:30.656687+09:00"
+  "updated_openligadb": "2026-12-22T12:04:50.579501+09:00",
+  "updated_yt_highlights": "2026-12-22T12:05:24.555217+09:00",
+  "updated_uefa_secondary": "2026-12-22T12:06:00.933351+09:00",
+  "updated_domestic_cups": "2026-12-22T12:06:19.896270+09:00"
 }
