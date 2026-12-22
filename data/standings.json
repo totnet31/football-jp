@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:41:43.062704+09:00",
+  "updated": "2026-12-23T07:04:36.226660+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -2230,14 +2230,14 @@
               "team_id": 498,
               "team_ja": "スポルティングCP",
               "team_crest": "https://crests.football-data.org/498.png",
-              "playedGames": 14,
+              "playedGames": 15,
               "won": 9,
               "draw": 3,
-              "lost": 2,
+              "lost": 3,
               "points": 30,
               "goalsFor": 31,
-              "goalsAgainst": 15,
-              "goalDifference": 16,
+              "goalsAgainst": 16,
+              "goalDifference": 15,
               "form": null
             },
             {
@@ -2257,6 +2257,21 @@
             },
             {
               "position": 5,
+              "team_id": 5613,
+              "team_ja": "ブラガ",
+              "team_crest": "https://crests.football-data.org/5613.png",
+              "playedGames": 15,
+              "won": 7,
+              "draw": 3,
+              "lost": 5,
+              "points": 24,
+              "goalsFor": 22,
+              "goalsAgainst": 19,
+              "goalDifference": 3,
+              "form": null
+            },
+            {
+              "position": 6,
               "team_id": 5533,
               "team_ja": "ジル・ヴィセンテ",
               "team_crest": "https://crests.football-data.org/5533.png",
@@ -2271,7 +2286,7 @@
               "form": null
             },
             {
-              "position": 6,
+              "position": 7,
               "team_id": 712,
               "team_ja": "アロウカ",
               "team_crest": "https://crests.football-data.org/712.png",
@@ -2286,33 +2301,18 @@
               "form": null
             },
             {
-              "position": 7,
-              "team_id": 5613,
-              "team_ja": "ブラガ",
-              "team_crest": "https://crests.football-data.org/5613.png",
-              "playedGames": 14,
-              "won": 6,
-              "draw": 3,
-              "lost": 5,
-              "points": 21,
-              "goalsFor": 19,
-              "goalsAgainst": 17,
-              "goalDifference": 2,
-              "form": null
-            },
-            {
               "position": 8,
               "team_id": 5527,
               "team_ja": "Acad. Viseu",
               "team_crest": "https://crests.football-data.org/5527.png",
-              "playedGames": 14,
+              "playedGames": 15,
               "won": 6,
               "draw": 3,
-              "lost": 5,
+              "lost": 6,
               "points": 21,
-              "goalsFor": 18,
-              "goalsAgainst": 19,
-              "goalDifference": -1,
+              "goalsFor": 20,
+              "goalsAgainst": 22,
+              "goalDifference": -2,
               "form": null
             },
             {
@@ -2437,6 +2437,21 @@
             },
             {
               "position": 17,
+              "team_id": 582,
+              "team_ja": "エストリル",
+              "team_crest": "https://crests.football-data.org/582.png",
+              "playedGames": 14,
+              "won": 2,
+              "draw": 3,
+              "lost": 9,
+              "points": 9,
+              "goalsFor": 9,
+              "goalsAgainst": 23,
+              "goalDifference": -14,
+              "form": null
+            },
+            {
+              "position": 18,
               "team_id": 5575,
               "team_ja": "Marítimo",
               "team_crest": "https://crests.football-data.org/5575.png",
@@ -2447,21 +2462,6 @@
               "points": 9,
               "goalsFor": 14,
               "goalsAgainst": 29,
-              "goalDifference": -15,
-              "form": null
-            },
-            {
-              "position": 18,
-              "team_id": 582,
-              "team_ja": "エストリル",
-              "team_crest": "https://crests.football-data.org/582.png",
-              "playedGames": 13,
-              "won": 1,
-              "draw": 3,
-              "lost": 9,
-              "points": 6,
-              "goalsFor": 8,
-              "goalsAgainst": 23,
               "goalDifference": -15,
               "form": null
             }
