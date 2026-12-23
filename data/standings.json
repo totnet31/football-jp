@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:04:36.226660+09:00",
+  "updated": "2026-12-23T11:02:07.966524+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -2231,13 +2231,13 @@
               "team_ja": "スポルティングCP",
               "team_crest": "https://crests.football-data.org/498.png",
               "playedGames": 15,
-              "won": 9,
+              "won": 10,
               "draw": 3,
-              "lost": 3,
-              "points": 30,
-              "goalsFor": 31,
+              "lost": 2,
+              "points": 33,
+              "goalsFor": 34,
               "goalsAgainst": 16,
-              "goalDifference": 15,
+              "goalDifference": 18,
               "form": null
             },
             {
@@ -2437,21 +2437,6 @@
             },
             {
               "position": 17,
-              "team_id": 582,
-              "team_ja": "エストリル",
-              "team_crest": "https://crests.football-data.org/582.png",
-              "playedGames": 14,
-              "won": 2,
-              "draw": 3,
-              "lost": 9,
-              "points": 9,
-              "goalsFor": 9,
-              "goalsAgainst": 23,
-              "goalDifference": -14,
-              "form": null
-            },
-            {
-              "position": 18,
               "team_id": 5575,
               "team_ja": "Marítimo",
               "team_crest": "https://crests.football-data.org/5575.png",
@@ -2463,6 +2448,21 @@
               "goalsFor": 14,
               "goalsAgainst": 29,
               "goalDifference": -15,
+              "form": null
+            },
+            {
+              "position": 18,
+              "team_id": 582,
+              "team_ja": "エストリル",
+              "team_crest": "https://crests.football-data.org/582.png",
+              "playedGames": 14,
+              "won": 1,
+              "draw": 3,
+              "lost": 10,
+              "points": 6,
+              "goalsFor": 9,
+              "goalsAgainst": 26,
+              "goalDifference": -17,
               "form": null
             }
           ]
