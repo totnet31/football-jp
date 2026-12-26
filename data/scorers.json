@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T00:39:24.794224+09:00",
+  "updated": "2026-12-27T07:02:44.750813+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -12,10 +12,10 @@
           "team_id": 65,
           "team_ja": "マンチェスター・シティ",
           "team_crest": "https://crests.football-data.org/65.png",
-          "goals": 15,
-          "assists": null,
+          "goals": 16,
+          "assists": 1,
           "penalties": 1,
-          "playedMatches": 16
+          "playedMatches": 17
         },
         {
           "player_id": 152515,
@@ -51,7 +51,7 @@
           "goals": 8,
           "assists": 3,
           "penalties": 1,
-          "playedMatches": 16
+          "playedMatches": 17
         },
         {
           "player_id": 260718,
@@ -87,7 +87,7 @@
           "goals": 7,
           "assists": null,
           "penalties": null,
-          "playedMatches": 15
+          "playedMatches": 16
         },
         {
           "player_id": 3257,
@@ -198,6 +198,18 @@
           "playedMatches": 17
         },
         {
+          "player_id": 190851,
+          "player_name": "Jack Hinshelwood",
+          "nationality": "England",
+          "team_id": 397,
+          "team_ja": "ブライトン",
+          "team_crest": "https://crests.football-data.org/397.png",
+          "goals": 5,
+          "assists": null,
+          "penalties": null,
+          "playedMatches": 12
+        },
+        {
           "player_id": 103125,
           "player_name": "João Pedro",
           "nationality": "Brazil",
@@ -219,7 +231,7 @@
           "goals": 5,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 15
+          "playedMatches": 16
         },
         {
           "player_id": 8626,
@@ -244,6 +256,18 @@
           "assists": null,
           "penalties": null,
           "playedMatches": 14
+        },
+        {
+          "player_id": 264300,
+          "player_name": "Charalampos Kostoulas",
+          "nationality": "Greece",
+          "team_id": 397,
+          "team_ja": "ブライトン",
+          "team_crest": "https://crests.football-data.org/397.png",
+          "goals": 5,
+          "assists": 2,
+          "penalties": null,
+          "playedMatches": 17
         },
         {
           "player_id": 3992,
@@ -280,18 +304,6 @@
           "assists": 1,
           "penalties": null,
           "playedMatches": 17
-        },
-        {
-          "player_id": 190851,
-          "player_name": "Jack Hinshelwood",
-          "nationality": "England",
-          "team_id": 397,
-          "team_ja": "ブライトン",
-          "team_crest": "https://crests.football-data.org/397.png",
-          "goals": 4,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 12
         },
         {
           "player_id": 144892,
@@ -339,19 +351,19 @@
           "goals": 4,
           "assists": 3,
           "penalties": null,
-          "playedMatches": 15
+          "playedMatches": 16
         },
         {
-          "player_id": 264300,
-          "player_name": "Charalampos Kostoulas",
-          "nationality": "Greece",
+          "player_id": 145613,
+          "player_name": "Yasin Ayari",
+          "nationality": "Sweden",
           "team_id": 397,
           "team_ja": "ブライトン",
           "team_crest": "https://crests.football-data.org/397.png",
           "goals": 4,
-          "assists": 2,
+          "assists": 1,
           "penalties": null,
-          "playedMatches": 17
+          "playedMatches": 16
         },
         {
           "player_id": 16058,
@@ -469,9 +481,9 @@
           "team_ja": "リヴァプール",
           "team_crest": "https://crests.football-data.org/64.png",
           "goals": 3,
-          "assists": 1,
+          "assists": 2,
           "penalties": 1,
-          "playedMatches": 14
+          "playedMatches": 15
         },
         {
           "player_id": 4091,
@@ -495,7 +507,7 @@
           "goals": 3,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 15
+          "playedMatches": 16
         },
         {
           "player_id": 83599,
@@ -582,18 +594,6 @@
           "playedMatches": 15
         },
         {
-          "player_id": 145613,
-          "player_name": "Yasin Ayari",
-          "nationality": "Sweden",
-          "team_id": 397,
-          "team_ja": "ブライトン",
-          "team_crest": "https://crests.football-data.org/397.png",
-          "goals": 3,
-          "assists": 1,
-          "penalties": null,
-          "playedMatches": 16
-        },
-        {
           "player_id": 138230,
           "player_name": "Thiago",
           "nationality": "Brazil",
@@ -655,7 +655,7 @@
           "team_ja": "サウサンプトン",
           "team_crest": "https://crests.football-data.org/340.png",
           "goals": 11,
-          "assists": null,
+          "assists": 1,
           "penalties": 1,
           "playedMatches": 9
         },
@@ -816,6 +816,30 @@
           "playedMatches": 6
         },
         {
+          "player_id": 270383,
+          "player_name": "Joseph Opoku",
+          "nationality": "Ghana",
+          "team_id": 72,
+          "team_ja": "スウォンジー",
+          "team_crest": "https://crests.football-data.org/72.png",
+          "goals": 6,
+          "assists": 4,
+          "penalties": null,
+          "playedMatches": 8
+        },
+        {
+          "player_id": 175906,
+          "player_name": "Iker Bravo",
+          "nationality": "Spain",
+          "team_id": 346,
+          "team_ja": "ワトフォード",
+          "team_crest": "https://crests.football-data.org/346.png",
+          "goals": 6,
+          "assists": 4,
+          "penalties": null,
+          "playedMatches": 8
+        },
+        {
           "player_id": 4350,
           "player_name": "Kieffer Moore",
           "nationality": "Wales",
@@ -847,9 +871,21 @@
           "team_ja": "スウォンジー",
           "team_crest": "https://crests.football-data.org/72.png",
           "goals": 6,
-          "assists": 4,
+          "assists": 5,
           "penalties": null,
           "playedMatches": 6
+        },
+        {
+          "player_id": 146647,
+          "player_name": "Finn Azaz",
+          "nationality": "Ireland",
+          "team_id": 340,
+          "team_ja": "サウサンプトン",
+          "team_crest": "https://crests.football-data.org/340.png",
+          "goals": 6,
+          "assists": 7,
+          "penalties": null,
+          "playedMatches": 9
         },
         {
           "player_id": 114099,
@@ -896,18 +932,6 @@
           "team_crest": "https://crests.football-data.org/328.png",
           "goals": 6,
           "assists": 1,
-          "penalties": null,
-          "playedMatches": 8
-        },
-        {
-          "player_id": 270383,
-          "player_name": "Joseph Opoku",
-          "nationality": "Ghana",
-          "team_id": 72,
-          "team_ja": "スウォンジー",
-          "team_crest": "https://crests.football-data.org/72.png",
-          "goals": 5,
-          "assists": 4,
           "penalties": null,
           "playedMatches": 8
         },
@@ -996,18 +1020,6 @@
           "playedMatches": 4
         },
         {
-          "player_id": 146647,
-          "player_name": "Finn Azaz",
-          "nationality": "Ireland",
-          "team_id": 340,
-          "team_ja": "サウサンプトン",
-          "team_crest": "https://crests.football-data.org/340.png",
-          "goals": 5,
-          "assists": 7,
-          "penalties": null,
-          "playedMatches": 9
-        },
-        {
           "player_id": 286321,
           "player_name": "Divine Mukasa",
           "nationality": "England",
@@ -1051,7 +1063,7 @@
           "team_ja": "スウォンジー",
           "team_crest": "https://crests.football-data.org/72.png",
           "goals": 5,
-          "assists": 1,
+          "assists": 2,
           "penalties": 2,
           "playedMatches": 8
         },
@@ -1104,6 +1116,18 @@
           "playedMatches": 8
         },
         {
+          "player_id": 157439,
+          "player_name": "Alfie Devine",
+          "nationality": "England",
+          "team_id": 1081,
+          "team_ja": "プレストン",
+          "team_crest": "https://crests.football-data.org/1081.png",
+          "goals": 5,
+          "assists": 3,
+          "penalties": 1,
+          "playedMatches": 9
+        },
+        {
           "player_id": 138015,
           "player_name": "Edmond-Paris Maghoma",
           "nationality": "England",
@@ -1140,6 +1164,18 @@
           "playedMatches": 7
         },
         {
+          "player_id": 6205,
+          "player_name": "Matt Godden",
+          "nationality": "England",
+          "team_id": 348,
+          "team_ja": "チャールトン",
+          "team_crest": "https://crests.football-data.org/348.png",
+          "goals": 5,
+          "assists": 1,
+          "penalties": null,
+          "playedMatches": 1
+        },
+        {
           "player_id": 165187,
           "player_name": "Josh Coburn",
           "nationality": "England",
@@ -1172,42 +1208,6 @@
           "team_crest": "https://crests.football-data.org/325.png",
           "goals": 4,
           "assists": 2,
-          "penalties": null,
-          "playedMatches": 7
-        },
-        {
-          "player_id": 175906,
-          "player_name": "Iker Bravo",
-          "nationality": "Spain",
-          "team_id": 346,
-          "team_ja": "ワトフォード",
-          "team_crest": "https://crests.football-data.org/346.png",
-          "goals": 4,
-          "assists": 4,
-          "penalties": null,
-          "playedMatches": 8
-        },
-        {
-          "player_id": 67978,
-          "player_name": "Joël Piroe",
-          "nationality": "Netherlands",
-          "team_id": 563,
-          "team_ja": "ウェストハム",
-          "team_crest": "https://crests.football-data.org/563.png",
-          "goals": 4,
-          "assists": 2,
-          "penalties": null,
-          "playedMatches": 8
-        },
-        {
-          "player_id": 186708,
-          "player_name": "Bobby Clark",
-          "nationality": "England",
-          "team_id": 342,
-          "team_ja": "ダービー",
-          "team_crest": "https://crests.football-data.org/342.png",
-          "goals": 4,
-          "assists": 4,
           "penalties": null,
           "playedMatches": 7
         }
