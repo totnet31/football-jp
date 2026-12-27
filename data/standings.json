@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:41:02.645032+09:00",
+  "updated": "2026-12-28T01:04:40.590084+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -120,6 +120,21 @@
             },
             {
               "position": 8,
+              "team_id": 61,
+              "team_ja": "チェルシー",
+              "team_crest": "https://crests.football-data.org/61.png",
+              "playedGames": 17,
+              "won": 8,
+              "draw": 2,
+              "lost": 7,
+              "points": 26,
+              "goalsFor": 33,
+              "goalsAgainst": 30,
+              "goalDifference": 3,
+              "form": null
+            },
+            {
+              "position": 9,
               "team_id": 322,
               "team_ja": "ハル・シティ",
               "team_crest": "https://crests.football-data.org/322.png",
@@ -134,7 +149,7 @@
               "form": null
             },
             {
-              "position": 9,
+              "position": 10,
               "team_id": 67,
               "team_ja": "ニューカッスル",
               "team_crest": "https://crests.football-data.org/67.png",
@@ -146,21 +161,6 @@
               "goalsFor": 26,
               "goalsAgainst": 23,
               "goalDifference": 3,
-              "form": null
-            },
-            {
-              "position": 10,
-              "team_id": 61,
-              "team_ja": "チェルシー",
-              "team_crest": "https://crests.football-data.org/61.png",
-              "playedGames": 16,
-              "won": 7,
-              "draw": 2,
-              "lost": 7,
-              "points": 23,
-              "goalsFor": 30,
-              "goalsAgainst": 29,
-              "goalDifference": 1,
               "form": null
             },
             {
@@ -243,14 +243,14 @@
               "team_id": 1076,
               "team_ja": "コヴェントリー",
               "team_crest": "https://crests.football-data.org/1076.png",
-              "playedGames": 16,
+              "playedGames": 17,
               "won": 5,
               "draw": 1,
-              "lost": 10,
+              "lost": 11,
               "points": 16,
-              "goalsFor": 17,
-              "goalsAgainst": 34,
-              "goalDifference": -17,
+              "goalsFor": 18,
+              "goalsAgainst": 37,
+              "goalDifference": -19,
               "form": null
             },
             {
@@ -1807,7 +1807,7 @@
               "position": 13,
               "team_id": 535,
               "team_ja": "Le Mans",
-              "team_crest": "https://crests.football-data.org/535.png",
+              "team_crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
               "playedGames": 14,
               "won": 3,
               "draw": 6,
@@ -2245,11 +2245,11 @@
               "team_id": 5530,
               "team_ja": "サンタクララ",
               "team_crest": "https://crests.football-data.org/5530.png",
-              "playedGames": 15,
+              "playedGames": 16,
               "won": 7,
-              "draw": 5,
+              "draw": 6,
               "lost": 3,
-              "points": 26,
+              "points": 27,
               "goalsFor": 21,
               "goalsAgainst": 13,
               "goalDifference": 8,
@@ -2362,6 +2362,21 @@
             },
             {
               "position": 12,
+              "team_id": 9136,
+              "team_ja": "アマドーラ",
+              "team_crest": "https://crests.football-data.org/9136.png",
+              "playedGames": 16,
+              "won": 3,
+              "draw": 7,
+              "lost": 6,
+              "points": 16,
+              "goalsFor": 22,
+              "goalsAgainst": 27,
+              "goalDifference": -5,
+              "form": null
+            },
+            {
+              "position": 13,
               "team_id": 583,
               "team_ja": "モレイレンセ",
               "team_crest": "https://crests.football-data.org/583.png",
@@ -2376,7 +2391,7 @@
               "form": null
             },
             {
-              "position": 13,
+              "position": 14,
               "team_id": 5543,
               "team_ja": "ヴィトーリア",
               "team_crest": "https://crests.football-data.org/5543.png",
@@ -2388,21 +2403,6 @@
               "goalsFor": 15,
               "goalsAgainst": 15,
               "goalDifference": 0,
-              "form": null
-            },
-            {
-              "position": 14,
-              "team_id": 9136,
-              "team_ja": "アマドーラ",
-              "team_crest": "https://crests.football-data.org/9136.png",
-              "playedGames": 15,
-              "won": 3,
-              "draw": 6,
-              "lost": 6,
-              "points": 15,
-              "goalsFor": 22,
-              "goalsAgainst": 27,
-              "goalDifference": -5,
               "form": null
             },
             {
