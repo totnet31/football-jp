@@ -6,6 +6,7 @@ sitemap.xml を自動生成するスクリプト。
 使い方: python3 scripts/generate_sitemap.py
 """
 
+import subprocess
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -19,10 +20,41 @@ COLUMN_DIR = REPO_ROOT / "column"
 
 BASE_URL = "https://football-jp.com"
 
+JST = timezone(timedelta(hours=9))
+
+# lastmod に数えないコミット（リンク欄・説明文だけの直しなど、本文が変わらないもの）。
+# コミットの文に [skip-lastmod] を入れると、そのコミットは最終更新日に数えない。
+SKIP_LASTMOD_MARK = "[skip-lastmod]"
+
+
 def get_lastmod_jst() -> str:
-    """現在のJST日付を YYYY-MM-DD 形式で返す。"""
-    jst = timezone(timedelta(hours=9))
-    return datetime.now(jst).strftime("%Y-%m-%d")
+    """現在のJST日付を YYYY-MM-DD 形式で返す（最後の予備）。"""
+    return datetime.now(JST).strftime("%Y-%m-%d")
+
+
+def file_lastmod(rel_path: str) -> str:
+    """ページの本当の最終更新日（JST・YYYY-MM-DD）を返す。
+
+    2026-12-28 まではすべてのページに「生成した日」を入れていたため、60本とも同じ日付になっていた。
+    1. git の最後のコミット日（マージ・[skip-lastmod] のコミットは数えない）
+    2. 1 が取れなければファイルの更新日
+    3. それも無ければ今日
+    """
+    target = REPO_ROOT / rel_path
+    try:
+        out = subprocess.run(
+            ["git", "log", "-1", "--no-merges", "--format=%cI",
+             "--fixed-strings", "--invert-grep", f"--grep={SKIP_LASTMOD_MARK}",
+             "--", rel_path],
+            cwd=REPO_ROOT, capture_output=True, text=True, timeout=30,
+        ).stdout.strip()
+        if out:
+            return datetime.fromisoformat(out).astimezone(JST).strftime("%Y-%m-%d")
+    except Exception:
+        pass
+    if target.exists():
+        return datetime.fromtimestamp(target.stat().st_mtime, JST).strftime("%Y-%m-%d")
+    return get_lastmod_jst()
 
 
 # ============================
@@ -32,25 +64,25 @@ def get_lastmod_jst() -> str:
 # ここに足すこと。
 # ============================
 INDEXABLE_STATIC_URLS = [
-    # (path, priority, changefreq)
-    ("/",         "1.0", "daily"),
-    ("/column/",  "0.8", "weekly"),
-    ("/about",    "0.3", "yearly"),
-    ("/privacy",  "0.3", "yearly"),
-    ("/contact",  "0.3", "yearly"),
+    # (path, priority, changefreq, 最終更新日を調べるファイル)
+    ("/",         "1.0", "daily",  None),   # 日程は毎日変わるので今日
+    ("/column/",  "0.8", "weekly", "column/index.html"),
+    ("/about",    "0.3", "yearly", "about.html"),
+    ("/privacy",  "0.3", "yearly", "privacy.html"),
+    ("/contact",  "0.3", "yearly", "contact.html"),
 ]
 
 
 def build_sitemap() -> str:
     """sitemap.xml の文字列を生成して返す（検索に出すページだけ）。"""
-    lastmod = get_lastmod_jst()
+    today = get_lastmod_jst()
 
     # column/ 配下を動的スキャン
     column_urls = []
     if COLUMN_DIR.exists():
         for d in sorted(COLUMN_DIR.iterdir()):
             if d.is_dir() and (d / "index.html").exists():
-                column_urls.append((f"/column/{d.name}/", "0.7", "weekly"))
+                column_urls.append((f"/column/{d.name}/", "0.7", "weekly", f"column/{d.name}/index.html"))
 
     all_urls = INDEXABLE_STATIC_URLS + column_urls
 
@@ -58,8 +90,9 @@ def build_sitemap() -> str:
     lines = ['<?xml version="1.0" encoding="UTF-8"?>']
     lines.append('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">')
 
-    for path, priority, changefreq in all_urls:
+    for path, priority, changefreq, src in all_urls:
         loc = f"{BASE_URL}{path}"
+        lastmod = file_lastmod(src) if src else today
         lines.append("  <url>")
         lines.append(f"    <loc>{loc}</loc>")
         lines.append(f"    <lastmod>{lastmod}</lastmod>")
