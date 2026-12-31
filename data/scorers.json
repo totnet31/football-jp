@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T07:02:36.701196+09:00",
+  "updated": "2026-12-31T11:12:49.825229+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -450,6 +450,18 @@
           "playedMatches": 18
         },
         {
+          "player_id": 19334,
+          "player_name": "Florian Wirtz",
+          "nationality": "Germany",
+          "team_id": 64,
+          "team_ja": "リヴァプール",
+          "team_crest": "https://crests.football-data.org/64.png",
+          "goals": 4,
+          "assists": 8,
+          "penalties": null,
+          "playedMatches": 18
+        },
+        {
           "player_id": 150599,
           "player_name": "Emanuel Emegha",
           "nationality": "Netherlands",
@@ -529,7 +541,7 @@
           "team_ja": "リヴァプール",
           "team_crest": "https://crests.football-data.org/64.png",
           "goals": 3,
-          "assists": 3,
+          "assists": 4,
           "penalties": 1,
           "playedMatches": 16
         },
@@ -592,18 +604,6 @@
           "assists": 1,
           "penalties": 3,
           "playedMatches": 13
-        },
-        {
-          "player_id": 213269,
-          "player_name": "Jørgen Strand Larsen",
-          "nationality": "Norway",
-          "team_id": 354,
-          "team_ja": "クリスタル・パレス",
-          "team_crest": "https://crests.football-data.org/354.png",
-          "goals": 3,
-          "assists": 1,
-          "penalties": null,
-          "playedMatches": 16
         }
       ]
     },
