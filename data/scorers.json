@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:17:36.614047+09:00",
+  "updated": "2027-01-02T07:02:41.106091+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -24,10 +24,10 @@
           "team_id": 341,
           "team_ja": "リーズ",
           "team_crest": "https://crests.football-data.org/341.png",
-          "goals": 10,
-          "assists": 2,
+          "goals": 11,
+          "assists": 3,
           "penalties": 2,
-          "playedMatches": 18
+          "playedMatches": 19
         },
         {
           "player_id": 8076,
@@ -111,7 +111,7 @@
           "goals": 7,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 18
+          "playedMatches": 19
         },
         {
           "player_id": 82140,
@@ -270,6 +270,18 @@
           "playedMatches": 18
         },
         {
+          "player_id": 16058,
+          "player_name": "Noah Okafor",
+          "nationality": "Switzerland",
+          "team_id": 341,
+          "team_ja": "リーズ",
+          "team_crest": "https://crests.football-data.org/341.png",
+          "goals": 5,
+          "assists": null,
+          "penalties": null,
+          "playedMatches": 16
+        },
+        {
           "player_id": 114123,
           "player_name": "Jack Rudoni",
           "nationality": "England",
@@ -315,7 +327,7 @@
           "goals": 4,
           "assists": 1,
           "penalties": null,
-          "playedMatches": 18
+          "playedMatches": 19
         },
         {
           "player_id": 144892,
@@ -400,18 +412,6 @@
           "assists": 1,
           "penalties": null,
           "playedMatches": 17
-        },
-        {
-          "player_id": 16058,
-          "player_name": "Noah Okafor",
-          "nationality": "Switzerland",
-          "team_id": 341,
-          "team_ja": "リーズ",
-          "team_crest": "https://crests.football-data.org/341.png",
-          "goals": 4,
-          "assists": null,
-          "penalties": null,
-          "playedMatches": 15
         },
         {
           "player_id": 138230,
@@ -507,7 +507,7 @@
           "goals": 3,
           "assists": null,
           "penalties": null,
-          "playedMatches": 16
+          "playedMatches": 17
         },
         {
           "player_id": 10000,
@@ -849,7 +849,7 @@
           "goals": 7,
           "assists": 2,
           "penalties": null,
-          "playedMatches": 10
+          "playedMatches": 9
         },
         {
           "player_id": 81066,
@@ -862,6 +862,18 @@
           "assists": 3,
           "penalties": 2,
           "playedMatches": 5
+        },
+        {
+          "player_id": 136349,
+          "player_name": "Largie Ramazani",
+          "nationality": "Belgium",
+          "team_id": 328,
+          "team_ja": "バーンリー",
+          "team_crest": "https://crests.football-data.org/328.png",
+          "goals": 7,
+          "assists": 2,
+          "penalties": null,
+          "playedMatches": 8
         },
         {
           "player_id": 204503,
@@ -945,7 +957,7 @@
           "goals": 6,
           "assists": 3,
           "penalties": null,
-          "playedMatches": 9
+          "playedMatches": 8
         },
         {
           "player_id": 183151,
@@ -958,18 +970,6 @@
           "assists": 3,
           "penalties": 2,
           "playedMatches": 8
-        },
-        {
-          "player_id": 136349,
-          "player_name": "Largie Ramazani",
-          "nationality": "Belgium",
-          "team_id": 328,
-          "team_ja": "バーンリー",
-          "team_crest": "https://crests.football-data.org/328.png",
-          "goals": 6,
-          "assists": 1,
-          "penalties": null,
-          "playedMatches": 9
         },
         {
           "player_id": 110807,
@@ -1017,7 +1017,19 @@
           "goals": 6,
           "assists": 3,
           "penalties": 1,
-          "playedMatches": 8
+          "playedMatches": 7
+        },
+        {
+          "player_id": 7984,
+          "player_name": "Jordan Ayew",
+          "nationality": "Ghana",
+          "team_id": 356,
+          "team_ja": "シェフィールド・ユナイテッド",
+          "team_crest": "https://crests.football-data.org/356.png",
+          "goals": 6,
+          "assists": 2,
+          "penalties": null,
+          "playedMatches": 6
         },
         {
           "player_id": 5578,
@@ -1198,18 +1210,6 @@
           "assists": 2,
           "penalties": null,
           "playedMatches": 7
-        },
-        {
-          "player_id": 245317,
-          "player_name": "Richard Kone",
-          "nationality": "Ivory Coast",
-          "team_id": 69,
-          "team_ja": "QPR",
-          "team_crest": "https://crests.football-data.org/69.png",
-          "goals": 5,
-          "assists": 2,
-          "penalties": 1,
-          "playedMatches": 5
         }
       ]
     },
