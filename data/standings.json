@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T02:20:21.066458+09:00",
+  "updated": "2027-01-02T07:04:39.657672+09:00",
   "competitions": {
     "39": {
       "name_ja": "プレミアリーグ",
@@ -60,6 +60,21 @@
             },
             {
               "position": 4,
+              "team_id": 341,
+              "team_ja": "リーズ",
+              "team_crest": "https://crests.football-data.org/341.png",
+              "playedGames": 19,
+              "won": 9,
+              "draw": 6,
+              "lost": 4,
+              "points": 33,
+              "goalsFor": 30,
+              "goalsAgainst": 15,
+              "goalDifference": 15,
+              "form": null
+            },
+            {
+              "position": 5,
               "team_id": 64,
               "team_ja": "リヴァプール",
               "team_crest": "https://crests.football-data.org/64.png",
@@ -71,21 +86,6 @@
               "goalsFor": 29,
               "goalsAgainst": 19,
               "goalDifference": 10,
-              "form": null
-            },
-            {
-              "position": 5,
-              "team_id": 341,
-              "team_ja": "リーズ",
-              "team_crest": "https://crests.football-data.org/341.png",
-              "playedGames": 18,
-              "won": 8,
-              "draw": 6,
-              "lost": 4,
-              "points": 30,
-              "goalsFor": 27,
-              "goalsAgainst": 14,
-              "goalDifference": 13,
               "form": null
             },
             {
@@ -213,14 +213,14 @@
               "team_id": 62,
               "team_ja": "エヴァートン",
               "team_crest": "https://crests.football-data.org/62.png",
-              "playedGames": 18,
+              "playedGames": 19,
               "won": 4,
               "draw": 7,
-              "lost": 7,
+              "lost": 8,
               "points": 19,
-              "goalsFor": 18,
-              "goalsAgainst": 25,
-              "goalDifference": -7,
+              "goalsFor": 19,
+              "goalsAgainst": 28,
+              "goalDifference": -9,
               "form": null
             },
             {
@@ -484,14 +484,14 @@
               "team_id": 356,
               "team_ja": "シェフィールド・ユナイテッド",
               "team_crest": "https://crests.football-data.org/356.png",
-              "playedGames": 24,
+              "playedGames": 25,
               "won": 9,
               "draw": 9,
-              "lost": 6,
+              "lost": 7,
               "points": 36,
-              "goalsFor": 36,
-              "goalsAgainst": 28,
-              "goalDifference": 8,
+              "goalsFor": 38,
+              "goalsAgainst": 32,
+              "goalDifference": 6,
               "form": null
             },
             {
@@ -601,6 +601,21 @@
             },
             {
               "position": 19,
+              "team_id": 328,
+              "team_ja": "バーンリー",
+              "team_crest": "https://crests.football-data.org/328.png",
+              "playedGames": 25,
+              "won": 4,
+              "draw": 11,
+              "lost": 10,
+              "points": 23,
+              "goalsFor": 36,
+              "goalsAgainst": 47,
+              "goalDifference": -11,
+              "form": null
+            },
+            {
+              "position": 20,
               "team_id": 346,
               "team_ja": "ワトフォード",
               "team_crest": "https://crests.football-data.org/346.png",
@@ -615,7 +630,7 @@
               "form": null
             },
             {
-              "position": 20,
+              "position": 21,
               "team_id": 342,
               "team_ja": "ダービー",
               "team_crest": "https://crests.football-data.org/342.png",
@@ -630,7 +645,7 @@
               "form": null
             },
             {
-              "position": 21,
+              "position": 22,
               "team_id": 1126,
               "team_ja": "Lincoln City",
               "team_crest": "https://crests.football-data.org/1126.png",
@@ -642,21 +657,6 @@
               "goalsFor": 22,
               "goalsAgainst": 41,
               "goalDifference": -19,
-              "form": null
-            },
-            {
-              "position": 22,
-              "team_id": 328,
-              "team_ja": "バーンリー",
-              "team_crest": "https://crests.football-data.org/328.png",
-              "playedGames": 24,
-              "won": 3,
-              "draw": 11,
-              "lost": 10,
-              "points": 20,
-              "goalsFor": 32,
-              "goalsAgainst": 45,
-              "goalDifference": -13,
               "form": null
             },
             {
